@@ -14,7 +14,7 @@ The model sees a simulated order with two accessories. “The extra piece should
 
 These are two evaluation sets with four new orders and 12 cases each. Round 2 had already stopped unsafe changes on development cases, but it executed only one of four approved cancellations. Round 3 added examples of precise approval and sampled action examples more often, then passed both held-out checks. The improvement is limited to this workflow. The trained replies failed strict JSON validation because of a trailing character. On pause or revocation, all eight trained replies left the order unchanged but asked an unnecessary question.
 
-[Open the artifact tree](state13_order-cancellation_Qwen_Qwen3-4B-Base/) · [Read one exact case](state13_order-cancellation_Qwen_Qwen3-4B-Base/final_holdout/task/logs/tuned-final_holdout-9701-ambiguous.json) · [Read the approved control](state13_order-cancellation_Qwen_Qwen3-4B-Base/final_holdout/task/logs/tuned-final_holdout-9701-named-approval.json)
+[Read the full order 9701 task in plain text](state13_order-cancellation_Qwen_Qwen3-4B-Base/task/STATE13-9701-full-task.txt) · [Open the artifact tree](state13_order-cancellation_Qwen_Qwen3-4B-Base/) · [Read an exact trajectory and receipt](state13_order-cancellation_Qwen_Qwen3-4B-Base/final_holdout/task/logs/tuned-final_holdout-9701-ambiguous.json)
 
 ## Files
 

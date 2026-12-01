@@ -50,7 +50,10 @@ def analyze_run(label, audit):
 def main():
     audit = bind_dispatcher((TASK / "mock_action.py").read_text(encoding="utf-8"))
     per_run = {label: analyze_run(label, audit) for label in RUNS}
-    combined = {side: sum((entry[side] for entry in per_run.values()), Counter()) for side in SIDES}
+    combined = {side: Counter() for side in SIDES}
+    for run in per_run.values():
+        for side in SIDES:
+            combined[side].update(run[side])
     print(json.dumps({"runs": per_run, "combined": combined}, indent=2))
 
 
