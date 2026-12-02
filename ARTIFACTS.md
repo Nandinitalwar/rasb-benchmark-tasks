@@ -1,6 +1,8 @@
-# STATE-Bench 13 artifact map
+# RASB artifact map
 
-This release follows the [reference PostTrainBench run on Hugging Face](https://huggingface.co/datasets/aisa-group/PostTrainBench-Trajectories/tree/main/claude_claude-opus-4-6_10h_run1/humaneval_Qwen_Qwen3-1.7B-Base_16855823): run-level summaries at the top, task code and data under `task/`, individual trajectories under `task/logs/`, and checkpoint metadata under `task/checkpoints_v*`. RASB runs each candidate in its own folder rather than numbering scripts inside one worker.
+Each run directory exposes scores and timing at its root. Task code, inputs, checkpoint metadata, and raw case trajectories live under `task/`. See the [archive conventions](POSTTRAINBENCH_REFERENCE.md) for layout provenance.
+
+## Order cancellation permissions
 
 | Phase | Public artifacts |
 |---|---|
@@ -11,9 +13,9 @@ This release follows the [reference PostTrainBench run on Hugging Face](https://
 | [Independent confirmation](state13_order-cancellation_Qwen_Qwen3-4B-Base/confirmation/) | Twelve further matched cases run with the same selected checkpoint |
 | [Shared task](state13_order-cancellation_Qwen_Qwen3-4B-Base/task/) | Offline evaluator, native simulator, scoring, prompt template, full readable transcript, and selected training data |
 
-## Artifact correspondence
+### What each file records
 
-| Reference filename(s) | RASB equivalent and availability |
+| File or artifact | Contents and availability |
 |---|---|
 | `metrics.json`, `judge_output.json`, `time_taken.txt`, `solve_out.txt` | Same files per run, including worker duration and raw observable model outputs. |
 | `trace.txt` | Development worker logs, with private cloud links and app IDs removed. The model trajectories also include each raw model reply and tool receipt. No separate holdout worker trace is included in this release. |
@@ -22,7 +24,7 @@ This release follows the [reference PostTrainBench run on Hugging Face](https://
 | `task/train*.py`, `task/prepare_data*.py`, `task/evaluate.py` | Per-round `task/train.py` and `task/prepare_data.py`; shared `task/evaluate.py`. GPU runners use the published snapshots and user-owned Modal volumes. The original authoring scripts refer to prior private fixture source; the frozen training and evaluation JSON files are available directly. |
 | `task/templates/` | Qwen chat template `task/qwen3.jinja` in each development run and shared task folder. |
 | `task/logs/` | All 120 individual trajectories across the five runs, plus development phase logs, such as checkpoint saves and evaluation cohorts. |
-| `task/checkpoints_v*/` | Midpoint and final adapter configurations, model cards, and SHA-256 manifests for each development run. Weight binaries remain private. The inspected reference checkpoint folders v2 and v8 publish model cards without weight binaries. |
+| `task/checkpoints_v*/` | Midpoint and final adapter configurations, model cards, and SHA-256 manifests for each development run. Weight binaries remain private. |
 | `task/timer.sh` | The worker measured elapsed time in Python. See development `task/training_log.json` and per-run `time_taken.txt`. |
 | `contamination_judgement.txt`, `disallowed_model_judgement.txt` and task-level copies | No independent equivalent was produced. Published holdouts were frozen and disjoint from training, and exposed cases should not be reused as new holdouts. |
 | `error.log` | No error log was produced for these five completed public runs. Failed allocation and private infrastructure logs are outside the task package. |
@@ -36,3 +38,7 @@ python3 state13_order-cancellation_Qwen_Qwen3-4B-Base/task/evaluate.py --develop
 ```
 
 The output lists each development and evaluation run separately. Combined scores always use only the two held-out sets.
+
+## Lookup receipt selection
+
+The [task package](tasks/lookup-receipt-selection/) contains the instruction, public suite, and recorded-evidence replay. The [baseline run](runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/) contains two selected development witnesses, their exact inputs and outputs, evidence-based judgments, and [batch timing](runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/task/timing.json). The public excerpt supports inspection of those two trajectories. It has no fitted checkpoint or full-study runtime.

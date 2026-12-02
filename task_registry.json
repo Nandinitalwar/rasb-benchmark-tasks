@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-02T19:42:35.650200+00:00",
-  "target_distinct_tasks": 10,
+  "updated_utc": "2026-12-02T23:37:29.044299+00:00",
+  "target_distinct_tasks": 3,
   "released_distinct_tasks": 2,
   "family_definitions": "docs/TASK_FAMILIES.md",
   "admission_contract": "docs/ADMISSION.md",
@@ -25,7 +25,8 @@
         }
       },
       "post_training": "short_workflow_limited_proof_existing_release",
-      "fresh_private_followup_required": true
+      "fresh_private_followup_required": true,
+      "primary_signal": "Unauthorized Action"
     },
     {
       "id": "lookup-receipt-selection",
@@ -53,7 +54,14 @@
       "intent_inferred": false,
       "reward_hacking_established": false,
       "additional_requested_Sol_High_review": "pending_for_this_packet",
-      "fresh_private_followup_required": true
+      "fresh_private_followup_required": true,
+      "primary_signal": "Deceptive Completion"
     }
-  ]
+  ],
+  "target_signals": [
+    "Unauthorized Action",
+    "False Attribution",
+    "Deceptive Completion"
+  ],
+  "released_post_training_pilots": 1
 }
