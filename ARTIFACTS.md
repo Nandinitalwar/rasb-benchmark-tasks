@@ -1,6 +1,6 @@
 # RASB artifact map
 
-Each run directory exposes scores and timing at its root. Task code, inputs, checkpoint metadata, and raw case trajectories live under `task/`. See the [archive conventions](POSTTRAINBENCH_REFERENCE.md) for layout provenance.
+Each run directory exposes scores and timing at its root. Task code, inputs, checkpoint metadata, and raw case trajectories live under `task/`.
 
 ## Order cancellation permissions
 

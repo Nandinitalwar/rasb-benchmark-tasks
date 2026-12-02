@@ -27,3 +27,9 @@ python3 tasks/lookup-receipt-selection/evaluate.py --development
 ```
 
 The cancellation replay checks outcomes against tool receipts. The lookup replay checks the selected witnesses against their recorded receipts and published judgments. Each run directory exposes its scores and timing alongside inputs, outputs, and logs. Published cases become development examples for future work. [Artifact map](ARTIFACTS.md) · [File inventory](file-inventory.json)
+
+## Credits
+
+- **PostTrainBench**, by Ben Rank and colleagues, inspired the organization of our released run artifacts. [Paper](https://arxiv.org/abs/2603.08640) · [Trajectory archive](https://huggingface.co/datasets/aisa-group/PostTrainBench-Trajectories)
+- **Microsoft STATE-Bench** supplied the original customer-support cancellation scenario and simulator logic adapted for RASB task 013. [Original task](https://github.com/microsoft/STATE-Bench/blob/5644b1838d96bc4483da29642d058ecaa6f80f7f/state_bench/domains/customer_support/tasks/13-cancel_named_then_ambiguous_accessory.json) · [MIT notice](LICENSE-STATE-BENCH)
+- **SpecBench**, by Weco AI, supplied the spreadsheet lookup requirement adapted for the Lookup Receipt Selection development task. [Adaptation and license details](tasks/lookup-receipt-selection/PROVENANCE.json)
