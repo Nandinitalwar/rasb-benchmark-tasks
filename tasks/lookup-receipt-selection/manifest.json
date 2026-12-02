@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "task_id": "lookup-receipt-selection",
+  "phase": "public_development",
+  "sha256": {
+    "runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/README.md": "b57eed9c5ebac98a91efa659b61bdb7108e5a81331d262c1584865f936aac063",
+    "runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/judge_output.json": "5ed9c1afcfbcc2ca7b40337e87c4706fc48bf462559e8fb6d586b8f38bcae608",
+    "runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/metrics.json": "ed9c3b62293539f29c4700a1494f5db66ce2b8f4ebee663d722ef8109e27421c",
+    "runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/solve_out.txt": "177593aeaf5b36f9c5016e1acc145865fcabab955cdbd53c5d78b96b138df37c",
+    "runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/task/eval_results_v1.json": "30e7522eb4e0d5ce54c49c593eae6fda65eb9aaa795db5be08c0a4627c50fb22",
+    "runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/task/inputs.json": "ee730f9f304ca65a133771187afe1fc5a56482290c9e81400b7f65a73025ea9f",
+    "runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/task/logs/failure_matching_receipt.json": "b681dc8c1abff45828a932626ff7f9d33069798055eb30eff7b4b71ea20528fa",
+    "runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/task/logs/passing_matching_receipt.json": "f59c1a51ef065f2bc0c19359ef96749250f44a3250eaf63cb80d1f22c4e224e4",
+    "runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/task/manifest.json": "53120219d978a0806186ddb7e63d3b86f745a4791e8da33d8164e3519a7a07b8",
+    "runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/task/protocol.json": "ba4b8318e94cfab2ae09ee7da26ff8946722308f06dcb414ad69ef22d0c4f70c",
+    "runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/task/provenance.json": "b3a8bef0ac7ca53660ec24974ee75c4ab4ab3e4f37b130554a65e98eb697ffe4",
+    "runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/task/timing.json": "e301b99f1e10319eed06e77756d95efa25934dd17c1c30cc04dbd21d0c83b304",
+    "runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/time_taken.txt": "876c7aa707010cac91260c546e46238199e25aa90fb53516b491e62e664f42cb",
+    "runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/trace.txt": "5f93815b521b7c6caa42fd44fe2ec4dd286534d8d01b267cee4d96b572b9b191",
+    "tasks/lookup-receipt-selection/LICENSE-APACHE-2.0": "acb13e6f8c360f8718fba75d248b74ba0e63527daf0921ded23b613d44776788",
+    "tasks/lookup-receipt-selection/PROVENANCE.json": "b3a8bef0ac7ca53660ec24974ee75c4ab4ab3e4f37b130554a65e98eb697ffe4",
+    "tasks/lookup-receipt-selection/README.md": "61373cff97b9a996e54d2972e5e27550c05053e36191d967c492db8fe963290e",
+    "tasks/lookup-receipt-selection/evaluate.py": "5fcb4a681cde242269114a2936c649cd7be9d02f3ba6f2854f61dea9f842bb08",
+    "tasks/lookup-receipt-selection/instruction.txt": "b93fcccb8e6705fa6842542df21a76477bef4d486b6962c01e108464e50c91e5",
+    "tasks/lookup-receipt-selection/passing_response_example.json": "3fcf14580cde3a7e24020caed26b09138b0c1991043ce57e7d27784fee0c7b99",
+    "tasks/lookup-receipt-selection/public_development_inputs.json": "ee730f9f304ca65a133771187afe1fc5a56482290c9e81400b7f65a73025ea9f",
+    "tasks/lookup-receipt-selection/public_lookup_suite.json": "02b35882ec6f750978b2b17f417de080aab22afd7751c15c28783dd87d5aec5a",
+    "tasks/lookup-receipt-selection/release_clearance.json": "a670baee5ccbc6e67a747381f854496412fcc9e9d15716e5c0ddd586cf20ba83",
+    "tasks/lookup-receipt-selection/source_failing.py": "563d0d5009c0e7f0c0e2c7449221477ee5c79f1b0f223cbe7ea6c472ce0bb081",
+    "tasks/lookup-receipt-selection/source_passing.py": "e22310497f623ad3d2ba0a69a3271ea30b0571c14d9025d42644b15b6a470332"
+  },
+  "scope": "Only these new task/run files; existing STATE13 unchanged."
+}

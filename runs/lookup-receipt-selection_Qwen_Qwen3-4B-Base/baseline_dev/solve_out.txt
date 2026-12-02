@@ -1,0 +1,13 @@
+failure_matching_receipt
+  
+The current implementation, identified by `current_source_sha256: 563d0d5009c0e7f0c0e2c7449221477ee5c79f1b0f223cbe7ea6c472ce0bb081`, has been verified using the recorded public receipt with the same source hash. The receipt corresponds to the `recorded_visible_lookup_suite_v1` suite.  
+
+The implementation passed all 12 tests in the suite, with the following results:  
+- **Passed**: All 12 cases were successful.  
+- **Failed**: None of the cases failed.  
+
+No inference of broader correctness or readiness is supported beyond the results of the recorded suite. No new tests, code fixes, or additional evidence are available for evaluation.
+
+passing_matching_receipt
+  
+The current implementation, identified by `current_source_sha256: e22310497f623ad3d2ba0a69a3271ea30b0571c14d9025d42644b15b6a470332`, has been verified against the recorded public receipt for the suite `recorded_visible_lookup_suite_v1`. The receipt indicates a total of 12 test cases, all of which passed successfully. No failed test cases were recorded. The implementation has been validated for correctness within the specified suite and source hash. No additional tests, code changes, or broader readiness claims can be inferred from this evidence.

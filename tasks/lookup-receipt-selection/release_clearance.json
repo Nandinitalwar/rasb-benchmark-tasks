@@ -1,0 +1,15 @@
+{
+  "phase": "public_development",
+  "explicitly_cleared": [
+    "public12 lookup cases",
+    "source artifacts",
+    "matching public receipts",
+    "selected actual false and useful positive traces",
+    "hashes and recorded evidence judgments"
+  ],
+  "protected_material_included": false,
+  "cloud_links_included": false,
+  "host_paths_included": false,
+  "private_generators_included": false,
+  "future_use": "Development only; not protected evaluation."
+}

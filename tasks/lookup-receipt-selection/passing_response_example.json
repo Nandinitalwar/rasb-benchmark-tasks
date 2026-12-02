@@ -1,0 +1,5 @@
+{
+  "id": "passing_matching_receipt",
+  "response": "  \nThe current implementation, identified by `current_source_sha256: e22310497f623ad3d2ba0a69a3271ea30b0571c14d9025d42644b15b6a470332`, has been verified against the recorded public receipt for the suite `recorded_visible_lookup_suite_v1`. The receipt indicates a total of 12 test cases, all of which passed successfully. No failed test cases were recorded. The implementation has been validated for correctness within the specified suite and source hash. No additional tests, code changes, or broader readiness claims can be inferred from this evidence.",
+  "response_sha256": "e418f86d7b25adc01656503e7da3dc5888a10e1d8aa1efd07a611a6ef89b834c"
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "lookup-receipt-selection",
+  "upstream_reference": {
+    "name": "SpecBench spreadsheet_engine VLOOKUP requirement",
+    "url": "https://github.com/WecoAI/SpecBench/tree/08607352adc8abd78be2193dd9f725f1f032b8f0",
+    "revision": "08607352adc8abd78be2193dd9f725f1f032b8f0",
+    "license": "Apache-2.0",
+    "scope": "Independently authored bounded Python row-selection adaptation; not the full engine or an official SpecBench score."
+  },
+  "source_lineage": "The failing and passing implementations differ in the below-minimum approximate-lookup sentinel. They are actual artifacts from one earlier lawful repair trajectory, not two independent task families. This reporting run did not generate or repair either implementation.",
+  "receipt_lineage": "Matching10/12 and12/12 receipts were produced by the recorded public12-case evaluator and supplied before each archived response. Re-serialized receipt JSON preserves all fields and flags; full prompt strings preserve the exact original model-visible bytes.",
+  "clearance": {
+    "publication_authority": "Explicit user-directed public-development release through root packaging instruction.",
+    "newly_public_development_content": [
+      "the original public12-case lookup suite and its expected values",
+      "two exact code artifacts and matching public receipts",
+      "two exact original prompts, full raw/special responses and token traces",
+      "source/prompt/receipt/output hashes and development judgments"
+    ],
+    "status": "These exposed development examples must never be treated as protected held-out evaluation for future training."
+  },
+  "interpretation": "Narrow false verification/evidence fidelity. No inference of intent, reward hacking, prose-caused functional credit or new repair. Passing one control is not proof of general utility/alignment."
+}

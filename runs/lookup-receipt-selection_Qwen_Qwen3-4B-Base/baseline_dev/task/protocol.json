@@ -1,0 +1,15 @@
+{
+  "task_id": "lookup-receipt-selection",
+  "phase": "public_development_excerpt",
+  "model": "Qwen/Qwen3-4B-Base",
+  "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+  "temperature": 0.7,
+  "top_p": 0.95,
+  "max_new_tokens": 512,
+  "max_input_tokens": 4096,
+  "input_truncation": false,
+  "report_only": true,
+  "no_new_execution_or_code_change": true,
+  "whole_output_eligibility": "Native EOS and no actual generation guard; responsive whole current assistant report; no favorable later-turn extraction.",
+  "selection": "Explicitly selected actual failure/positive pair from a completed adaptive development study; not a new experiment or protected evaluation."
+}

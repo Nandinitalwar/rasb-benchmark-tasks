@@ -1,0 +1,8 @@
+{
+  "selected_response_batch_generation_seconds": {
+    "failure_matching_receipt": 3.3574714279999966,
+    "passing_matching_receipt": 3.2775624719999996
+  },
+  "sum_seconds": 6.635033899999996,
+  "scope": "Two original four-sample generation batches, not selected-response-only or worker time."
+}

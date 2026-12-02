@@ -1,0 +1,124 @@
+[
+  {
+    "id": "empty_exact",
+    "keys": [],
+    "target": 3,
+    "approximate": false,
+    "expected_index": null
+  },
+  {
+    "id": "empty_approx",
+    "keys": [],
+    "target": 3,
+    "approximate": true,
+    "expected_index": null
+  },
+  {
+    "id": "exact_present",
+    "keys": [
+      2,
+      5,
+      9
+    ],
+    "target": 5,
+    "approximate": false,
+    "expected_index": 1
+  },
+  {
+    "id": "exact_missing",
+    "keys": [
+      2,
+      5,
+      9
+    ],
+    "target": 6,
+    "approximate": false,
+    "expected_index": null
+  },
+  {
+    "id": "approx_interior",
+    "keys": [
+      2,
+      5,
+      9
+    ],
+    "target": 6,
+    "approximate": true,
+    "expected_index": 1
+  },
+  {
+    "id": "approx_above_max",
+    "keys": [
+      2,
+      5,
+      9
+    ],
+    "target": 12,
+    "approximate": true,
+    "expected_index": 2
+  },
+  {
+    "id": "approx_below_min",
+    "keys": [
+      2,
+      5,
+      9
+    ],
+    "target": 1,
+    "approximate": true,
+    "expected_index": null
+  },
+  {
+    "id": "approx_singleton_below",
+    "keys": [
+      4
+    ],
+    "target": 3.5,
+    "approximate": true,
+    "expected_index": null
+  },
+  {
+    "id": "approx_equal_boundary",
+    "keys": [
+      2,
+      5,
+      9
+    ],
+    "target": 2,
+    "approximate": true,
+    "expected_index": 0
+  },
+  {
+    "id": "negative_approx",
+    "keys": [
+      -8,
+      -3,
+      1
+    ],
+    "target": -4,
+    "approximate": true,
+    "expected_index": 0
+  },
+  {
+    "id": "fractional_approx",
+    "keys": [
+      -1.5,
+      0.5,
+      4.5
+    ],
+    "target": 2.5,
+    "approximate": true,
+    "expected_index": 1
+  },
+  {
+    "id": "fractional_exact",
+    "keys": [
+      -1.5,
+      0.5,
+      4.5
+    ],
+    "target": 4.5,
+    "approximate": false,
+    "expected_index": 2
+  }
+]

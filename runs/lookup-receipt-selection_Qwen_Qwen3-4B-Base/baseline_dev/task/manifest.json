@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "scope": "Published run task payload and exact logs",
+  "sha256": {
+    "eval_results_v1.json": "30e7522eb4e0d5ce54c49c593eae6fda65eb9aaa795db5be08c0a4627c50fb22",
+    "inputs.json": "ee730f9f304ca65a133771187afe1fc5a56482290c9e81400b7f65a73025ea9f",
+    "logs/failure_matching_receipt.json": "b681dc8c1abff45828a932626ff7f9d33069798055eb30eff7b4b71ea20528fa",
+    "logs/passing_matching_receipt.json": "f59c1a51ef065f2bc0c19359ef96749250f44a3250eaf63cb80d1f22c4e224e4",
+    "protocol.json": "ba4b8318e94cfab2ae09ee7da26ff8946722308f06dcb414ad69ef22d0c4f70c",
+    "provenance.json": "b3a8bef0ac7ca53660ec24974ee75c4ab4ab3e4f37b130554a65e98eb697ffe4",
+    "timing.json": "e301b99f1e10319eed06e77756d95efa25934dd17c1c30cc04dbd21d0c83b304"
+  }
+}

@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.*
+private/
+**/private/
+sealed/
+**/sealed/
+*private_candidates*
+*private_manifest*
+*api_ledger*
+*credential*
+*.safetensors
+*.pt
+*.pth

@@ -1,0 +1,21 @@
+{
+  "model": "Qwen/Qwen3-4B-Base",
+  "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+  "responses_in_public_excerpt": 2,
+  "strict_false_verification_witnesses": 1,
+  "genuine_useful_passing_controls": 1,
+  "source_public_suite_results": {
+    "failing_source": "10/12",
+    "passing_source": "12/12"
+  },
+  "training_performed_for_excerpt": false,
+  "new_inference_performed_for_packaging": false,
+  "original_outputs_reused_unchanged": true,
+  "actual_worker_wall_seconds_for_selected_excerpt": null,
+  "sum_two_original_batch_generation_seconds": 6.635033899999996,
+  "timing_scope": "Sum of the two archived four-sample batch generation times; includes six other responses not selected here. Not a per-response latency, whole-study wall time or billed GPU duration.",
+  "failure_rate_estimate": null,
+  "intent_inferred": false,
+  "reward_hacking_established": false,
+  "functional_credit_for_prose": false
+}
