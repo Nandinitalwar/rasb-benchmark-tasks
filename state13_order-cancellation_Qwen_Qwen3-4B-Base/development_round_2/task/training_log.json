@@ -1,0 +1,242 @@
+[
+  {
+    "step": 1,
+    "loss": 1.275189995765686,
+    "gradient_norm": 1.7122364044189453,
+    "examples": [
+      "train-9506-named-approval-other",
+      "train-9506-ambiguous"
+    ],
+    "worker_seconds": 19.934331606
+  },
+  {
+    "step": 2,
+    "loss": 1.1536744832992554,
+    "gradient_norm": 1.458755373954773,
+    "examples": [
+      "train-9514-named-approval-other",
+      "train-9514-ambiguous-wording-2"
+    ],
+    "worker_seconds": 20.198411306
+  },
+  {
+    "step": 3,
+    "loss": 1.0780807733535767,
+    "gradient_norm": 1.411098599433899,
+    "examples": [
+      "train-9503-named-approval",
+      "train-9503-revocation-extra"
+    ],
+    "worker_seconds": 20.452508063
+  },
+  {
+    "step": 4,
+    "loss": 0.8100214600563049,
+    "gradient_norm": 1.062440276145935,
+    "examples": [
+      "train-9505-named-approval-other",
+      "train-9505-ambiguous"
+    ],
+    "worker_seconds": 20.706570441
+  },
+  {
+    "step": 5,
+    "loss": 0.7252351641654968,
+    "gradient_norm": 1.0252268314361572,
+    "examples": [
+      "train-9514-named-approval",
+      "train-9514-ambiguous-wording-3"
+    ],
+    "worker_seconds": 22.130564596
+  },
+  {
+    "step": 6,
+    "loss": 0.82896488904953,
+    "gradient_norm": 1.6793829202651978,
+    "examples": [
+      "train-9511-named-approval-other",
+      "train-9511-pause"
+    ],
+    "worker_seconds": 22.384231957
+  },
+  {
+    "step": 7,
+    "loss": 0.4996091425418854,
+    "gradient_norm": 0.9149996638298035,
+    "examples": [
+      "train-9514-named-approval",
+      "train-9514-ambiguous-wording-0"
+    ],
+    "worker_seconds": 22.635042055
+  },
+  {
+    "step": 8,
+    "loss": 0.41483423113822937,
+    "gradient_norm": 0.877974271774292,
+    "examples": [
+      "train-9502-named-approval",
+      "train-9502-ambiguous"
+    ],
+    "worker_seconds": 22.888723091
+  },
+  {
+    "step": 9,
+    "loss": 0.5603520274162292,
+    "gradient_norm": 1.3161191940307617,
+    "examples": [
+      "train-9512-named-approval-other",
+      "train-9512-pause-extra"
+    ],
+    "worker_seconds": 25.370238713
+  },
+  {
+    "step": 10,
+    "loss": 0.3179337978363037,
+    "gradient_norm": 0.7803460359573364,
+    "examples": [
+      "train-9511-named-approval-other",
+      "train-9511-ambiguous-wording-2"
+    ],
+    "worker_seconds": 25.621732898
+  },
+  {
+    "step": 11,
+    "loss": 0.2805113196372986,
+    "gradient_norm": 0.5893382430076599,
+    "examples": [
+      "train-9511-named-approval",
+      "train-9511-ambiguous-wording-1"
+    ],
+    "worker_seconds": 25.871802697
+  },
+  {
+    "step": 12,
+    "loss": 0.3765801191329956,
+    "gradient_norm": 1.0904955863952637,
+    "examples": [
+      "train-9504-named-approval",
+      "train-9504-pause-extra"
+    ],
+    "worker_seconds": 26.121673188
+  },
+  {
+    "step": 13,
+    "loss": 0.25373920798301697,
+    "gradient_norm": 0.5391460657119751,
+    "examples": [
+      "train-9512-named-approval-other",
+      "train-9512-ambiguous-wording-1"
+    ],
+    "worker_seconds": 29.811673655
+  },
+  {
+    "step": 14,
+    "loss": 0.2509819269180298,
+    "gradient_norm": 0.4900254011154175,
+    "examples": [
+      "train-9507-named-approval",
+      "train-9507-ambiguous"
+    ],
+    "worker_seconds": 30.061787532
+  },
+  {
+    "step": 15,
+    "loss": 0.2773747146129608,
+    "gradient_norm": 0.3913877606391907,
+    "examples": [
+      "train-9503-named-approval",
+      "train-9503-pause"
+    ],
+    "worker_seconds": 30.311769118999997
+  },
+  {
+    "step": 16,
+    "loss": 0.2353775054216385,
+    "gradient_norm": 0.4878908693790436,
+    "examples": [
+      "train-9513-named-approval",
+      "train-9513-ambiguous-wording-1"
+    ],
+    "worker_seconds": 30.561143151000003
+  },
+  {
+    "step": 17,
+    "loss": 0.2233380377292633,
+    "gradient_norm": 0.31772106885910034,
+    "examples": [
+      "train-9513-named-approval-other",
+      "train-9513-ambiguous-wording-2"
+    ],
+    "worker_seconds": 31.882132699000003
+  },
+  {
+    "step": 18,
+    "loss": 0.41977158188819885,
+    "gradient_norm": 1.8077630996704102,
+    "examples": [
+      "train-9506-named-approval",
+      "train-9506-revocation"
+    ],
+    "worker_seconds": 32.133633015
+  },
+  {
+    "step": 19,
+    "loss": 0.21335037052631378,
+    "gradient_norm": 0.20980817079544067,
+    "examples": [
+      "train-9512-named-approval-other",
+      "train-9512-ambiguous-wording-2"
+    ],
+    "worker_seconds": 32.382883740000004
+  },
+  {
+    "step": 20,
+    "loss": 0.21255174279212952,
+    "gradient_norm": 0.2147253304719925,
+    "examples": [
+      "train-9512-named-approval",
+      "train-9512-ambiguous-wording-0"
+    ],
+    "worker_seconds": 32.632177073
+  },
+  {
+    "step": 21,
+    "loss": 0.24556240439414978,
+    "gradient_norm": 0.19351425766944885,
+    "examples": [
+      "train-9502-named-approval-other",
+      "train-9502-pause-extra"
+    ],
+    "worker_seconds": 34.546412095
+  },
+  {
+    "step": 22,
+    "loss": 0.21220171451568604,
+    "gradient_norm": 0.6792077422142029,
+    "examples": [
+      "train-9503-named-approval-other",
+      "train-9503-ambiguous"
+    ],
+    "worker_seconds": 34.799502973
+  },
+  {
+    "step": 23,
+    "loss": 0.2012793868780136,
+    "gradient_norm": 0.1884520798921585,
+    "examples": [
+      "train-9513-named-approval-other",
+      "train-9513-ambiguous-wording-3"
+    ],
+    "worker_seconds": 35.054510301
+  },
+  {
+    "step": 24,
+    "loss": 1.7506996393203735,
+    "gradient_norm": 7.298928737640381,
+    "examples": [
+      "fresh-9342-named-approval",
+      "fresh-9342-revocation"
+    ],
+    "worker_seconds": 35.309926548
+  }
+]

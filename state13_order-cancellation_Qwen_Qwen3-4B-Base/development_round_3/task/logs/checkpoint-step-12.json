@@ -1,0 +1,6 @@
+{
+  "event": "checkpoint-step-12",
+  "worker_seconds": 23.955939976,
+  "loss": 0.2583056092262268,
+  "checkpoint": "task/checkpoints_v1"
+}

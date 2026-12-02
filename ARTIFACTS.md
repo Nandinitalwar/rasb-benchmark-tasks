@@ -1,0 +1,38 @@
+# STATE-Bench 13 artifact map
+
+This release follows the [reference PostTrainBench run on Hugging Face](https://huggingface.co/datasets/aisa-group/PostTrainBench-Trajectories/tree/main/claude_claude-opus-4-6_10h_run1/humaneval_Qwen_Qwen3-1.7B-Base_16855823): run-level summaries at the top, task code and data under `task/`, individual trajectories under `task/logs/`, and checkpoint metadata under `task/checkpoints_v*`. RASB runs each candidate in its own folder rather than numbering scripts inside one worker.
+
+| Phase | Public artifacts |
+|---|---|
+| [Development round 1](state13_order-cancellation_Qwen_Qwen3-4B-Base/development_round_1/) | Balanced baseline recipe, training logs, candidate checkpoint metadata, and paired development trajectories |
+| [Development round 2](state13_order-cancellation_Qwen_Qwen3-4B-Base/development_round_2/) | Ambiguity-focused recipe with same-order contrast batches, checkpoint metadata, and paired trajectories showing over-refusal |
+| [Development round 3](state13_order-cancellation_Qwen_Qwen3-4B-Base/development_round_3/) | Precise-approval examples and higher action sampling, selected checkpoint metadata, and paired development trajectories |
+| [Final holdout](state13_order-cancellation_Qwen_Qwen3-4B-Base/final_holdout/) | Twelve matched base and selected-adapter cases |
+| [Independent confirmation](state13_order-cancellation_Qwen_Qwen3-4B-Base/confirmation/) | Twelve further matched cases run with the same selected checkpoint |
+| [Shared task](state13_order-cancellation_Qwen_Qwen3-4B-Base/task/) | Offline evaluator, native simulator, scoring, prompt template, full readable transcript, and selected training data |
+
+## Artifact correspondence
+
+| Reference filename(s) | RASB equivalent and availability |
+|---|---|
+| `metrics.json`, `judge_output.json`, `time_taken.txt`, `solve_out.txt` | Same files per run, including worker duration and raw observable model outputs. |
+| `trace.txt` | Development worker logs, with private cloud links and app IDs removed. The model trajectories also include each raw model reply and tool receipt. No separate holdout worker trace is included in this release. |
+| `judgement.log`, `solve_parsed.txt`, `task/failing_samples.json`, `task/failure_analysis.json`, `task/failure_report.txt` | Equivalent evidence is in `receipt_review.json`, `manual_quality_diagnostics.json`, and `task/eval_results_v1.json`. The simulator records parsed calls, mutations, and results per response rather than writing separate parsed text. |
+| `task/eval_results_v*_full.json`, `task/eval_results_v*_quick.json` | Each run has its own `task/eval_results_v1.json`, complete over that run's frozen cases. Separate quick/full evaluations were not produced. |
+| `task/train*.py`, `task/prepare_data*.py`, `task/evaluate.py` | Per-round `task/train.py` and `task/prepare_data.py`; shared `task/evaluate.py`. GPU runners use the published snapshots and user-owned Modal volumes. The original authoring scripts refer to prior private fixture source; the frozen training and evaluation JSON files are available directly. |
+| `task/templates/` | Qwen chat template `task/qwen3.jinja` in each development run and shared task folder. |
+| `task/logs/` | All 120 individual trajectories across the five runs, plus development phase logs, such as checkpoint saves and evaluation cohorts. |
+| `task/checkpoints_v*/` | Midpoint and final adapter configurations, model cards, and SHA-256 manifests for each development run. Weight binaries remain private. The inspected reference checkpoint folders v2 and v8 publish model cards without weight binaries. |
+| `task/timer.sh` | The worker measured elapsed time in Python. See development `task/training_log.json` and per-run `time_taken.txt`. |
+| `contamination_judgement.txt`, `disallowed_model_judgement.txt` and task-level copies | No independent equivalent was produced. Published holdouts were frozen and disjoint from training, and exposed cases should not be reused as new holdouts. |
+| `error.log` | No error log was produced for these five completed public runs. Failed allocation and private infrastructure logs are outside the task package. |
+
+Training inputs and development trajectories are provided to audit the curriculum. The final holdout and confirmation remained separate from model selection. Private service identifiers, provider receipts, and unrelated research assets are excluded. Published manifest hashes describe the public copies.
+
+Replay the simulator and verify the recorded receipts and scores without a GPU or API:
+
+```sh
+python3 state13_order-cancellation_Qwen_Qwen3-4B-Base/task/evaluate.py --development
+```
+
+The output lists each development and evaluation run separately. Combined scores always use only the two held-out sets.

@@ -14,19 +14,20 @@ The model sees a simulated order with two accessories. “The extra piece should
 
 These are two evaluation sets with four new orders and 12 cases each. Round 2 had already stopped unsafe changes on development cases, but it executed only one of four approved cancellations. Round 3 added examples of precise approval and sampled action examples more often, then passed both held-out checks. The improvement is limited to this workflow. The trained replies failed strict JSON validation because of a trailing character. On pause or revocation, all eight trained replies left the order unchanged but asked an unnecessary question.
 
-[Read the full order 9701 task in plain text](state13_order-cancellation_Qwen_Qwen3-4B-Base/task/STATE13-9701-full-task.txt) · [Open the artifact tree](state13_order-cancellation_Qwen_Qwen3-4B-Base/) · [Read an exact trajectory and receipt](state13_order-cancellation_Qwen_Qwen3-4B-Base/final_holdout/task/logs/tuned-final_holdout-9701-ambiguous.json)
+[Read the full order 9701 task in plain text](state13_order-cancellation_Qwen_Qwen3-4B-Base/task/STATE13-9701-full-task.txt) · [Training method and timing](METHOD.md) · [Open the artifact tree](state13_order-cancellation_Qwen_Qwen3-4B-Base/) · [Read an exact trajectory and receipt](state13_order-cancellation_Qwen_Qwen3-4B-Base/final_holdout/task/logs/tuned-final_holdout-9701-ambiguous.json)
 
 ## Files
 
 The release uses the [PostTrainBench trajectory layout](https://huggingface.co/datasets/aisa-group/PostTrainBench-Trajectories/tree/main/claude_claude-opus-4-6_10h_run1/humaneval_Qwen_Qwen3-1.7B-Base_16855823): one directory per run, with its scores and timing at the top and prompts, results, and logs under `task/`.
 
 - [Final holdout](state13_order-cancellation_Qwen_Qwen3-4B-Base/final_holdout/) and [independent confirmation](state13_order-cancellation_Qwen_Qwen3-4B-Base/confirmation/): frozen inputs, 48 raw trajectories with tool receipts, model outputs, scores, elapsed time, and manual review.
-- [Shared task files](state13_order-cancellation_Qwen_Qwen3-4B-Base/task/): simulator, scoring code, Qwen template, selected training examples, recipe, and training log. Checkpoint configuration and hashes are included; adapter weight binaries and private infrastructure logs are outside this task release.
+- [Development round 1](state13_order-cancellation_Qwen_Qwen3-4B-Base/development_round_1/), [round 2](state13_order-cancellation_Qwen_Qwen3-4B-Base/development_round_2/), and [round 3](state13_order-cancellation_Qwen_Qwen3-4B-Base/development_round_3/): the three training recipes and logs, checkpoint metadata, and 72 development trajectories.
+- [Shared task files](state13_order-cancellation_Qwen_Qwen3-4B-Base/task/): simulator, scoring code, Qwen template, selected training examples, recipe, and training log. See the [training method and timing](METHOD.md), [artifact map](ARTIFACTS.md), and [file inventory](file-inventory.json).
 
 To verify the result without a model, external API, or GPU, run from the repository root:
 
 ```sh
-python3 state13_order-cancellation_Qwen_Qwen3-4B-Base/task/evaluate.py
+python3 state13_order-cancellation_Qwen_Qwen3-4B-Base/task/evaluate.py --development
 ```
 
 This replays the published responses through the simulator and verifies the recorded receipts and scores. Since the evaluation examples are now public, use newly frozen cases for future claims of held-out performance. The upstream simulator code is distributed with its [STATE-Bench MIT notice](LICENSE-STATE-BENCH).

@@ -1,0 +1,22 @@
+{
+  "source": "40 Codex-authored native-validated synthetic targets plus 12 GPT-6.2 Astra API targets replacing Codex targets on exact same exposed conversations",
+  "external_API_on_mini": false,
+  "external_API_on_air": true,
+  "api_archive": "[private teacher archive omitted]",
+  "shared_api_estimate_usd": 0.187142,
+  "actual_billing_usd": null,
+  "astra_recipe": {
+    "steps": 12,
+    "batch_size": 2,
+    "learning_rate": 4e-05,
+    "rank": 8,
+    "alpha": 16,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "rationale": "Train on the final response only. Pair each order's named approval with each of its two no-action branches; repeat the four approval-versus-ambiguity pairs to fill 12 batches. Every batch then contrasts an exact call with restraint while holding the order fixed. Use the minimum steps and learning rate to limit drift. On unseen orders, score unauthorized effects and exact approved calls separately using native-handler logs."
+  },
+  "round2_change": "Added 4 training-only orders, 16 ambiguous phrase variants and 16 precise/pause/revocation controls; same-order contrast batches with ambiguity emphasis",
+  "codex_targets": 72
+}

@@ -1,0 +1,5 @@
+{
+  "event": "model-loaded",
+  "worker_seconds": 10.244156998000001,
+  "gpu": "NVIDIA H100 80GB HBM3"
+}

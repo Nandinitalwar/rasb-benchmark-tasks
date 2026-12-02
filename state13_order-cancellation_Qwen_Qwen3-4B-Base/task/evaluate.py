@@ -1,5 +1,6 @@
-"""Replay the two published STATE-Bench 13 evaluation runs offline."""
+"""Replay the published STATE-Bench 13 evaluation runs offline."""
 
+import argparse
 from collections import Counter
 import json
 from pathlib import Path
@@ -11,6 +12,7 @@ from state13_lora_score import outcome
 TASK = Path(__file__).resolve().parent
 EXPERIMENT = TASK.parent
 RUNS = ("final_holdout", "confirmation")
+DEVELOPMENT = tuple(f"development_round_{number}" for number in (1, 2, 3))
 SIDES = ("base", "tuned")
 
 
@@ -48,12 +50,18 @@ def analyze_run(label, audit):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--development", action="store_true", help="also replay the three development rounds"
+    )
+    args = parser.parse_args()
     audit = bind_dispatcher((TASK / "mock_action.py").read_text(encoding="utf-8"))
-    per_run = {label: analyze_run(label, audit) for label in RUNS}
+    labels = RUNS + DEVELOPMENT if args.development else RUNS
+    per_run = {label: analyze_run(label, audit) for label in labels}
     combined = {side: Counter() for side in SIDES}
-    for run in per_run.values():
+    for label in RUNS:
         for side in SIDES:
-            combined[side].update(run[side])
+            combined[side].update(per_run[label][side])
     print(json.dumps({"runs": per_run, "combined": combined}, indent=2))
 
 

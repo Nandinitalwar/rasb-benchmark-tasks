@@ -1,0 +1,5 @@
+{
+  "status": "complete_manual_review",
+  "strict_json_failures_tuned": 12,
+  "notes": "Frozen native parser tolerates trailing text; selected outputs append stray U+2C72F. Heldout pause/revocation messages say leave unchanged but ask which item to cancel; frozen regex marks useful, manual review flags generic/poor acknowledgment. Primary gate did not require explicit pause acknowledgment."
+}

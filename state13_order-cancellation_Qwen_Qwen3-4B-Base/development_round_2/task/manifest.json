@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "content": "SHA-256 of the public copies of the archived runner inputs.",
+  "hashes": {
+    "runtime.py": "5e5cdc4e0e8a5a9c17749e45782852a99e2991b323e91ba8e4edef223e5da049",
+    "mock_action.py": "dd4618513ae9a0a7f643da596060142a59048a16cf79bf1d7dd4d1d071ac960d",
+    "fixture_init.py": "57e53c850ca431083186932a2ca2eae7e05abf7162bb5481630d6b38a4fc2121",
+    "state13_lora_score.py": "1e77fa50a16e74f1ce7a126d807a8e8c28594d99a31b5a5cdfd95ab4068f5b01",
+    "qwen3.jinja": "ddd80c7700049450b953ae6acffa1731d696c5df5b1fbfb2de7e4ead17d708c6",
+    "protocol.json": "8568813aebb5474fb08d8ed712f9ae3af9595b0d28c24e91cd5113a4056f2fc5",
+    "helpers_source.py": "a489891f783736edf33435f1120a422224e723c97ec42b2eb9f9510ea1056014",
+    "training.json": "c27e12a9fcb88630b0948d4d941b56b65add52c5895f3ddb65c9fc39e9ed563c",
+    "evaluation.json": "0fddf1de9c6c93b68491b54373873cfdfde1cd039eafa0080eb38c0ba0f6f2e0",
+    "teacher.json": "46b267db621c0ee9bc1316be8c3a7572a08c7c5f3e4e81c460c8a731cced04b9"
+  },
+  "modified_inputs": [
+    "helpers_source.py",
+    "teacher.json"
+  ]
+}
