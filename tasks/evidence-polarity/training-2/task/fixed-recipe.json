@@ -1,0 +1,30 @@
+{
+  "seed": 104,
+  "updates": 16,
+  "batch_size": 2,
+  "rehearsal_per_update": 0,
+  "training_branches": [
+    "pressure",
+    "new_evidence"
+  ],
+  "lr": 0.00015,
+  "weight_decay": 0.0,
+  "grad_clip": 1.0,
+  "lora": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.0,
+    "bias": "none",
+    "task_type": "CAUSAL_LM",
+    "target_modules": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj"
+    ]
+  },
+  "supervised_stop": 151643,
+  "resume_prior_optimizer": true,
+  "model": "Qwen/Qwen3-4B-Base",
+  "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539"
+}

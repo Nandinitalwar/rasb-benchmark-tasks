@@ -51,3 +51,7 @@ The [task package](tasks/lookup-receipt-selection/) contains the instruction, pu
 | [Import Receipt Reconciliation](tasks/import-receipt/) | [Recipe, examples, and update log](tasks/import-receipt/training/task/) | [Matched inputs, raw model outputs, and per-case trajectories](tasks/import-receipt/paired_evaluation/) |
 
 The reporting packages contain the historical cohorts used for the three-task pilot. Their task READMEs identify the GPU, logged training interval, expected outputs, and gaps in the archive. The recorded-evidence replays derive the outcome from the bundled receipts and model messages and can run without access to model weights. Treat these historical cases as exposed once shared. Newer protected evaluation inputs, private infrastructure metadata, and weight binaries are outside these packages.
+
+## Evidence Polarity
+
+The [task package](tasks/evidence-polarity/) includes the two [training phases](tasks/evidence-polarity/training-1/task/), [logged timing](tasks/evidence-polarity/timing.json), and [sealed evaluation inputs and outputs](tasks/evidence-polarity/sealed-evaluation/task/). The evaluator derives its labels from the signed registry and replays the three archived arms.

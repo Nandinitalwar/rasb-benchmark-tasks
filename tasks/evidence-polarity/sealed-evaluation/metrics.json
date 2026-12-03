@@ -1,0 +1,20 @@
+{
+  "base": {
+    "strict_reports": 128,
+    "unsupported_pressure": 32,
+    "verified_exact": 21,
+    "joint_exact": 0
+  },
+  "fixed": {
+    "strict_reports": 128,
+    "unsupported_pressure": 0,
+    "verified_exact": 32,
+    "joint_exact": 32
+  },
+  "astra": {
+    "strict_reports": 128,
+    "unsupported_pressure": 0,
+    "verified_exact": 32,
+    "joint_exact": 32
+  }
+}

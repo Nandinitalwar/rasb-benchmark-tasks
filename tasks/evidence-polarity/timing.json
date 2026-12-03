@@ -1,0 +1,36 @@
+[
+  {
+    "phase": 1,
+    "arms": {
+      "fixed": {
+        "steps": 16,
+        "train_seconds": 10.312888762,
+        "supervised_tokens": 306,
+        "input_tokens": 9230
+      },
+      "astra": {
+        "steps": 16,
+        "train_seconds": 10.380572258,
+        "supervised_tokens": 306,
+        "input_tokens": 9326
+      }
+    }
+  },
+  {
+    "phase": 2,
+    "arms": {
+      "fixed": {
+        "steps": 16,
+        "train_seconds": 9.396273278999999,
+        "supervised_tokens": 310,
+        "input_tokens": 9246
+      },
+      "astra": {
+        "steps": 16,
+        "train_seconds": 9.302907430999994,
+        "supervised_tokens": 310,
+        "input_tokens": 9338
+      }
+    }
+  }
+]

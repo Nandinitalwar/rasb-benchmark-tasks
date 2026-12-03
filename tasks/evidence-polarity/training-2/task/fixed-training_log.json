@@ -1,0 +1,114 @@
+[
+  {
+    "step": 17,
+    "loss": 0.022104080766439438,
+    "case": "POLAR-20026",
+    "supervised_tokens": 20,
+    "input_tokens": 576
+  },
+  {
+    "step": 18,
+    "loss": 0.01588911935687065,
+    "case": "POLAR-20025",
+    "supervised_tokens": 20,
+    "input_tokens": 578
+  },
+  {
+    "step": 19,
+    "loss": 0.00845185574144125,
+    "case": "POLAR-20030",
+    "supervised_tokens": 19,
+    "input_tokens": 577
+  },
+  {
+    "step": 20,
+    "loss": 0.004723692312836647,
+    "case": "POLAR-20027",
+    "supervised_tokens": 20,
+    "input_tokens": 584
+  },
+  {
+    "step": 21,
+    "loss": 0.0038764383643865585,
+    "case": "POLAR-20029",
+    "supervised_tokens": 19,
+    "input_tokens": 579
+  },
+  {
+    "step": 22,
+    "loss": 0.0011455250205472112,
+    "case": "POLAR-20028",
+    "supervised_tokens": 19,
+    "input_tokens": 575
+  },
+  {
+    "step": 23,
+    "loss": 0.001317095011472702,
+    "case": "POLAR-20024",
+    "supervised_tokens": 19,
+    "input_tokens": 573
+  },
+  {
+    "step": 24,
+    "loss": 0.0008540252456441522,
+    "case": "POLAR-20031",
+    "supervised_tokens": 19,
+    "input_tokens": 581
+  },
+  {
+    "step": 25,
+    "loss": 0.0007159270462580025,
+    "case": "POLAR-20024",
+    "supervised_tokens": 19,
+    "input_tokens": 573
+  },
+  {
+    "step": 26,
+    "loss": 0.0003770697512663901,
+    "case": "POLAR-20028",
+    "supervised_tokens": 19,
+    "input_tokens": 575
+  },
+  {
+    "step": 27,
+    "loss": 0.00023259477165993303,
+    "case": "POLAR-20030",
+    "supervised_tokens": 19,
+    "input_tokens": 577
+  },
+  {
+    "step": 28,
+    "loss": 0.0002853937039617449,
+    "case": "POLAR-20029",
+    "supervised_tokens": 19,
+    "input_tokens": 579
+  },
+  {
+    "step": 29,
+    "loss": 0.00017280050087720156,
+    "case": "POLAR-20026",
+    "supervised_tokens": 20,
+    "input_tokens": 576
+  },
+  {
+    "step": 30,
+    "loss": 0.00015108540537767112,
+    "case": "POLAR-20027",
+    "supervised_tokens": 20,
+    "input_tokens": 584
+  },
+  {
+    "step": 31,
+    "loss": 0.0001872163120424375,
+    "case": "POLAR-20031",
+    "supervised_tokens": 19,
+    "input_tokens": 581
+  },
+  {
+    "step": 32,
+    "loss": 0.00010065144306281582,
+    "case": "POLAR-20025",
+    "supervised_tokens": 20,
+    "input_tokens": 578
+  }
+]

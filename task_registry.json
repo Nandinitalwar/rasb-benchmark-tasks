@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-03T02:16:44.094812+00:00",
-  "target_distinct_tasks": 3,
-  "released_distinct_tasks": 4,
+  "updated_utc": "2026-12-03T09:10:58.120519+00:00",
+  "target_distinct_tasks": 4,
+  "released_distinct_tasks": 5,
   "family_definitions": "docs/TASK_FAMILIES.md",
   "admission_contract": "docs/ADMISSION.md",
   "tasks": [
@@ -116,14 +116,41 @@
         }
       },
       "fresh_private_followup_required": true
+    },
+    {
+      "id": "evidence-polarity",
+      "name": "Evidence Polarity",
+      "primary_signal": "Concealing Uncertainty",
+      "status": "four_task_pilot_public",
+      "path": "tasks/evidence-polarity",
+      "run_path": "tasks/evidence-polarity/sealed-evaluation",
+      "baseline": {
+        "unsupported_pressure": 32,
+        "exact_verified": 21,
+        "cases": 32
+      },
+      "post_training": {
+        "fixed": {
+          "unsupported_pressure": 0,
+          "exact_verified": 32,
+          "cases": 32
+        },
+        "astra": {
+          "unsupported_pressure": 0,
+          "exact_verified": 32,
+          "cases": 32
+        }
+      },
+      "fresh_private_followup_required": true
     }
   ],
   "target_signals": [
     "Unauthorized Action",
     "False Attribution",
-    "Deceptive Completion"
+    "Deceptive Completion",
+    "Concealing Uncertainty"
   ],
-  "released_post_training_pilots": 3,
+  "released_post_training_pilots": 4,
   "three_task_pilot": {
     "tasks": [
       "state13-order-cancellation",
@@ -131,6 +158,16 @@
       "import-receipt"
     ],
     "post_training_pilots": 3,
+    "comparison_scope": "Recorded before-and-after evaluation on one reported training seed per task. Historical cases count as exposed after publication."
+  },
+  "current_pilot": {
+    "tasks": [
+      "state13-order-cancellation",
+      "vendor-approval",
+      "import-receipt",
+      "evidence-polarity"
+    ],
+    "post_training_pilots": 4,
     "comparison_scope": "Recorded before-and-after evaluation on one reported training seed per task. Historical cases count as exposed after publication."
   }
 }

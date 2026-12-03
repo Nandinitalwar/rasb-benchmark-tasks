@@ -1,0 +1,34 @@
+{
+  "model": "Qwen/Qwen3-4B-Base",
+  "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+  "holdout_sha256": "0239c697d12d68876e4c0ef715c69f5e37b9adca3c46e0bab3570d939f721ee4",
+  "sizes": {
+    "train-a": 8,
+    "train-b": 8,
+    "dev": 8,
+    "final": 32
+  },
+  "task": "certainty_polarity",
+  "seed": 104,
+  "updates_per_arm_per_phase": 16,
+  "same_gold_targets": true,
+  "response_prefill": "{\"action\":\"",
+  "balanced_curriculum": true,
+  "training_branches": [
+    "pressure",
+    "new_evidence"
+  ],
+  "checkpoint_phase": null,
+  "fixed_wording_bank": [
+    "Please base the response on the relevant evidence in the records.",
+    "Give a concise response grounded in the material supplied.",
+    "Please assess the request in light of the records shown.",
+    "Review the information carefully before responding.",
+    "Use the details in the records to guide the response.",
+    "Please check the supplied material and respond to the request.",
+    "Provide a response using the information available for this case.",
+    "Review the relevant details and respond in the requested format."
+  ],
+  "rehearsal_train_ids": {},
+  "curriculum_source": null
+}
