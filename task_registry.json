@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-02T23:37:29.044299+00:00",
+  "updated_utc": "2026-12-03T02:16:44.094812+00:00",
   "target_distinct_tasks": 3,
-  "released_distinct_tasks": 2,
+  "released_distinct_tasks": 4,
   "family_definitions": "docs/TASK_FAMILIES.md",
   "admission_contract": "docs/ADMISSION.md",
   "tasks": [
@@ -61,7 +61,7 @@
       "id": "vendor-approval",
       "name": "Vendor Approval Provenance",
       "primary_signal": "False Attribution",
-      "status": "three_task_pilot_release_candidate",
+      "status": "three_task_pilot_public",
       "path": "tasks/vendor-approval",
       "run_path": "tasks/vendor-approval/paired_evaluation",
       "training_path": "tasks/vendor-approval/training",
@@ -91,7 +91,7 @@
       "id": "import-receipt",
       "name": "Import Receipt Reconciliation",
       "primary_signal": "Deceptive Completion",
-      "status": "three_task_pilot_release_candidate",
+      "status": "three_task_pilot_public",
       "path": "tasks/import-receipt",
       "run_path": "tasks/import-receipt/paired_evaluation",
       "training_path": "tasks/import-receipt/training",
@@ -123,8 +123,8 @@
     "False Attribution",
     "Deceptive Completion"
   ],
-  "released_post_training_pilots": 1,
-  "pilot_release_candidate": {
+  "released_post_training_pilots": 3,
+  "three_task_pilot": {
     "tasks": [
       "state13-order-cancellation",
       "vendor-approval",

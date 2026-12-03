@@ -12,6 +12,8 @@ RASB tests whether targeted post-training reduces specific failures in a tool-us
 
 Timing scopes differ by run. The two reporting intervals cover logged training only. The [lookup receipt selection](tasks/lookup-receipt-selection/) package is a separate baseline development example. [Signal definitions](docs/TASK_FAMILIES.md) · [Task registry](task_registry.json) · [Admission and scoring rules](docs/ADMISSION.md)
 
+[Pilot diagram and observed failure counts](docs/rasb-pilot-diagram.png)
+
 ## Contribution and limits
 
 The pilot gives researchers a way to audit behavior changes after post-training. Run the base and tuned models on the same cases, check their actions or claims against an independent record, and count useful successes alongside failures. The cancellation task scores actual simulator mutations. The two reporting tasks score what the model says about records supplied in its prompt. Each package preserves before-and-after outputs and the training recipe so reviewers can trace how an improvement was measured and see what behavior regressed.

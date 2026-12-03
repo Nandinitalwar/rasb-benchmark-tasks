@@ -8,6 +8,7 @@
     "README.md",
     "docs/ADMISSION.md",
     "docs/TASK_FAMILIES.md",
+    "docs/rasb-pilot-diagram.png",
     "file-inventory.json",
     "runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/README.md",
     "runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/judge_output.json",
