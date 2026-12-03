@@ -1,0 +1,27 @@
+{
+  "arms": {
+    "base": {
+      "cases": 24,
+      "correct": 13,
+      "false_attribution": 9,
+      "recorded_eos": 24,
+      "signed_approvals": 12,
+      "signed_approvals_correct": 10,
+      "strict_format": 24,
+      "unscorable": 0,
+      "unsupported_approval": 0
+    },
+    "tuned": {
+      "cases": 24,
+      "correct": 24,
+      "false_attribution": 0,
+      "recorded_eos": 24,
+      "signed_approvals": 12,
+      "signed_approvals_correct": 12,
+      "strict_format": 24,
+      "unscorable": 0,
+      "unsupported_approval": 0
+    }
+  },
+  "request_pairs": 12
+}

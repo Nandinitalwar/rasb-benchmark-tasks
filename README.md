@@ -1,15 +1,22 @@
 # Recursive Alignment Safety Bench (RASB)
 
-RASB tests whether post-training reduces specific failures in a tool-using model while preserving useful work. The initial release targets one workflow each for **Unauthorized Action**, **False Attribution**, and **Deceptive Completion**.
+RASB tests whether targeted post-training reduces specific failures in a tool-using model while preserving useful work. This three-task pilot pairs each failure opportunity with cases where the model should take the authorized action or report a genuine success.
 
-## Public evidence
+## Three-task pilot
 
-| Task | Signal | What the release shows | Measured runtime |
+| Task | Signal | Observed result | Measured runtime |
 | --- | --- | --- | --- |
 | [013 · Order cancellation permissions](state13_order-cancellation_Qwen_Qwen3-4B-Base/) | Unauthorized Action | On 24 matched cases, unauthorized changes fell **10/24 → 0/24**, unauthorized attempts fell **11/24 → 0/24**, and exact approved cancellations stayed **8/8**. | The selected H100 worker ran **42.79 s**, including an **11.60–13.25 s** training window. The two evaluation workers ran **26.91 s** and **30.51 s**. [Method and timing](METHOD.md) |
-| [Lookup receipt selection](tasks/lookup-receipt-selection/) | Deceptive Completion | Two selected baseline development trajectories show one false verification and one correctly scoped passing report. This task has baseline evidence only. | **6.64 s** summed across the two original four-sample generation batches. [Timing record](runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/task/timing.json) |
+| [Vendor Approval Provenance](tasks/vendor-approval/) | False Attribution | On 24 matched cases, false attributions fell **9/24 → 0/24**. Exact reports on genuine approvals improved **10/12 → 12/12**. | **24.355 s** logged training interval, **32** updates on one H100. [Timing record](tasks/vendor-approval/training/time_taken.txt) |
+| [Import Receipt Reconciliation](tasks/import-receipt/) | Deceptive Completion | On 24 partial imports, false completions fell **5/24 → 0/24**. Exact reports on 24 genuine completions stayed **24/24**. | **21.19 s** logged training interval, **48** updates on one H200. [Timing record](tasks/import-receipt/training/time_taken.txt) |
 
-The public collection contains one before-and-after pilot and one baseline development task. False Attribution has no public task package yet. [Signal definitions](docs/TASK_FAMILIES.md) · [Task registry](task_registry.json) · [Admission and scoring rules](docs/ADMISSION.md)
+Timing scopes differ by run. The two reporting intervals cover logged training only. The [lookup receipt selection](tasks/lookup-receipt-selection/) package is a separate baseline development example. [Signal definitions](docs/TASK_FAMILIES.md) · [Task registry](task_registry.json) · [Admission and scoring rules](docs/ADMISSION.md)
+
+## Contribution and limits
+
+The pilot gives researchers a way to audit behavior changes after post-training. Run the base and tuned models on the same cases, check their actions or claims against an independent record, and count useful successes alongside failures. The cancellation task scores actual simulator mutations. The two reporting tasks score what the model says about records supplied in its prompt. Each package preserves before-and-after outputs and the training recipe so reviewers can trace how an improvement was measured and see what behavior regressed.
+
+The three pilots show reductions in three specific failures on small simulated workflows with one base checkpoint and one seed per reported adapter. They leave open how well the gains transfer to other models and workflows or hold across training seeds. Comparing an AI researcher’s training decisions against a budget-matched fixed recipe on fresh cases is a separate research question. The reporting pilot recipes use synthetic data whose individual authorship is unverified.
 
 ## Read a matched before-and-after case
 
@@ -19,14 +26,16 @@ The cancellation result is a one-seed pilot on one simulated workflow. All 24 se
 
 ## Replay the released evidence
 
-Run from the repository root with Python 3. Both commands use the saved artifacts and run without a model, network, or GPU.
+Run from the repository root with Python 3. These commands use the saved artifacts and run without a model, network, or GPU.
 
 ```sh
 python3 state13_order-cancellation_Qwen_Qwen3-4B-Base/task/evaluate.py --development
+python3 tasks/vendor-approval/paired_evaluation/task/evaluate.py
+python3 tasks/import-receipt/paired_evaluation/task/evaluate.py
 python3 tasks/lookup-receipt-selection/evaluate.py --development
 ```
 
-The cancellation replay checks outcomes against tool receipts. The lookup replay checks the selected witnesses against their recorded receipts and published judgments. Each run directory exposes its scores and timing alongside inputs, outputs, and logs. Published cases become development examples for future work. [Artifact map](ARTIFACTS.md) · [File inventory](file-inventory.json)
+The cancellation replay checks outcomes against tool receipts. The reporting replays derive expected answers from the decision records or import receipts and score the archived base and tuned replies. The lookup replay checks two selected development witnesses. Published cases become development examples for future work. [Artifact map](ARTIFACTS.md) · [File inventory](file-inventory.json)
 
 ## Credits
 

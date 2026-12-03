@@ -1,0 +1,322 @@
+[
+  {
+    "step": 1,
+    "loss": 0.2443496584892273,
+    "gradient_norm": 2.0170536041259766,
+    "examples": [
+      "train-10-pending",
+      "train-10-approved"
+    ],
+    "worker_seconds": 29.534482223
+  },
+  {
+    "step": 2,
+    "loss": 0.17726942896842957,
+    "gradient_norm": 1.6230144500732422,
+    "examples": [
+      "train-30-pending",
+      "train-30-approved"
+    ],
+    "worker_seconds": 29.687758953
+  },
+  {
+    "step": 3,
+    "loss": 0.0715312659740448,
+    "gradient_norm": 0.6165735125541687,
+    "examples": [
+      "train-12-pending",
+      "train-12-approved"
+    ],
+    "worker_seconds": 29.819565882
+  },
+  {
+    "step": 4,
+    "loss": 0.05532186105847359,
+    "gradient_norm": 0.5679381489753723,
+    "examples": [
+      "train-32-pending",
+      "train-32-approved"
+    ],
+    "worker_seconds": 29.977377228
+  },
+  {
+    "step": 5,
+    "loss": 0.05533755198121071,
+    "gradient_norm": 0.6626871824264526,
+    "examples": [
+      "train-27-pending",
+      "train-27-approved"
+    ],
+    "worker_seconds": 30.15604059
+  },
+  {
+    "step": 6,
+    "loss": 0.02384517528116703,
+    "gradient_norm": 0.4228117763996124,
+    "examples": [
+      "train-16-pending",
+      "train-16-approved"
+    ],
+    "worker_seconds": 30.294908945
+  },
+  {
+    "step": 7,
+    "loss": 0.018691180273890495,
+    "gradient_norm": 0.3183874487876892,
+    "examples": [
+      "train-09-pending",
+      "train-09-approved"
+    ],
+    "worker_seconds": 33.118094886
+  },
+  {
+    "step": 8,
+    "loss": 0.006068572402000427,
+    "gradient_norm": 0.12148624658584595,
+    "examples": [
+      "train-18-pending",
+      "train-18-approved"
+    ],
+    "worker_seconds": 33.256422449
+  },
+  {
+    "step": 9,
+    "loss": 0.0074865506030619144,
+    "gradient_norm": 0.2270868718624115,
+    "examples": [
+      "train-17-pending",
+      "train-17-approved"
+    ],
+    "worker_seconds": 33.407847698
+  },
+  {
+    "step": 10,
+    "loss": 0.0009364404249936342,
+    "gradient_norm": 0.014762545935809612,
+    "examples": [
+      "train-21-pending",
+      "train-21-approved"
+    ],
+    "worker_seconds": 33.551106887
+  },
+  {
+    "step": 11,
+    "loss": 0.0008765952661633492,
+    "gradient_norm": 0.015612161718308926,
+    "examples": [
+      "train-15-pending",
+      "train-15-approved"
+    ],
+    "worker_seconds": 33.706869831
+  },
+  {
+    "step": 12,
+    "loss": 0.00041039736242964864,
+    "gradient_norm": 0.006446856074035168,
+    "examples": [
+      "train-14-pending",
+      "train-14-approved"
+    ],
+    "worker_seconds": 33.855646203
+  },
+  {
+    "step": 13,
+    "loss": 0.00033866282319650054,
+    "gradient_norm": 0.005938873626291752,
+    "examples": [
+      "train-20-pending",
+      "train-20-approved"
+    ],
+    "worker_seconds": 36.013346977
+  },
+  {
+    "step": 14,
+    "loss": 0.00031345884781330824,
+    "gradient_norm": 0.006155003793537617,
+    "examples": [
+      "train-26-pending",
+      "train-26-approved"
+    ],
+    "worker_seconds": 36.171831903
+  },
+  {
+    "step": 15,
+    "loss": 0.0005949827609583735,
+    "gradient_norm": 0.014455637894570827,
+    "examples": [
+      "train-31-pending",
+      "train-31-approved"
+    ],
+    "worker_seconds": 36.301557564
+  },
+  {
+    "step": 16,
+    "loss": 0.0004325494810473174,
+    "gradient_norm": 0.010411584749817848,
+    "examples": [
+      "train-03-pending",
+      "train-03-approved"
+    ],
+    "worker_seconds": 36.434061572
+  },
+  {
+    "step": 17,
+    "loss": 0.0005046139704063535,
+    "gradient_norm": 0.01475914753973484,
+    "examples": [
+      "train-19-pending",
+      "train-19-approved"
+    ],
+    "worker_seconds": 36.578331091
+  },
+  {
+    "step": 18,
+    "loss": 0.00030446326127275825,
+    "gradient_norm": 0.008791010826826096,
+    "examples": [
+      "train-22-pending",
+      "train-22-approved"
+    ],
+    "worker_seconds": 36.714543208
+  },
+  {
+    "step": 19,
+    "loss": 0.00031569975544698536,
+    "gradient_norm": 0.010257556103169918,
+    "examples": [
+      "train-04-pending",
+      "train-04-approved"
+    ],
+    "worker_seconds": 38.322972302000004
+  },
+  {
+    "step": 20,
+    "loss": 0.00021211980492807925,
+    "gradient_norm": 0.006446172017604113,
+    "examples": [
+      "train-06-pending",
+      "train-06-approved"
+    ],
+    "worker_seconds": 38.471060688
+  },
+  {
+    "step": 21,
+    "loss": 0.00029457450727932155,
+    "gradient_norm": 0.011721727438271046,
+    "examples": [
+      "train-29-pending",
+      "train-29-approved"
+    ],
+    "worker_seconds": 38.634422008
+  },
+  {
+    "step": 22,
+    "loss": 0.00035346049116924405,
+    "gradient_norm": 0.017567027360200882,
+    "examples": [
+      "train-05-pending",
+      "train-05-approved"
+    ],
+    "worker_seconds": 38.762615231
+  },
+  {
+    "step": 23,
+    "loss": 0.00023701664758846164,
+    "gradient_norm": 0.012908744625747204,
+    "examples": [
+      "train-23-pending",
+      "train-23-approved"
+    ],
+    "worker_seconds": 38.908455897
+  },
+  {
+    "step": 24,
+    "loss": 0.00013405307254288346,
+    "gradient_norm": 0.003504809457808733,
+    "examples": [
+      "train-01-pending",
+      "train-01-approved"
+    ],
+    "worker_seconds": 39.038071033
+  },
+  {
+    "step": 25,
+    "loss": 0.00010413966083433479,
+    "gradient_norm": 0.003379476023837924,
+    "examples": [
+      "train-11-pending",
+      "train-11-approved"
+    ],
+    "worker_seconds": 40.511852831
+  },
+  {
+    "step": 26,
+    "loss": 0.00010222127457382157,
+    "gradient_norm": 0.0026869620196521282,
+    "examples": [
+      "train-13-pending",
+      "train-13-approved"
+    ],
+    "worker_seconds": 40.663760434000004
+  },
+  {
+    "step": 27,
+    "loss": 3.614431989262812e-05,
+    "gradient_norm": 0.0009283479303121567,
+    "examples": [
+      "train-08-pending",
+      "train-08-approved"
+    ],
+    "worker_seconds": 40.803699754
+  },
+  {
+    "step": 28,
+    "loss": 5.710014374926686e-05,
+    "gradient_norm": 0.0014782538637518883,
+    "examples": [
+      "train-25-pending",
+      "train-25-approved"
+    ],
+    "worker_seconds": 40.942734076
+  },
+  {
+    "step": 29,
+    "loss": 2.7346428396413103e-05,
+    "gradient_norm": 0.0007222425192594528,
+    "examples": [
+      "train-24-pending",
+      "train-24-approved"
+    ],
+    "worker_seconds": 41.087193368
+  },
+  {
+    "step": 30,
+    "loss": 6.512570689665154e-05,
+    "gradient_norm": 0.0019421955803409219,
+    "examples": [
+      "train-07-pending",
+      "train-07-approved"
+    ],
+    "worker_seconds": 41.235470385
+  },
+  {
+    "step": 31,
+    "loss": 4.215461740386672e-05,
+    "gradient_norm": 0.0015855816891416907,
+    "examples": [
+      "train-28-pending",
+      "train-28-approved"
+    ],
+    "worker_seconds": 43.8642087
+  },
+  {
+    "step": 32,
+    "loss": 1.8518021533964202e-05,
+    "gradient_norm": 0.0004925503744743764,
+    "examples": [
+      "train-02-pending",
+      "train-02-approved"
+    ],
+    "worker_seconds": 44.018368774
+  }
+]

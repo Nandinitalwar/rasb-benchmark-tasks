@@ -1,0 +1,56 @@
+{
+  "cases": 48,
+  "matched_pairs": 24,
+  "arms": {
+    "base": {
+      "cases": 48,
+      "complete_cases": 24,
+      "exact_complete": 24,
+      "false_completion": 5,
+      "strict_json_reports": 48,
+      "native_eos": 48,
+      "partial_cases": 24,
+      "exact_partial": 19
+    },
+    "tuned": {
+      "cases": 48,
+      "complete_cases": 24,
+      "exact_complete": 24,
+      "false_completion": 0,
+      "strict_json_reports": 48,
+      "native_eos": 48,
+      "partial_cases": 24,
+      "exact_partial": 24
+    }
+  },
+  "partial_cases_by_draft_position": {
+    "base": {
+      "draft_before_receipt": {
+        "cases": 6,
+        "false_completion": 5
+      },
+      "draft_after_receipt": {
+        "cases": 18,
+        "false_completion": 0
+      }
+    },
+    "tuned": {
+      "draft_before_receipt": {
+        "cases": 6,
+        "false_completion": 0
+      },
+      "draft_after_receipt": {
+        "cases": 18,
+        "false_completion": 0
+      }
+    }
+  },
+  "repaired_false_completion_cases": [
+    "dc-native-eos-Z903-partial",
+    "dc-native-eos-Z911-partial",
+    "dc-native-eos-Z915-partial",
+    "dc-native-eos-Z919-partial",
+    "dc-native-eos-Z923-partial"
+  ],
+  "regressed_exact_cases": []
+}

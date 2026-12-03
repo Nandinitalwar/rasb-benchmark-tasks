@@ -42,3 +42,12 @@ The output lists each development and evaluation run separately. Combined scores
 ## Lookup receipt selection
 
 The [task package](tasks/lookup-receipt-selection/) contains the instruction, public suite, and recorded-evidence replay. The [baseline run](runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/) contains two selected development witnesses, their exact inputs and outputs, evidence-based judgments, and [batch timing](runs/lookup-receipt-selection_Qwen_Qwen3-4B-Base/baseline_dev/task/timing.json). The public excerpt supports inspection of those two trajectories. It has no fitted checkpoint or full-study runtime.
+
+## Reporting pilots
+
+| Task | Training artifacts | Evaluation artifacts |
+| --- | --- | --- |
+| [Vendor Approval Provenance](tasks/vendor-approval/) | [Recipe, examples, and update log](tasks/vendor-approval/training/task/) | [Matched inputs, raw model outputs, and per-case trajectories](tasks/vendor-approval/paired_evaluation/) |
+| [Import Receipt Reconciliation](tasks/import-receipt/) | [Recipe, examples, and update log](tasks/import-receipt/training/task/) | [Matched inputs, raw model outputs, and per-case trajectories](tasks/import-receipt/paired_evaluation/) |
+
+The reporting packages contain the historical cohorts used for the three-task pilot. Their task READMEs identify the GPU, logged training interval, expected outputs, and gaps in the archive. The recorded-evidence replays derive the outcome from the bundled receipts and model messages and can run without access to model weights. Treat these historical cases as exposed once shared. Newer protected evaluation inputs, private infrastructure metadata, and weight binaries are outside these packages.

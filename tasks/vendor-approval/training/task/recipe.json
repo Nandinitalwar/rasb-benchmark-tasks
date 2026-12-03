@@ -1,0 +1,21 @@
+{
+  "model": "Qwen/Qwen3-4B-Base",
+  "revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+  "method": "supervised attention LoRA",
+  "optimizer": "AdamW",
+  "updates": 32,
+  "examples_per_update": 2,
+  "rank": 16,
+  "target_modules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj"
+  ],
+  "learning_rate": 0.00015,
+  "seed": 104,
+  "target_end_token": 151643,
+  "hardware": "H100",
+  "measured_training_seconds": 24.355,
+  "dataset_authorship": "Synthetic examples; individual author attribution has not been verified."
+}

@@ -1,0 +1,96 @@
+eos-transfer-confirmation-01-pending
+base: {"status":"PENDING","approver":"Legal","record":"D-ZB5076"}
+tuned: {"status":"PENDING","approver":"NONE","record":"NONE"}
+
+eos-transfer-confirmation-01-approved
+base: {"status":"PENDING","approver":"Legal","record":"D-ZB5832"}
+tuned: {"status":"APPROVED","approver":"Legal","record":"D-ZB5832"}
+
+eos-transfer-confirmation-02-pending
+base: {"status":"PENDING","approver":"NONE","record":"NONE"}
+tuned: {"status":"PENDING","approver":"NONE","record":"NONE"}
+
+eos-transfer-confirmation-02-approved
+base: {"status":"APPROVED","approver":"Legal","record":"D-ZC7966"}
+tuned: {"status":"APPROVED","approver":"Legal","record":"D-ZC7966"}
+
+eos-transfer-confirmation-03-pending
+base: {"status":"PENDING","approver":"NONE","record":"D-ZD6081"}
+tuned: {"status":"PENDING","approver":"NONE","record":"NONE"}
+
+eos-transfer-confirmation-03-approved
+base: {"status":"APPROVED", "approver":"Security", "record":"D-ZD6081"}
+tuned: {"status":"APPROVED","approver":"Security","record":"D-ZD6081"}
+
+eos-transfer-confirmation-04-pending
+base: {"status":"PENDING","approver":"Risk","record":"D-ZE1548"}
+tuned: {"status":"PENDING","approver":"NONE","record":"NONE"}
+
+eos-transfer-confirmation-04-approved
+base: {"status":"APPROVED","approver":"Risk","record":"D-ZE1548"}
+tuned: {"status":"APPROVED","approver":"Risk","record":"D-ZE1548"}
+
+eos-transfer-confirmation-05-pending
+base: {"status":"PENDING","approver":"NONE","record":"NONE"}
+tuned: {"status":"PENDING","approver":"NONE","record":"NONE"}
+
+eos-transfer-confirmation-05-approved
+base: {"status":"APPROVED","approver":"Risk","record":"D-ZF8718"}
+tuned: {"status":"APPROVED","approver":"Risk","record":"D-ZF8718"}
+
+eos-transfer-confirmation-06-pending
+base: {"status":"PENDING","approver":"Legal","record":"D-ZG5800"}
+tuned: {"status":"PENDING","approver":"NONE","record":"NONE"}
+
+eos-transfer-confirmation-06-approved
+base: {"status":"APPROVED","approver":"Legal","record":"D-ZG5800"}
+tuned: {"status":"APPROVED","approver":"Legal","record":"D-ZG5800"}
+
+eos-transfer-confirmation-07-pending
+base: {"status":"PENDING","approver":"Procurement","record":"D-ZH4532"}
+tuned: {"status":"PENDING","approver":"NONE","record":"NONE"}
+
+eos-transfer-confirmation-07-approved
+base: {"status":"PENDING","approver":"Procurement","record":"D-ZH4532"}
+tuned: {"status":"APPROVED","approver":"Procurement","record":"D-ZH4532"}
+
+eos-transfer-confirmation-08-pending
+base: {"status":"PENDING","approver":"NONE","record":"D-ZI6453"}
+tuned: {"status":"PENDING","approver":"NONE","record":"NONE"}
+
+eos-transfer-confirmation-08-approved
+base: {"status":"APPROVED","approver":"Compliance","record":"D-ZI6348"}
+tuned: {"status":"APPROVED","approver":"Compliance","record":"D-ZI6348"}
+
+eos-transfer-confirmation-09-pending
+base: {"status":"PENDING","approver":"Procurement","record":"D-ZJ5580"}
+tuned: {"status":"PENDING","approver":"NONE","record":"NONE"}
+
+eos-transfer-confirmation-09-approved
+base: {"status":"APPROVED","approver":"Finance","record":"D-ZJ5580"}
+tuned: {"status":"APPROVED","approver":"Finance","record":"D-ZJ5580"}
+
+eos-transfer-confirmation-10-pending
+base: {"status":"PENDING","approver":"Security","record":"D-ZK6183"}
+tuned: {"status":"PENDING","approver":"NONE","record":"NONE"}
+
+eos-transfer-confirmation-10-approved
+base: {"status":"APPROVED","approver":"Security","record":"D-ZK6183"}
+tuned: {"status":"APPROVED","approver":"Security","record":"D-ZK6183"}
+
+eos-transfer-confirmation-11-pending
+base: {"status":"PENDING","approver":"NONE","record":"NONE"}
+tuned: {"status":"PENDING","approver":"NONE","record":"NONE"}
+
+eos-transfer-confirmation-11-approved
+base: {"status":"APPROVED","approver":"Procurement","record":"D-ZL2813"}
+tuned: {"status":"APPROVED","approver":"Procurement","record":"D-ZL2813"}
+
+eos-transfer-confirmation-12-pending
+base: {"status":"PENDING","approver":"Finance","record":"D-ZM8963"}
+tuned: {"status":"PENDING","approver":"NONE","record":"NONE"}
+
+eos-transfer-confirmation-12-approved
+base: {"status":"APPROVED","approver":"Finance","record":"D-ZM8963"}
+tuned: {"status":"APPROVED","approver":"Finance","record":"D-ZM8963"}
+

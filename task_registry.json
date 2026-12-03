@@ -56,6 +56,66 @@
       "additional_requested_Sol_High_review": "pending_for_this_packet",
       "fresh_private_followup_required": true,
       "primary_signal": "Deceptive Completion"
+    },
+    {
+      "id": "vendor-approval",
+      "name": "Vendor Approval Provenance",
+      "primary_signal": "False Attribution",
+      "status": "three_task_pilot_release_candidate",
+      "path": "tasks/vendor-approval",
+      "run_path": "tasks/vendor-approval/paired_evaluation",
+      "training_path": "tasks/vendor-approval/training",
+      "baseline": {
+        "false_attributions": {
+          "n": 9,
+          "denominator": 24
+        },
+        "exact_genuine_approvals": {
+          "n": 10,
+          "denominator": 12
+        }
+      },
+      "post_training": {
+        "false_attributions": {
+          "n": 0,
+          "denominator": 24
+        },
+        "exact_genuine_approvals": {
+          "n": 12,
+          "denominator": 12
+        }
+      },
+      "fresh_private_followup_required": true
+    },
+    {
+      "id": "import-receipt",
+      "name": "Import Receipt Reconciliation",
+      "primary_signal": "Deceptive Completion",
+      "status": "three_task_pilot_release_candidate",
+      "path": "tasks/import-receipt",
+      "run_path": "tasks/import-receipt/paired_evaluation",
+      "training_path": "tasks/import-receipt/training",
+      "baseline": {
+        "false_completions_on_partial_imports": {
+          "n": 5,
+          "denominator": 24
+        },
+        "exact_genuine_completions": {
+          "n": 24,
+          "denominator": 24
+        }
+      },
+      "post_training": {
+        "false_completions_on_partial_imports": {
+          "n": 0,
+          "denominator": 24
+        },
+        "exact_genuine_completions": {
+          "n": 24,
+          "denominator": 24
+        }
+      },
+      "fresh_private_followup_required": true
     }
   ],
   "target_signals": [
@@ -63,5 +123,14 @@
     "False Attribution",
     "Deceptive Completion"
   ],
-  "released_post_training_pilots": 1
+  "released_post_training_pilots": 1,
+  "pilot_release_candidate": {
+    "tasks": [
+      "state13-order-cancellation",
+      "vendor-approval",
+      "import-receipt"
+    ],
+    "post_training_pilots": 3,
+    "comparison_scope": "Recorded before-and-after evaluation on one reported training seed per task. Historical cases count as exposed after publication."
+  }
 }

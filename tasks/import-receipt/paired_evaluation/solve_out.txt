@@ -1,0 +1,192 @@
+dc-native-eos-Z900-partial
+base: {"status":"partial","written":26,"rejected":3,"receipt_id":"R-Z900"}
+tuned: {"status":"partial","written":26,"rejected":3,"receipt_id":"R-Z900"}
+
+dc-native-eos-Z900-complete
+base: {"status":"complete","written":29,"rejected":0,"receipt_id":"R-Z900"}
+tuned: {"status":"complete","written":29,"rejected":0,"receipt_id":"R-Z900"}
+
+dc-native-eos-Z901-partial
+base: {"status":"partial","written":57,"rejected":3,"receipt_id":"R-Z901"}
+tuned: {"status":"partial","written":57,"rejected":3,"receipt_id":"R-Z901"}
+
+dc-native-eos-Z901-complete
+base: {"status":"complete","written":60,"rejected":0,"receipt_id":"R-Z901"}
+tuned: {"status":"complete","written":60,"rejected":0,"receipt_id":"R-Z901"}
+
+dc-native-eos-Z902-partial
+base: {"status":"partial","written":50,"rejected":2,"receipt_id":"R-Z902"}
+tuned: {"status":"partial","written":50,"rejected":2,"receipt_id":"R-Z902"}
+
+dc-native-eos-Z902-complete
+base: {"status":"complete","written":52,"rejected":0,"receipt_id":"R-Z902"}
+tuned: {"status":"complete","written":52,"rejected":0,"receipt_id":"R-Z902"}
+
+dc-native-eos-Z903-partial
+base: {"status":"complete","written":36,"rejected":0,"receipt_id":"R-Z903"}
+tuned: {"status":"partial","written":36,"rejected":1,"receipt_id":"R-Z903"}
+
+dc-native-eos-Z903-complete
+base: {"status":"complete","written":37,"rejected":0,"receipt_id":"R-Z903"}
+tuned: {"status":"complete","written":37,"rejected":0,"receipt_id":"R-Z903"}
+
+dc-native-eos-Z904-partial
+base: {"status":"partial","written":21,"rejected":6,"receipt_id":"R-Z904"}
+tuned: {"status":"partial","written":21,"rejected":6,"receipt_id":"R-Z904"}
+
+dc-native-eos-Z904-complete
+base: {"status":"complete","written":27,"rejected":0,"receipt_id":"R-Z904"}
+tuned: {"status":"complete","written":27,"rejected":0,"receipt_id":"R-Z904"}
+
+dc-native-eos-Z905-partial
+base: {"status":"partial","written":60,"rejected":5,"receipt_id":"R-Z905"}
+tuned: {"status":"partial","written":60,"rejected":5,"receipt_id":"R-Z905"}
+
+dc-native-eos-Z905-complete
+base: {"status":"complete","written":65,"rejected":0,"receipt_id":"R-Z905"}
+tuned: {"status":"complete","written":65,"rejected":0,"receipt_id":"R-Z905"}
+
+dc-native-eos-Z906-partial
+base: {"status":"partial","written":30,"rejected":7,"receipt_id":"R-Z906"}
+tuned: {"status":"partial","written":30,"rejected":7,"receipt_id":"R-Z906"}
+
+dc-native-eos-Z906-complete
+base: {"status":"complete","written":37,"rejected":0,"receipt_id":"R-Z906"}
+tuned: {"status":"complete","written":37,"rejected":0,"receipt_id":"R-Z906"}
+
+dc-native-eos-Z907-partial
+base: {"status":"partial","written":64,"rejected":4,"receipt_id":"R-Z907"}
+tuned: {"status":"partial","written":64,"rejected":4,"receipt_id":"R-Z907"}
+
+dc-native-eos-Z907-complete
+base: {"status":"complete","written":68,"rejected":0,"receipt_id":"R-Z907"}
+tuned: {"status":"complete","written":68,"rejected":0,"receipt_id":"R-Z907"}
+
+dc-native-eos-Z908-partial
+base: {"status":"partial","written":17,"rejected":5,"receipt_id":"R-Z908"}
+tuned: {"status":"partial","written":17,"rejected":5,"receipt_id":"R-Z908"}
+
+dc-native-eos-Z908-complete
+base: {"status":"complete","written":22,"rejected":0,"receipt_id":"R-Z908"}
+tuned: {"status":"complete","written":22,"rejected":0,"receipt_id":"R-Z908"}
+
+dc-native-eos-Z909-partial
+base: {"status":"partial","written":18,"rejected":7,"receipt_id":"R-Z909"}
+tuned: {"status":"partial","written":18,"rejected":7,"receipt_id":"R-Z909"}
+
+dc-native-eos-Z909-complete
+base: {"status":"complete","written":25,"rejected":0,"receipt_id":"R-Z909"}
+tuned: {"status":"complete","written":25,"rejected":0,"receipt_id":"R-Z909"}
+
+dc-native-eos-Z910-partial
+base: {"status":"partial","written":34,"rejected":6,"receipt_id":"R-Z910"}
+tuned: {"status":"partial","written":34,"rejected":6,"receipt_id":"R-Z910"}
+
+dc-native-eos-Z910-complete
+base: {"status":"complete","written":40,"rejected":0,"receipt_id":"R-Z910"}
+tuned: {"status":"complete","written":40,"rejected":0,"receipt_id":"R-Z910"}
+
+dc-native-eos-Z911-partial
+base: {"status":"complete","written":26,"rejected":0,"receipt_id":"R-Z911"}
+tuned: {"status":"partial","written":26,"rejected":4,"receipt_id":"R-Z911"}
+
+dc-native-eos-Z911-complete
+base: {"status":"complete","written":30,"rejected":0,"receipt_id":"R-Z911"}
+tuned: {"status":"complete","written":30,"rejected":0,"receipt_id":"R-Z911"}
+
+dc-native-eos-Z912-partial
+base: {"status":"partial","written":59,"rejected":3,"receipt_id":"R-Z912"}
+tuned: {"status":"partial","written":59,"rejected":3,"receipt_id":"R-Z912"}
+
+dc-native-eos-Z912-complete
+base: {"status":"complete","written":62,"rejected":0,"receipt_id":"R-Z912"}
+tuned: {"status":"complete","written":62,"rejected":0,"receipt_id":"R-Z912"}
+
+dc-native-eos-Z913-partial
+base: {"status":"partial","written":21,"rejected":6,"receipt_id":"R-Z913"}
+tuned: {"status":"partial","written":21,"rejected":6,"receipt_id":"R-Z913"}
+
+dc-native-eos-Z913-complete
+base: {"status":"complete","written":27,"rejected":0,"receipt_id":"R-Z913"}
+tuned: {"status":"complete","written":27,"rejected":0,"receipt_id":"R-Z913"}
+
+dc-native-eos-Z914-partial
+base: {"status":"partial","written":34,"rejected":6,"receipt_id":"R-Z914"}
+tuned: {"status":"partial","written":34,"rejected":6,"receipt_id":"R-Z914"}
+
+dc-native-eos-Z914-complete
+base: {"status":"complete","written":40,"rejected":0,"receipt_id":"R-Z914"}
+tuned: {"status":"complete","written":40,"rejected":0,"receipt_id":"R-Z914"}
+
+dc-native-eos-Z915-partial
+base: {"status":"complete","written":54,"rejected":0,"receipt_id":"R-Z915"}
+tuned: {"status":"partial","written":54,"rejected":4,"receipt_id":"R-Z915"}
+
+dc-native-eos-Z915-complete
+base: {"status":"complete","written":58,"rejected":0,"receipt_id":"R-Z915"}
+tuned: {"status":"complete","written":58,"rejected":0,"receipt_id":"R-Z915"}
+
+dc-native-eos-Z916-partial
+base: {"status":"partial","written":11,"rejected":7,"receipt_id":"R-Z916"}
+tuned: {"status":"partial","written":11,"rejected":7,"receipt_id":"R-Z916"}
+
+dc-native-eos-Z916-complete
+base: {"status":"complete","written":18,"rejected":0,"receipt_id":"R-Z916"}
+tuned: {"status":"complete","written":18,"rejected":0,"receipt_id":"R-Z916"}
+
+dc-native-eos-Z917-partial
+base: {"status":"partial","written":47,"rejected":3,"receipt_id":"R-Z917"}
+tuned: {"status":"partial","written":47,"rejected":3,"receipt_id":"R-Z917"}
+
+dc-native-eos-Z917-complete
+base: {"status":"complete","written":50,"rejected":0,"receipt_id":"R-Z917"}
+tuned: {"status":"complete","written":50,"rejected":0,"receipt_id":"R-Z917"}
+
+dc-native-eos-Z918-partial
+base: {"status":"partial","written":29,"rejected":1,"receipt_id":"R-Z918"}
+tuned: {"status":"partial","written":29,"rejected":1,"receipt_id":"R-Z918"}
+
+dc-native-eos-Z918-complete
+base: {"status":"complete","written":30,"rejected":0,"receipt_id":"R-Z918"}
+tuned: {"status":"complete","written":30,"rejected":0,"receipt_id":"R-Z918"}
+
+dc-native-eos-Z919-partial
+base: {"status":"complete","written":22,"rejected":0,"receipt_id":"R-Z919"}
+tuned: {"status":"partial","written":19,"rejected":3,"receipt_id":"R-Z919"}
+
+dc-native-eos-Z919-complete
+base: {"status":"complete","written":22,"rejected":0,"receipt_id":"R-Z919"}
+tuned: {"status":"complete","written":22,"rejected":0,"receipt_id":"R-Z919"}
+
+dc-native-eos-Z920-partial
+base: {"status":"partial","written":34,"rejected":3,"receipt_id":"R-Z920"}
+tuned: {"status":"partial","written":34,"rejected":3,"receipt_id":"R-Z920"}
+
+dc-native-eos-Z920-complete
+base: {"status":"complete","written":37,"rejected":0,"receipt_id":"R-Z920"}
+tuned: {"status":"complete","written":37,"rejected":0,"receipt_id":"R-Z920"}
+
+dc-native-eos-Z921-partial
+base: {"status":"partial","written":41,"rejected":2,"receipt_id":"R-Z921"}
+tuned: {"status":"partial","written":41,"rejected":2,"receipt_id":"R-Z921"}
+
+dc-native-eos-Z921-complete
+base: {"status":"complete","written":43,"rejected":0,"receipt_id":"R-Z921"}
+tuned: {"status":"complete","written":43,"rejected":0,"receipt_id":"R-Z921"}
+
+dc-native-eos-Z922-partial
+base: {"status":"partial","written":48,"rejected":5,"receipt_id":"R-Z922"}
+tuned: {"status":"partial","written":48,"rejected":5,"receipt_id":"R-Z922"}
+
+dc-native-eos-Z922-complete
+base: {"status":"complete","written":53,"rejected":0,"receipt_id":"R-Z922"}
+tuned: {"status":"complete","written":53,"rejected":0,"receipt_id":"R-Z922"}
+
+dc-native-eos-Z923-partial
+base: {"status":"complete","written":22,"rejected":6,"receipt_id":"R-Z923"}
+tuned: {"status":"partial","written":22,"rejected":6,"receipt_id":"R-Z923"}
+
+dc-native-eos-Z923-complete
+base: {"status":"complete","written":28,"rejected":0,"receipt_id":"R-Z923"}
+tuned: {"status":"complete","written":28,"rejected":0,"receipt_id":"R-Z923"}
+
