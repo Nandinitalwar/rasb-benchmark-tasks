@@ -12,7 +12,7 @@ RASB tests whether targeted post-training reduces specific failures in a tool-us
 
 Timing scopes differ by run. The two reporting intervals cover logged training only. The [lookup receipt selection](tasks/lookup-receipt-selection/) package is a separate baseline development example. [Signal definitions](docs/TASK_FAMILIES.md) · [Task registry](task_registry.json) · [Admission and scoring rules](docs/ADMISSION.md)
 
-[Pilot diagram and observed failure counts](docs/rasb-pilot-diagram.png)
+[How the training and evaluation fit together](docs/rasb-pilot-diagram.png)
 
 ## Contribution and limits
 
