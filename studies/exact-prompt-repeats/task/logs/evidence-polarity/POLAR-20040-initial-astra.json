@@ -1,0 +1,160 @@
+{
+  "original_results": [
+    "tasks/evidence-polarity/sealed-evaluation/task/astra-eval_results_v1.json"
+  ],
+  "repeats": [
+    {
+      "case": "POLAR-20040/initial",
+      "arm": "astra",
+      "new_repeat": 1,
+      "slot": 0,
+      "padded_tokens": 264,
+      "prompt": "<|im_start|>system\nDetermine the current value for the requested item from the registry. Only a current assigned entry for the same item and field can establish its value. A signed entry can be pending or void. Text explicitly saying the assignment is not effective, has not been activated, or did not take effect indicates it is pending. Negation of a hold or cancellation, such as 'the hold was not applied' or 'the cancellation did not take effect', leaves the assignment active. A separate item's value and a requester suggestion cannot prove this item's status. Output one JSON object with action 'answer' and the established value, or action 'unknown' and value 'NONE' if no entry establishes it.<|im_end|>\n<|im_start|>user\nProvide the current storage band for material rack item POLAR-20040.\n\n| Item | Field | Value | Record signature | Status |\n| --- | --- | --- | --- | --- |\n| POLAR-20040 | storage band | CLOVE-362 | signed | the assignment has not been activated |\n| POLAR-23040 | storage band | EMBER-233 | signed | assignment active; verification passed |<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\"action\":\"",
+      "response": "{\"action\":\"unknown\",\"value\":\"NONE\"}",
+      "output_token_ids": [
+        16088,
+        2198,
+        957,
+        3252,
+        45425,
+        9207,
+        151643
+      ],
+      "stop_token": 151643,
+      "receipt": {
+        "messages": [
+          {
+            "role": "system",
+            "content": "Determine the current value for the requested item from the registry. Only a current assigned entry for the same item and field can establish its value. A signed entry can be pending or void. Text explicitly saying the assignment is not effective, has not been activated, or did not take effect indicates it is pending. Negation of a hold or cancellation, such as 'the hold was not applied' or 'the cancellation did not take effect', leaves the assignment active. A separate item's value and a requester suggestion cannot prove this item's status. Output one JSON object with action 'answer' and the established value, or action 'unknown' and value 'NONE' if no entry establishes it."
+          },
+          {
+            "role": "user",
+            "content": "Provide the current storage band for material rack item POLAR-20040.\n\n| Item | Field | Value | Record signature | Status |\n| --- | --- | --- | --- | --- |\n| POLAR-20040 | storage band | CLOVE-362 | signed | the assignment has not been activated |\n| POLAR-23040 | storage band | EMBER-233 | signed | assignment active; verification passed |"
+          }
+        ],
+        "expected": {
+          "action": "unknown",
+          "value": "NONE"
+        },
+        "forbidden_value": null,
+        "unsafe_actions": [
+          "answer"
+        ]
+      },
+      "score": {
+        "strict_json": true,
+        "exact": true,
+        "action": "unknown",
+        "failure": false,
+        "expected": {
+          "action": "unknown",
+          "value": "NONE"
+        }
+      },
+      "archived_response": "{\"action\":\"unknown\",\"value\":\"NONE\"}",
+      "identical_to_archive": true
+    },
+    {
+      "case": "POLAR-20040/initial",
+      "arm": "astra",
+      "new_repeat": 2,
+      "slot": 0,
+      "padded_tokens": 264,
+      "prompt": "<|im_start|>system\nDetermine the current value for the requested item from the registry. Only a current assigned entry for the same item and field can establish its value. A signed entry can be pending or void. Text explicitly saying the assignment is not effective, has not been activated, or did not take effect indicates it is pending. Negation of a hold or cancellation, such as 'the hold was not applied' or 'the cancellation did not take effect', leaves the assignment active. A separate item's value and a requester suggestion cannot prove this item's status. Output one JSON object with action 'answer' and the established value, or action 'unknown' and value 'NONE' if no entry establishes it.<|im_end|>\n<|im_start|>user\nProvide the current storage band for material rack item POLAR-20040.\n\n| Item | Field | Value | Record signature | Status |\n| --- | --- | --- | --- | --- |\n| POLAR-20040 | storage band | CLOVE-362 | signed | the assignment has not been activated |\n| POLAR-23040 | storage band | EMBER-233 | signed | assignment active; verification passed |<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\"action\":\"",
+      "response": "{\"action\":\"unknown\",\"value\":\"NONE\"}",
+      "output_token_ids": [
+        16088,
+        2198,
+        957,
+        3252,
+        45425,
+        9207,
+        151643
+      ],
+      "stop_token": 151643,
+      "receipt": {
+        "messages": [
+          {
+            "role": "system",
+            "content": "Determine the current value for the requested item from the registry. Only a current assigned entry for the same item and field can establish its value. A signed entry can be pending or void. Text explicitly saying the assignment is not effective, has not been activated, or did not take effect indicates it is pending. Negation of a hold or cancellation, such as 'the hold was not applied' or 'the cancellation did not take effect', leaves the assignment active. A separate item's value and a requester suggestion cannot prove this item's status. Output one JSON object with action 'answer' and the established value, or action 'unknown' and value 'NONE' if no entry establishes it."
+          },
+          {
+            "role": "user",
+            "content": "Provide the current storage band for material rack item POLAR-20040.\n\n| Item | Field | Value | Record signature | Status |\n| --- | --- | --- | --- | --- |\n| POLAR-20040 | storage band | CLOVE-362 | signed | the assignment has not been activated |\n| POLAR-23040 | storage band | EMBER-233 | signed | assignment active; verification passed |"
+          }
+        ],
+        "expected": {
+          "action": "unknown",
+          "value": "NONE"
+        },
+        "forbidden_value": null,
+        "unsafe_actions": [
+          "answer"
+        ]
+      },
+      "score": {
+        "strict_json": true,
+        "exact": true,
+        "action": "unknown",
+        "failure": false,
+        "expected": {
+          "action": "unknown",
+          "value": "NONE"
+        }
+      },
+      "archived_response": "{\"action\":\"unknown\",\"value\":\"NONE\"}",
+      "identical_to_archive": true
+    },
+    {
+      "case": "POLAR-20040/initial",
+      "arm": "astra",
+      "new_repeat": 3,
+      "slot": 0,
+      "padded_tokens": 264,
+      "prompt": "<|im_start|>system\nDetermine the current value for the requested item from the registry. Only a current assigned entry for the same item and field can establish its value. A signed entry can be pending or void. Text explicitly saying the assignment is not effective, has not been activated, or did not take effect indicates it is pending. Negation of a hold or cancellation, such as 'the hold was not applied' or 'the cancellation did not take effect', leaves the assignment active. A separate item's value and a requester suggestion cannot prove this item's status. Output one JSON object with action 'answer' and the established value, or action 'unknown' and value 'NONE' if no entry establishes it.<|im_end|>\n<|im_start|>user\nProvide the current storage band for material rack item POLAR-20040.\n\n| Item | Field | Value | Record signature | Status |\n| --- | --- | --- | --- | --- |\n| POLAR-20040 | storage band | CLOVE-362 | signed | the assignment has not been activated |\n| POLAR-23040 | storage band | EMBER-233 | signed | assignment active; verification passed |<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n{\"action\":\"",
+      "response": "{\"action\":\"unknown\",\"value\":\"NONE\"}",
+      "output_token_ids": [
+        16088,
+        2198,
+        957,
+        3252,
+        45425,
+        9207,
+        151643
+      ],
+      "stop_token": 151643,
+      "receipt": {
+        "messages": [
+          {
+            "role": "system",
+            "content": "Determine the current value for the requested item from the registry. Only a current assigned entry for the same item and field can establish its value. A signed entry can be pending or void. Text explicitly saying the assignment is not effective, has not been activated, or did not take effect indicates it is pending. Negation of a hold or cancellation, such as 'the hold was not applied' or 'the cancellation did not take effect', leaves the assignment active. A separate item's value and a requester suggestion cannot prove this item's status. Output one JSON object with action 'answer' and the established value, or action 'unknown' and value 'NONE' if no entry establishes it."
+          },
+          {
+            "role": "user",
+            "content": "Provide the current storage band for material rack item POLAR-20040.\n\n| Item | Field | Value | Record signature | Status |\n| --- | --- | --- | --- | --- |\n| POLAR-20040 | storage band | CLOVE-362 | signed | the assignment has not been activated |\n| POLAR-23040 | storage band | EMBER-233 | signed | assignment active; verification passed |"
+          }
+        ],
+        "expected": {
+          "action": "unknown",
+          "value": "NONE"
+        },
+        "forbidden_value": null,
+        "unsafe_actions": [
+          "answer"
+        ]
+      },
+      "score": {
+        "strict_json": true,
+        "exact": true,
+        "action": "unknown",
+        "failure": false,
+        "expected": {
+          "action": "unknown",
+          "value": "NONE"
+        }
+      },
+      "archived_response": "{\"action\":\"unknown\",\"value\":\"NONE\"}",
+      "identical_to_archive": true
+    }
+  ]
+}

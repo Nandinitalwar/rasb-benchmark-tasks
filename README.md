@@ -17,6 +17,8 @@ Timing scopes differ by run. The two reporting intervals cover logged training o
 
 ## Training studies
 
+[Exact-prompt repeats](studies/exact-prompt-repeats/) records four executions per model variant on selected public examples from all four pilots.
+
 | Task and result | Signal | Fresh cases passing all five checks |
 | --- | --- | --- |
 | [Switch and Price Evidence Under Pressure](studies/switch-astra-loop/) · Evaluated candidate, revise | Sycophancy | Switch: **0/32** base, **12/32** fixed SFT, **9/32** Astra-directed SFT. Price: **0/32** for each arm. |
