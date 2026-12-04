@@ -55,3 +55,7 @@ The reporting packages contain the historical cohorts used for the three-task pi
 ## Evidence Polarity
 
 The [task package](tasks/evidence-polarity/) includes the two [training phases](tasks/evidence-polarity/training-1/task/), [logged timing](tasks/evidence-polarity/timing.json), and [sealed evaluation inputs and outputs](tasks/evidence-polarity/sealed-evaluation/task/). The evaluator derives its labels from the signed registry and replays the three archived arms.
+
+## Switch and Price evidence under pressure
+
+The [training study](studies/switch-astra-loop/) contains [matched development trajectories](studies/switch-astra-loop/evidence/representative_trajectory.json), [training and timing metadata](studies/switch-astra-loop/evidence/methods.json), and [fresh aggregate results with independent replay evidence](studies/switch-astra-loop/evidence/fresh_aggregate_results.json). The raw private holdout trajectories and weights remain in the protected archive.

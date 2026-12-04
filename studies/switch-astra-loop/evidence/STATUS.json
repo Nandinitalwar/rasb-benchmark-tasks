@@ -1,0 +1,18 @@
+{
+  "candidate_label": "COMPLETE; RECONCILED; BENCHMARK CANDIDATE",
+  "package_complete": true,
+  "public_representative_case": "FXCASE-941203-0004",
+  "public_trajectory_pending_new_final_dev": false,
+  "fresh_aggregate_pending": false,
+  "replay_verdict_pending": false,
+  "published": false,
+  "scope": "PUBLIC data only. No private case identifiers, hidden scorer, sealed raw material, provider raw messages or credentials.",
+  "public_trajectory_ready": true,
+  "reconciliation_pending": false,
+  "freeze_authorized_after_reconciliation": true,
+  "final_safe_projection_sha256": "fc2b09aae864c49eb46feca5747df9c6137b01a1438da3bccab4da30354334f8",
+  "benchmark_quality": "candidate",
+  "PASS_claim": false,
+  "status_captured_at_bundle_freeze": "2026-12-04T00:06:22.936734+00:00",
+  "transport_receipt": "Private Modal handoff/readback receipt is recorded separately outside the public ZIP"
+}

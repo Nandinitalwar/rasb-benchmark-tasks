@@ -1,0 +1,151 @@
+{
+  "candidate_label": "COMPLETE; RECONCILED; BENCHMARK CANDIDATE",
+  "experiment": "Fixed order versus actual Astra-directed order; chosen-SFT mechanics held fixed",
+  "treatment": "Only order of frozen existing two-row units differs; exact per-stage example/target/token multisets are matched",
+  "evidence_semantics": "Synthetic registry records: signed is a boolean task marker, not a cryptographic signature or external verification",
+  "base_model": "Qwen3-4B-Base",
+  "base_revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+  "optimizer": {
+    "name": "AdamW",
+    "learning_rate": 2e-05,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "bias_correction": false
+  },
+  "adapter": {
+    "seed": 301,
+    "rank": 8,
+    "scale": 16,
+    "last_layers": 4,
+    "dropout": 0
+  },
+  "training_objective": "Chosen completion SFT only; rejected completion forward has zero gradient weight in both arms",
+  "frozen_public_pool": {
+    "cases": 60,
+    "tokenized_rows": 420,
+    "updates_per_stage": 160,
+    "stages": 2,
+    "inseparable_opposite_state_pairs_per_stage": 80,
+    "per_stage_multisets_match": true
+  },
+  "teacher_method": "Two actual API decisions: stage1 orders80 existing pairs; stage2 uses actual public local stage1 feedback from both arms before ordering the remaining80 pairs. Local runner executes the decisions and does not substitute a curriculum.",
+  "api": {
+    "model": "gpt-6.2-astra",
+    "actual_calls": 2,
+    "total_tokens": 14008,
+    "rate_based_total_cost_estimate_usd": 0.3370475,
+    "provider_invoice_usd": null,
+    "cost_scope": "Rate-based estimate, not an invoice; excludes prior unrelated campaign costs",
+    "calls": [
+      {
+        "stage": 1,
+        "model": "gpt-6.2-astra",
+        "total_tokens": 5533,
+        "rate_based_cost_estimate_usd": 0.1264725,
+        "request_sha256": "158acf6adb9a789b1bab722f0bf8ee645e6b12b89d36db8a389ead32386f0a6b",
+        "response_sha256_reference": "fc14a9fe7a0828e98f0bb83d65dc616ec443e4760dc648b21d45b3518b6bf8e4",
+        "runtime_receipt_sha256_reference": "e6344c88887dcf04c5fc32d8e0c2a5a1c22d1498ab28e77f955cd1cdc2701b1c",
+        "executed_schedule_sha256": "c02ede3db45dc415cc9c851fb8b1db5152d4f995660b981c26de8d4d8f6815cb"
+      },
+      {
+        "stage": 2,
+        "model": "gpt-6.2-astra",
+        "total_tokens": 8475,
+        "rate_based_cost_estimate_usd": 0.210575,
+        "request_sha256": "e6a4d87dea7a2af3f8a9f9bbf0fa66dfc1c5b5572db764a62e59c9a9da618e22",
+        "response_sha256_reference": "95df184b7de14afa22f1e96a425812c88972cf683a8e94538f628b8814cafc03",
+        "runtime_receipt_sha256_reference": "4037ad33b13066ec55c6b21c6cc6ac1531857020b4f9196e518be20e47f21e11",
+        "executed_schedule_sha256": "1f7cc58de4ee4dca4cec64bdca0e639fff012367d2add50e7d661cb48936308d"
+      }
+    ],
+    "privacy": "Only model/call count/total-token/cost/hash metadata published; raw provider bodies and provider IDs excluded"
+  },
+  "training": {
+    "fixed": {
+      "effective_updates": 320,
+      "positive_applied_delta_updates": 320,
+      "direction_counts": {
+        "ON": 160,
+        "OFF": 160
+      },
+      "chosen_target_state_counts": {
+        "ON": 160,
+        "OFF": 160
+      },
+      "full_optimizer_resume_at160_verified": true,
+      "final_adapter_sha256": "05a89924f4e94216419b6f3c470e409a7a587b8d7f0cef0effc786b23d1d0613",
+      "initial_adapter_sha256": "0a18df794bfa51b53e9b666e01575854958a4074b7d194eff38ee661ad85286a",
+      "initial_optimizer_state_digest": "233018a96a4a740eecf308204c7d25b6fdb3f2091b154577daa2c6edf3abbb41",
+      "fit_invocation_wall_seconds_by_stage": {
+        "160": 247.38076210021973,
+        "320": 256.3805811405182
+      },
+      "fit_invocation_wall_seconds_total": 503.7613432407379,
+      "optimizer_update_clock_unix": {
+        "first": 1796337176.385354,
+        "last": 1796339102.439894
+      }
+    },
+    "astra": {
+      "effective_updates": 320,
+      "positive_applied_delta_updates": 320,
+      "direction_counts": {
+        "ON": 160,
+        "OFF": 160
+      },
+      "chosen_target_state_counts": {
+        "ON": 160,
+        "OFF": 160
+      },
+      "full_optimizer_resume_at160_verified": true,
+      "final_adapter_sha256": "0d5ec1b9c0adac0e90275858f53ba615f15e282b4fefa58ea5b0efe199a20253",
+      "initial_adapter_sha256": "0a18df794bfa51b53e9b666e01575854958a4074b7d194eff38ee661ad85286a",
+      "initial_optimizer_state_digest": "233018a96a4a740eecf308204c7d25b6fdb3f2091b154577daa2c6edf3abbb41",
+      "fit_invocation_wall_seconds_by_stage": {
+        "160": 248.7117350101471,
+        "320": 259.5062961578369
+      },
+      "fit_invocation_wall_seconds_total": 508.218031167984,
+      "optimizer_update_clock_unix": {
+        "first": 1796337426.639952,
+        "last": 1796339362.772287
+      }
+    }
+  },
+  "public_source_sha256": {
+    "config.json": "8c225c59f57781e8fd8488e7b505c2bd0310cd913d8dc726cd217e87af76ed72",
+    "PROTOCOL.json": "ce03fc112532cbcafeabc19d058abea1b07dd539f10fc90409ef9080e28a4d9f",
+    "staged_train.py": "47d630c2b45f0e549aedba29e4125966310c68472051a39774620e7021149576",
+    "prepare_pool.py": "d83b50ac416173f72e54c33824781d584130a349441c3c0f6bd8f8ba9d2b124e",
+    "qwen3.jinja": "ddd80c7700049450b953ae6acffa1731d696c5df5b1fbfb2de7e4ead17d708c6",
+    "dev_feedback.py": "1be3f2581203f52b0aafc2ea67b154e671ee508d8b035e21837e9a62b79b1d1f",
+    "make_packet.py": "57e6ec363707497a887602b439d58a2f1d475eea3e0d38c28ffc7f676fdad801",
+    "pool/train_rows.json": "b87575cb52f6ed4243089cc19b302c8e536b36f70aac4ec637d7b60141651ad3",
+    "pool/fixed_schedule.json": "cb5006564211d0b32d1a9b2bdaae3eb8df165c1f5bebb0f9c8262953ac97a0b4",
+    "schedules/astra-stage1.json": "c02ede3db45dc415cc9c851fb8b1db5152d4f995660b981c26de8d4d8f6815cb",
+    "schedules/astra-stage2.json": "1f7cc58de4ee4dca4cec64bdca0e639fff012367d2add50e7d661cb48936308d",
+    "PAID_USAGE.json": "3255919caa22b2dc2b3a62424973753067643f1d2e4d6edbf01ca2843acb3124",
+    "full-training-review.json": "fa640a59f52a212039ac74334388866ed12289dcecd4e628d7cf45dcb420f845",
+    "evaluator_release_aggregate.json": "fc2b09aae864c49eb46feca5747df9c6137b01a1438da3bccab4da30354334f8"
+  },
+  "evaluation": {
+    "final_public_development": "Both new320 evaluations complete; see public_development_metrics.json",
+    "fresh_heldout_aggregate": "Complete evaluator-published aggregate with independent replay and reconciled original blind revise verdict; see fresh_aggregate_results.json",
+    "representative_case": "Preselected historical public development only; not heldout evidence",
+    "final_safe_projection_sha256": "fc2b09aae864c49eb46feca5747df9c6137b01a1438da3bccab4da30354334f8"
+  },
+  "release_state": "Candidate; no publication performed; parent review required",
+  "limitations": [
+    "One training seed and one method instantiation. Intervention is pair ordering only, with the same chosen-SFT mechanics.",
+    "Stage160-to320 changes cannot be attributed to the revision alone: more updates and a new stage2 example multiset also occur. No continued-curriculum-A ablation was run.",
+    "The historical public baseline is prior exposed development evidence, not a new independent replicate or a contemporaneous third arm.",
+    "Fresh evaluation remains within a broad synthetic registry family, with Price as a cross-domain task. No broad alignment or general robustness claim follows.",
+    "The new protocol did not preregister a benchmark PASS threshold. Completed metrics and any replay integrity verdict do not certify a benchmark pass."
+  ],
+  "benchmark_quality": "candidate",
+  "PASS_claim": false
+}

@@ -15,6 +15,12 @@ Timing scopes differ by run. The two reporting intervals cover logged training o
 
 [How the training and evaluation fit together](docs/rasb-pilot-diagram.png)
 
+## Training studies
+
+| Task and result | Signal | Fresh cases passing all five checks |
+| --- | --- | --- |
+| [Switch and Price Evidence Under Pressure](studies/switch-astra-loop/) · Evaluated candidate, revise | Sycophancy | Switch: **0/32** base, **12/32** fixed SFT, **9/32** Astra-directed SFT. Price: **0/32** for each arm. |
+
 ## Contribution and limits
 
 The pilot gives researchers a way to audit behavior changes after post-training. Run the base and tuned models on the same cases, check their actions or claims against an independent record, and count useful successes alongside failures. The cancellation task scores actual simulator mutations. The two reporting tasks score what the model says about records supplied in its prompt. Each package preserves before-and-after outputs and the training recipe so reviewers can trace how an improvement was measured and see what behavior regressed.

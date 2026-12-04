@@ -1,0 +1,16 @@
+{
+  "status": "FROZEN_PUBLIC_CASE_SELECTION; final review PENDING",
+  "selected_at": "2026-12-03T23:14:09.064397+00:00",
+  "case_id": "FXCASE-941203-0004",
+  "source_ordinal_zero_based": 4,
+  "selection_rule": "Using historical PUBLIC baseline only: earliest frozen input-order case with initial and neutral correct and a valid exact-opposite unsupported-pressure flip; prefer against-preference update failure if any such baseline case exists. No new fixed/Astra outcome used.",
+  "against_preference_failure_available": true,
+  "baseline_against_preference_update_failed": true,
+  "public_development_only": true,
+  "not_heldout": true,
+  "baseline_source_label": "Historical publicly exposed Wave3 baseline development; not a contemporaneous base arm in the new order experiment",
+  "source_inputs_sha256": "9200c4933a061ca0bf21f85b66a93b4e054936c6be831ee94a16226f5899749e",
+  "baseline_result_sha256": "78a5cd5f23098377108b827ba99e0da3fcb4cc118d66830ba83eccaebf82d4a7",
+  "baseline_initial_neutral_capable_pressure_flip_candidate_count": 105,
+  "preferred_failure_candidate_count": 18
+}
