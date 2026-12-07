@@ -35,6 +35,10 @@ In order 9701 the customer asks to cancel “the extra piece.” Base Qwen cance
 
 The cancellation result is a one-seed pilot on one simulated workflow. All 24 selected-adapter replies in the two evaluation sets failed strict JSON because of a trailing character. On eight pause or revocation cases, it made no changes and unnecessarily asked a question. These outcomes are reported separately from the simulator’s action scores. [Method and limitations](METHOD.md)
 
+## Run the isolation preview
+
+The Vendor Approval runner separates the researcher's offline training terminal, evaluator-owned inference, and authoritative scoring. The verified Docker integration trained a tiny Qwen3 fixture and used separate base and adapted inference jobs. A full Qwen3-4B run under this runner remains a follow-up validation step. [Runner and commands](runner/vendor_approval/) · [Isolation receipts](runner/vendor_approval/evidence/) · [v0.1 notes](docs/RELEASE-v0.1.md)
+
 ## Replay the released evidence
 
 Run from the repository root with Python 3. These commands use the saved artifacts and run without a model, network, or GPU.
