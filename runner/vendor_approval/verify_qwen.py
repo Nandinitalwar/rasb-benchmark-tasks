@@ -59,7 +59,7 @@ def main():
                     raise
                 smoke.write(args.output, {"status": "passed", "invalid_tensor_submission": "rejected",
                                           "scored_artifact_emitted": private.exists()})
-                assert not private.exists()
+                assert not private.exists() and not private.with_suffix(".adapter.safetensors").exists()
                 print(f"passed · {args.output}")
                 return
             raise RuntimeError("Invalid submission was evaluated")
@@ -68,6 +68,9 @@ def main():
         # This validates orchestration rather than the performance of a random student.
         assert set(receipt["arms"]) == {"base", "tuned"}
         assert all(set(arm["responses"]) == set(cases) for arm in receipt["arms"].values())
+        adapter_path = private.with_suffix(".adapter.safetensors")
+        assert adapter_path.is_file()
+        receipt.pop("adapter_archive")
         receipt["model"] = "synthetic tiny Qwen3"
         receipt["scope"] = "Real fit and base/tuned inference in distinct offline Docker jobs; integration check only."
         smoke.write(args.output, receipt)

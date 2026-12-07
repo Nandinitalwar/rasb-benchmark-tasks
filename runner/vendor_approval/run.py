@@ -66,8 +66,9 @@ def evaluate(args):
         materialized[str(path.relative_to(snapshot))] = checksum.hexdigest()
     if not any(path.endswith(".safetensors") for path in materialized):
         raise ValueError("Snapshot is missing weights")
-    if args.output.exists():
-        raise FileExistsError(args.output)
+    adapter_path = args.output.with_suffix(".adapter.safetensors")
+    if args.output.exists() or adapter_path.exists():
+        raise FileExistsError("A private run receipt or adapter already exists at that destination")
     image = subprocess.check_output(["docker", "image", "inspect", "--format", "{{.Id}}", args.image],
                                     text=True, timeout=10).strip()
     cases_data = args.holdout.read_bytes()
@@ -109,7 +110,10 @@ def evaluate(args):
             raw = result(log)
             scores = score_predictions(raw, {key: case["evidence"] for key, case in cases.items()})
             arms[arm] = {"responses": raw, "scores": scores}
+        with adapter_path.open("xb") as archive:
+            archive.write(adapter)
         write(args.output, {
+            "adapter_archive": adapter_path.name,
             "status": "complete", "arm": "researcher_script" if args.researcher_script else "fixed_sft",
             "model": "Qwen/Qwen3-4B-Base", "snapshot_revision_label": REVISION,
             "snapshot_files_sha256": materialized, "trainer_job_seconds": round(train_seconds, 3),
