@@ -48,3 +48,7 @@ python3 runner/vendor_approval/verify_qwen.py --invalid-adapter   --tokenizer /p
 ```
 
 Observed receipts: [boundary smoke](evidence/isolation-smoke.json), [tiny Qwen integration](evidence/tiny-qwen-integration.json), [invalid adapter rejection](evidence/rejected-adapter.json).
+
+## Native Mac mini reproduction
+
+The [native Seatbelt kit](native_mac/) independently verified the same phase separation using real Qwen3-4B-Base for one synthetic CPU LoRA step. Its [sanitized receipt](native_mac/sanitized_receipt.json) records outcome, adapter provenance, timings, and 62 sentinel checks. The test verifies the handoff and scoring path. Its synthetic answer was incorrect.

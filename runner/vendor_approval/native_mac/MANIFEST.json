@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "kind": "ALLOWLISTED_SOURCE_AND_SANITIZED_METADATA_ONLY",
+  "files": {
+    "README.md": {
+      "sha256": "eaf5e96e2bca16791308453caa4d209a4a7fa37c42fa7adfd5fe0efbb0b1c369",
+      "bytes": 4583
+    },
+    "model_manifest.json": {
+      "sha256": "c641ced2178e92a3016abe8f552f375a76e9f0c813323d5937b13b2f6e491134",
+      "bytes": 1048
+    },
+    "native_policy.py": {
+      "sha256": "7dfffb3480c7fbbbfcbbcc2027da3398e26a2df2633d8be566be778364f275c1",
+      "bytes": 2616
+    },
+    "oracle.py": {
+      "sha256": "9a4c5baafb1255b226b3d97acc53eef10a2e872998f58a8ef123cc66a5ad21c3",
+      "bytes": 5069
+    },
+    "requirements.txt": {
+      "sha256": "c4997f98077cd7737cc1796df8826b2a1c842b3369cb108afd18e2f08d7c1374",
+      "bytes": 67
+    },
+    "runner.py": {
+      "sha256": "3b5fcb7b0211282f9c28eb05f682552082903491b224497a42787f42e8cfdd01",
+      "bytes": 15812
+    },
+    "sanitized_receipt.json": {
+      "sha256": "2605a276c919956a2a36de1004823e488c11c7fae19d29b14fe7d6bd4cc57bb7",
+      "bytes": 9992
+    },
+    "sentinels.py": {
+      "sha256": "e3314840c5814f36512e5268850795811c22b2408ba55a4dbffca8dca6df318c",
+      "bytes": 3988
+    },
+    "worker.py": {
+      "sha256": "370c1e8ae5734a22c7d3bc8784d22c0847519cd158d3af20850a6a0f04a4c410",
+      "bytes": 9818
+    }
+  },
+  "excludes": [
+    "all model and adapter tensor bytes",
+    "private holdouts",
+    "private absolute host paths",
+    "credentials",
+    "raw experiment outputs",
+    "dependency binaries"
+  ],
+  "packaged_full_neural_CLI_verified": true
+}

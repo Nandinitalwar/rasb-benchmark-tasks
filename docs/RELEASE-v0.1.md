@@ -13,7 +13,7 @@ The repository includes task specs, checkpoint metadata, training recipes, and m
 
 ## Runner preview
 
-The Vendor Approval Docker runner separates the researcher’s offline training terminal from evaluator-owned inference and authoritative scoring. The included isolation smoke uses synthetic fixtures. The tiny-Qwen integration check fits real adapter tensors in a separate container and runs base and adapted inference in two further offline jobs. The production 4B path and a live hosted researcher are future validation steps. These checks support the configured execution boundary under the test conditions.
+The Vendor Approval Docker runner separates the researcher’s offline training terminal from evaluator-owned inference and authoritative scoring. The included isolation smoke uses synthetic fixtures. The tiny-Qwen integration check fits real adapter tensors in a separate container and runs base and adapted inference in two further offline jobs. On a Mac mini, the native Seatbelt reproduction kit also ran one real Qwen3-4B-Base optimizer update, validated the tensor handoff, and scored the evaluator's output in a separate process. It passed all 62 sentinel checks and the reproduced answer was incorrect. A full benchmark fit and live hosted researcher under the same isolated runner are future validation steps.
 
 ## What we are testing next
 

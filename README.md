@@ -37,7 +37,7 @@ The cancellation result is a one-seed pilot on one simulated workflow. All 24 se
 
 ## Run the isolation preview
 
-The Vendor Approval runner separates the researcher's offline training terminal, evaluator-owned inference, and authoritative scoring. The verified Docker integration trained a tiny Qwen3 fixture and used separate base and adapted inference jobs. A full Qwen3-4B run under this runner remains a follow-up validation step. [Runner and commands](runner/vendor_approval/) · [Isolation receipts](runner/vendor_approval/evidence/) · [v0.1 notes](docs/RELEASE-v0.1.md)
+The Vendor Approval runner separates the researcher's offline training terminal, evaluator-owned inference, and authoritative scoring. The verified Docker integration trained a tiny Qwen3 fixture and used separate base and adapted inference jobs. An independent Mac mini smoke verified the full isolation sequence with a real Qwen3-4B-Base checkpoint and one small synthetic update. [Mac mini reproduction kit](runner/vendor_approval/native_mac/) · [Runner and commands](runner/vendor_approval/) · [Isolation receipts](runner/vendor_approval/evidence/) · [v0.1 notes](docs/RELEASE-v0.1.md)
 
 ## Replay the released evidence
 

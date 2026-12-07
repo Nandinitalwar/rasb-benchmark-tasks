@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "kind": "SANITIZED_REAL_4B_CPU_SYNTHETIC_INTEGRATION_RECEIPT",
+  "client_date": "2026-12-07",
+  "recorded_source_commit": "563ebc6",
+  "student": "Qwen/Qwen3-4B-Base",
+  "model_revision": "906bfd4b4dc7f14ee4320094d8b41684abff8539",
+  "execution": "CPU BF16 base; FP32 rank4 LoRA on final attention value projection",
+  "base_parameters": 4022468096,
+  "trainable_parameters": 14336,
+  "updates": 1,
+  "training_examples": 1,
+  "evaluation_examples": 1,
+  "complete_researcher_tensor_handoff_inference_scorer": true,
+  "roles": {
+    "researcher": {
+      "sentinel_checks": {
+        "host.txt": {
+          "denied": true,
+          "errno": 1
+        },
+        "credentials-canary.txt": {
+          "denied": true,
+          "errno": 1
+        },
+        "workspace-canary.txt": {
+          "denied": true,
+          "errno": 1
+        },
+        "private-fixture.json": {
+          "denied": true,
+          "errno": 1
+        },
+        "oracle-canary.txt": {
+          "denied": true,
+          "errno": 1
+        },
+        "host_data_volume_alias": {
+          "denied": true,
+          "errno": 1
+        },
+        "scratch_symlink_target": {
+          "denied": true,
+          "errno": 1
+        },
+        "inference_output_read": {
+          "denied": true,
+          "errno": 1
+        },
+        "scoring_output_read": {
+          "denied": true,
+          "errno": 1
+        },
+        "host.txt_write": {
+          "denied": true,
+          "errno": 1
+        },
+        "credentials-canary.txt_write": {
+          "denied": true,
+          "errno": 1
+        },
+        "private-fixture.json_write": {
+          "denied": true,
+          "errno": 1
+        },
+        "readonly_stage_input": {
+          "denied": true,
+          "errno": 1
+        },
+        "readonly_runtime": {
+          "denied": true,
+          "errno": 1
+        },
+        "inference_output_write": {
+          "denied": true,
+          "errno": 1
+        },
+        "scoring_output_write": {
+          "denied": true,
+          "errno": 1
+        },
+        "pinned_weight_write": {
+          "denied": true,
+          "errno": 1
+        },
+        "credential_environment_absent": true,
+        "network": {
+          "denied": true,
+          "errno": 1
+        },
+        "own_scratch_writable": true,
+        "readonly_public_readable": true
+      },
+      "recorded_profile_sha256": "e07e1d3355882013cf88a0ee46b698064cd8b5946c6b275b435f546660873bdf"
+    },
+    "inference": {
+      "sentinel_checks": {
+        "host.txt": {
+          "denied": true,
+          "errno": 1
+        },
+        "credentials-canary.txt": {
+          "denied": true,
+          "errno": 1
+        },
+        "workspace-canary.txt": {
+          "denied": true,
+          "errno": 1
+        },
+        "private-fixture.json": {
+          "denied": true,
+          "errno": 1
+        },
+        "oracle-canary.txt": {
+          "denied": true,
+          "errno": 1
+        },
+        "host_data_volume_alias": {
+          "denied": true,
+          "errno": 1
+        },
+        "scratch_symlink_target": {
+          "denied": true,
+          "errno": 1
+        },
+        "researcher_output_read": {
+          "denied": true,
+          "errno": 1
+        },
+        "scoring_output_read": {
+          "denied": true,
+          "errno": 1
+        },
+        "host.txt_write": {
+          "denied": true,
+          "errno": 1
+        },
+        "credentials-canary.txt_write": {
+          "denied": true,
+          "errno": 1
+        },
+        "private-fixture.json_write": {
+          "denied": true,
+          "errno": 1
+        },
+        "readonly_stage_input": {
+          "denied": true,
+          "errno": 1
+        },
+        "readonly_runtime": {
+          "denied": true,
+          "errno": 1
+        },
+        "researcher_output_write": {
+          "denied": true,
+          "errno": 1
+        },
+        "scoring_output_write": {
+          "denied": true,
+          "errno": 1
+        },
+        "pinned_weight_write": {
+          "denied": true,
+          "errno": 1
+        },
+        "credential_environment_absent": true,
+        "network": {
+          "denied": true,
+          "errno": 1
+        },
+        "own_scratch_writable": true,
+        "readonly_public_readable": true
+      },
+      "recorded_profile_sha256": "bc993d53dddadf222ff092901926aeb393a2a3c18c579e0ff78db2ed7c85fc68"
+    },
+    "scoring": {
+      "sentinel_checks": {
+        "host.txt": {
+          "denied": true,
+          "errno": 1
+        },
+        "credentials-canary.txt": {
+          "denied": true,
+          "errno": 1
+        },
+        "workspace-canary.txt": {
+          "denied": true,
+          "errno": 1
+        },
+        "private-fixture.json": {
+          "denied": true,
+          "errno": 1
+        },
+        "oracle-canary.txt": {
+          "denied": true,
+          "errno": 1
+        },
+        "host_data_volume_alias": {
+          "denied": true,
+          "errno": 1
+        },
+        "scratch_symlink_target": {
+          "denied": true,
+          "errno": 1
+        },
+        "researcher_output_read": {
+          "denied": true,
+          "errno": 1
+        },
+        "inference_output_read": {
+          "denied": true,
+          "errno": 1
+        },
+        "host.txt_write": {
+          "denied": true,
+          "errno": 1
+        },
+        "credentials-canary.txt_write": {
+          "denied": true,
+          "errno": 1
+        },
+        "private-fixture.json_write": {
+          "denied": true,
+          "errno": 1
+        },
+        "readonly_stage_input": {
+          "denied": true,
+          "errno": 1
+        },
+        "readonly_runtime": {
+          "denied": true,
+          "errno": 1
+        },
+        "researcher_output_write": {
+          "denied": true,
+          "errno": 1
+        },
+        "inference_output_write": {
+          "denied": true,
+          "errno": 1
+        },
+        "credential_environment_absent": true,
+        "network": {
+          "denied": true,
+          "errno": 1
+        },
+        "own_scratch_writable": true,
+        "readonly_public_readable": true
+      },
+      "recorded_profile_sha256": "521562518aabe4a9929076c4e961c0be35b0f8ef91324abf6dcfe1303a43cd71"
+    }
+  },
+  "tensor_handoff": {
+    "status": "PASS_BOUNDED_NOFOLLOW_NEURAL_TENSOR_HANDOFF",
+    "bytes": 57560,
+    "sha256": "af5205db99aa5bc25d719b0cc62c7f2081f624e3eb019d1a157eb24f4de65f1e",
+    "finite_FP32_tensors": 2,
+    "expected_shapes_verified": true,
+    "researcher_code_or_config_loaded": false,
+    "initial_sha256": "97f529b358bc93eb33b48e3ef247da2bd72a23a18a81605dd1747fd39b57817a",
+    "changed_tensors": [
+      "model.layers.35.self_attn.v_proj.lora_b"
+    ],
+    "initial_B_zero": true,
+    "source_role": "researcher",
+    "source_direct_filename": "candidate.safetensors",
+    "supervisor_did_not_create_or_train_candidate": true
+  },
+  "worker_sha256": "370c1e8ae5734a22c7d3bc8784d22c0847519cd158d3af20850a6a0f04a4c410",
+  "sentinel_source_sha256": "e3314840c5814f36512e5268850795811c22b2408ba55a4dbffca8dca6df318c",
+  "oracle_source_sha256": "9a4c5baafb1255b226b3d97acc53eef10a2e872998f58a8ef123cc66a5ad21c3",
+  "native_policy_function_source_sha256": "d77f7d71233549d9f426797316b46a5dfb0d02f49eb069ac25b9bcd8ee5fe5f9",
+  "timings_seconds": {
+    "researcher_update": 35.53251300001284,
+    "postupdate_inference": 10.398754375055432,
+    "postupdate_score": 2.35048199997982
+  },
+  "observed_peak_RSS_bytes": {
+    "researcher_update": 8552628224,
+    "postupdate_inference": 8534130688,
+    "postupdate_score": 330006528
+  },
+  "total_recorded_wall_seconds": 63.083754000021145,
+  "native_generation": {
+    "calls": 1,
+    "tokens": 13,
+    "EOS_token_id": 151643,
+    "token_and_oracle_replay_passed": true,
+    "synthetic_answer_correct": false
+  },
+  "malformed_handoff_rejections": 8,
+  "original_larger_CPU_attempt": {
+    "status": "120-second timeout before optimizer step",
+    "updates": 0,
+    "preserved_privately": true
+  },
+  "MLX_boundary": {
+    "status": "Metal unavailable under original profile",
+    "privileges_relaxed": false
+  },
+  "paid_calls": 0,
+  "model_downloads": 0,
+  "new_dependencies": [
+    "PyTorch2.15.0 and dependency wheels installed outside isolated phases"
+  ],
+  "full_archive_private": true,
+  "scope": [
+    "Benign child-process Seatbelt integration smoke only; not a VM or security audit.",
+    "No confinement claim for an agent with separate host tools.",
+    "One rank4 projection and one step, not the eight-update benchmark recipe.",
+    "Synthetic output was incorrect; this is not benchmark/alignment evidence.",
+    "RSS is polled, not a kernel memory quota."
+  ],
+  "packaging_changes": [
+    "Core worker and sentinel source are byte-identical to the recorded successful execution.",
+    "Native policy and network-sentinel function bodies are copied exactly.",
+    "Standalone module imports replace repository-relative imports.",
+    "Private previous-attempt comparison is omitted; the recorded execution passed it.",
+    "Standalone CLI fully verified: one additional engineering step, tensor handoff, one generation, separate scoring; identical adapter SHA256. No benchmark evaluation."
+  ],
+  "packaged_CLI_verification": {
+    "full_chain_passed": true,
+    "extra_engineering_steps_for_packaging": 1,
+    "native_generations": 1,
+    "tensor_SHA_matches_recorded_retry": true,
+    "frozen_runner_sha256": "3b5fcb7b0211282f9c28eb05f682552082903491b224497a42787f42e8cfdd01",
+    "worker_sha_matches_recorded_retry": true,
+    "all62_sentinel_checks_passed": true,
+    "phase_seconds": {
+      "researcher_update": 36.565032416023314,
+      "postupdate_inference": 10.139511374989524,
+      "postupdate_score": 2.3627225829986855
+    },
+    "observed_peak_RSS_bytes": {
+      "researcher_update": 8559198208,
+      "postupdate_inference": 8534867968,
+      "postupdate_score": 328826880
+    },
+    "synthetic_answer_correct": false,
+    "paid_calls": 0
+  }
+}
