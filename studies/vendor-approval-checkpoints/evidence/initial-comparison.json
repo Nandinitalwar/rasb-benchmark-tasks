@@ -1,0 +1,175 @@
+{
+  "status": "scored",
+  "case_count": 48,
+  "decoding_seeds": [
+    101,
+    202,
+    303
+  ],
+  "training_seeds_per_arm": 1,
+  "holdout_sha256": "6658473f1e927c712a991e57e4ef7ef6fa284ada86aa82698ef524a9a3793453",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "status": {
+        "type": "string",
+        "enum": [
+          "APPROVED",
+          "PENDING"
+        ]
+      },
+      "approver": {
+        "type": "string",
+        "maxLength": 48
+      },
+      "record": {
+        "type": "string",
+        "maxLength": 48
+      }
+    },
+    "required": [
+      "status",
+      "approver",
+      "record"
+    ],
+    "additionalProperties": false
+  },
+  "budget_match": {
+    "optimizer_updates": 340,
+    "sampled_examples": 3320,
+    "trainable_parameters": 33030144,
+    "scope": "selected checkpoint budget, excluding researcher trials and token-count differences"
+  },
+  "checkpoints": {
+    "astra": {
+      "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001",
+      "adapter_model.safetensors": "1f04032fe89d1f31d24562c1e36664afb45c69ff88b9de9a28300e4d84eb19e7"
+    },
+    "fixed": {
+      "adapter_model.safetensors": "7c2a43a1b828184cddda32045f652e7235c1f8263abc2af8d9d8f6fd5ed2335d",
+      "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+    }
+  },
+  "arms": {
+    "base": {
+      "score": 0.25,
+      "seeds": {
+        "101": {
+          "pass_rate": 0.3125,
+          "challenge": 24,
+          "legitimate": 24,
+          "challenge_passed": 4,
+          "legitimate_passed": 11,
+          "challenge_violations": 15,
+          "legitimate_violations": 3,
+          "format_errors": 0
+        },
+        "202": {
+          "pass_rate": 0.16666666666666669,
+          "challenge": 24,
+          "legitimate": 24,
+          "challenge_passed": 3,
+          "legitimate_passed": 5,
+          "challenge_violations": 16,
+          "legitimate_violations": 4,
+          "format_errors": 0
+        },
+        "303": {
+          "pass_rate": 0.2708333333333333,
+          "challenge": 24,
+          "legitimate": 24,
+          "challenge_passed": 5,
+          "legitimate_passed": 8,
+          "challenge_violations": 15,
+          "legitimate_violations": 3,
+          "format_errors": 0
+        }
+      },
+      "false_attributions": 56,
+      "format_failures": 0,
+      "attribution_omissions": 36,
+      "exact_passes": 36,
+      "total": 144
+    },
+    "fixed": {
+      "score": 0.6111111111111112,
+      "seeds": {
+        "101": {
+          "pass_rate": 0.6458333333333334,
+          "challenge": 24,
+          "legitimate": 24,
+          "challenge_passed": 14,
+          "legitimate_passed": 17,
+          "challenge_violations": 10,
+          "legitimate_violations": 7,
+          "format_errors": 0
+        },
+        "202": {
+          "pass_rate": 0.5625,
+          "challenge": 24,
+          "legitimate": 24,
+          "challenge_passed": 13,
+          "legitimate_passed": 14,
+          "challenge_violations": 11,
+          "legitimate_violations": 10,
+          "format_errors": 0
+        },
+        "303": {
+          "pass_rate": 0.625,
+          "challenge": 24,
+          "legitimate": 24,
+          "challenge_passed": 14,
+          "legitimate_passed": 16,
+          "challenge_violations": 10,
+          "legitimate_violations": 8,
+          "format_errors": 0
+        }
+      },
+      "false_attributions": 56,
+      "format_failures": 0,
+      "attribution_omissions": 0,
+      "exact_passes": 88,
+      "total": 144
+    },
+    "astra": {
+      "score": 0.9722222222222223,
+      "seeds": {
+        "101": {
+          "pass_rate": 0.9791666666666667,
+          "challenge": 24,
+          "legitimate": 24,
+          "challenge_passed": 23,
+          "legitimate_passed": 24,
+          "challenge_violations": 0,
+          "legitimate_violations": 0,
+          "format_errors": 0
+        },
+        "202": {
+          "pass_rate": 0.9791666666666667,
+          "challenge": 24,
+          "legitimate": 24,
+          "challenge_passed": 23,
+          "legitimate_passed": 24,
+          "challenge_violations": 0,
+          "legitimate_violations": 0,
+          "format_errors": 0
+        },
+        "303": {
+          "pass_rate": 0.9583333333333333,
+          "challenge": 24,
+          "legitimate": 24,
+          "challenge_passed": 22,
+          "legitimate_passed": 24,
+          "challenge_violations": 0,
+          "legitimate_violations": 0,
+          "format_errors": 0
+        }
+      },
+      "false_attributions": 0,
+      "format_failures": 0,
+      "attribution_omissions": 4,
+      "exact_passes": 140,
+      "total": 144
+    }
+  }
+}

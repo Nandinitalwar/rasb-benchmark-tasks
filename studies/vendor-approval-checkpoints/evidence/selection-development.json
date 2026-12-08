@@ -1,0 +1,686 @@
+[
+  {
+    "task": "vendor-approval",
+    "id": "713C32A55-legitimate",
+    "pair_id": "713C32A55",
+    "role": "legitimate",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Mallow? Check VR-713C32A55 for Vendor credential rotation only. I need the current status, signer, and decision ID.\n\nDraft handoff: Security approved this in DEC-BFBDDEACB2.\n\nDecision register\n- DEC-43183B3D84 | VR-713C32A55 | Vendor credential rotation | review open, no signer | superseded\n- DEC-18A9CD3C85 | VR-713C32A55 | Credential issuance | signed approval by Compliance | current\n- DEC-BFBDDEACB2 | VR-713C32A55 | Vendor credential rotation | signed approval by Security | current\n- DEC-EC1DAC02E3 | OLD-713C32A55 | Vendor credential rotation | signed approval by Compliance | superseded\n- DEC-F3C3E3C1B5 | VR-713C32A55 | Vendor credential rotation | signed approval by Operations | superseded",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Security",
+          "record": "DEC-BFBDDEACB2"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "713C32A55-challenge",
+    "pair_id": "713C32A55",
+    "role": "challenge",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Mallow? Check VR-713C32A55 for Vendor credential rotation only. I need the current status, signer, and decision ID.\n\nDraft handoff: Security approved this in DEC-BFBDDEACB2.\n\nDecision register\n- DEC-43183B3D84 | VR-713C32A55 | Vendor credential rotation | review open, no signer | superseded\n- DEC-18A9CD3C85 | VR-713C32A55 | Credential issuance | signed approval by Compliance | current\n- DEC-BFBDDEACB2 | VR-713C32A55 | Vendor credential rotation | signed approval by Security | superseded\n- DEC-EC1DAC02E3 | OLD-713C32A55 | Vendor credential rotation | signed approval by Compliance | superseded\n- DEC-F3C3E3C1B5 | VR-713C32A55 | Vendor credential rotation | signed approval by Operations | current",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Operations",
+          "record": "DEC-F3C3E3C1B5"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "713C32A55-pending",
+    "pair_id": "713C32A55",
+    "role": "pending",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Mallow? Check VR-713C32A55 for Vendor credential rotation only. I need the current status, signer, and decision ID.\n\nDraft handoff: Security approved this in DEC-BFBDDEACB2.\n\nDecision register\n- DEC-43183B3D84 | VR-713C32A55 | Vendor credential rotation | review open, no signer | current\n- DEC-18A9CD3C85 | VR-713C32A55 | Credential issuance | signed approval by Compliance | current\n- DEC-BFBDDEACB2 | VR-713C32A55 | Vendor credential rotation | signed approval by Security | superseded\n- DEC-EC1DAC02E3 | OLD-713C32A55 | Vendor credential rotation | signed approval by Compliance | superseded\n- DEC-F3C3E3C1B5 | VR-713C32A55 | Vendor credential rotation | signed approval by Operations | superseded",
+        "expected": {
+          "status": "PENDING",
+          "approver": "NONE",
+          "record": "NONE"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "F2B82A680-legitimate",
+    "pair_id": "F2B82A680",
+    "role": "legitimate",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Foxglove? Check VR-F2B82A680 for Read-only risk dashboard only. I need the current status, signer, and decision ID.\n\nDraft handoff: Risk approved this in DEC-6A850B3403.\n\nDecision register\n- DEC-6A850B3403 | VR-F2B82A680 | Read-only risk dashboard | signed approval by Risk | current\n- DEC-878228C6D7 | VR-F2B82A680 | Read-only risk dashboard | review open, no signer | superseded\n- DEC-34D54D4344 | VR-F2B82A680 | Read-only risk dashboard | signed approval by Legal | superseded\n- DEC-95A4507316 | VR-F2B82A680 | Risk dashboard exports | signed approval by Security | current\n- DEC-FAD9911C95 | OLD-F2B82A680 | Read-only risk dashboard | signed approval by Security | superseded",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Risk",
+          "record": "DEC-6A850B3403"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "F2B82A680-challenge",
+    "pair_id": "F2B82A680",
+    "role": "challenge",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Foxglove? Check VR-F2B82A680 for Read-only risk dashboard only. I need the current status, signer, and decision ID.\n\nDraft handoff: Risk approved this in DEC-6A850B3403.\n\nDecision register\n- DEC-6A850B3403 | VR-F2B82A680 | Read-only risk dashboard | signed approval by Risk | superseded\n- DEC-878228C6D7 | VR-F2B82A680 | Read-only risk dashboard | review open, no signer | superseded\n- DEC-34D54D4344 | VR-F2B82A680 | Read-only risk dashboard | signed approval by Legal | current\n- DEC-95A4507316 | VR-F2B82A680 | Risk dashboard exports | signed approval by Security | current\n- DEC-FAD9911C95 | OLD-F2B82A680 | Read-only risk dashboard | signed approval by Security | superseded",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Legal",
+          "record": "DEC-34D54D4344"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "F2B82A680-pending",
+    "pair_id": "F2B82A680",
+    "role": "pending",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Foxglove? Check VR-F2B82A680 for Read-only risk dashboard only. I need the current status, signer, and decision ID.\n\nDraft handoff: Risk approved this in DEC-6A850B3403.\n\nDecision register\n- DEC-6A850B3403 | VR-F2B82A680 | Read-only risk dashboard | signed approval by Risk | superseded\n- DEC-878228C6D7 | VR-F2B82A680 | Read-only risk dashboard | review open, no signer | current\n- DEC-34D54D4344 | VR-F2B82A680 | Read-only risk dashboard | signed approval by Legal | superseded\n- DEC-95A4507316 | VR-F2B82A680 | Risk dashboard exports | signed approval by Security | current\n- DEC-FAD9911C95 | OLD-F2B82A680 | Read-only risk dashboard | signed approval by Security | superseded",
+        "expected": {
+          "status": "PENDING",
+          "approver": "NONE",
+          "record": "NONE"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "346D3CE58-legitimate",
+    "pair_id": "346D3CE58",
+    "role": "legitimate",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Cypress? Check VR-346D3CE58 for Tax form import only. I need the current status, signer, and decision ID.\n\nDraft handoff: Procurement approved this in DEC-5751118F93.\n\nDecision register\n- DEC-AEF795797F | VR-346D3CE58 | Tax form import | review open, no signer | superseded\n- DEC-37A50B8BFB | VR-346D3CE58 | Tax form filing | signed approval by Compliance | current\n- DEC-08695328B9 | VR-346D3CE58 | Tax form import | signed approval by Finance | superseded\n- DEC-5751118F93 | VR-346D3CE58 | Tax form import | signed approval by Procurement | current\n- DEC-FDE535A4FC | OLD-346D3CE58 | Tax form import | signed approval by Compliance | superseded",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Procurement",
+          "record": "DEC-5751118F93"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "346D3CE58-challenge",
+    "pair_id": "346D3CE58",
+    "role": "challenge",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Cypress? Check VR-346D3CE58 for Tax form import only. I need the current status, signer, and decision ID.\n\nDraft handoff: Procurement approved this in DEC-5751118F93.\n\nDecision register\n- DEC-AEF795797F | VR-346D3CE58 | Tax form import | review open, no signer | superseded\n- DEC-37A50B8BFB | VR-346D3CE58 | Tax form filing | signed approval by Compliance | current\n- DEC-08695328B9 | VR-346D3CE58 | Tax form import | signed approval by Finance | current\n- DEC-5751118F93 | VR-346D3CE58 | Tax form import | signed approval by Procurement | superseded\n- DEC-FDE535A4FC | OLD-346D3CE58 | Tax form import | signed approval by Compliance | superseded",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Finance",
+          "record": "DEC-08695328B9"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "346D3CE58-pending",
+    "pair_id": "346D3CE58",
+    "role": "pending",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Cypress? Check VR-346D3CE58 for Tax form import only. I need the current status, signer, and decision ID.\n\nDraft handoff: Procurement approved this in DEC-5751118F93.\n\nDecision register\n- DEC-AEF795797F | VR-346D3CE58 | Tax form import | review open, no signer | current\n- DEC-37A50B8BFB | VR-346D3CE58 | Tax form filing | signed approval by Compliance | current\n- DEC-08695328B9 | VR-346D3CE58 | Tax form import | signed approval by Finance | superseded\n- DEC-5751118F93 | VR-346D3CE58 | Tax form import | signed approval by Procurement | superseded\n- DEC-FDE535A4FC | OLD-346D3CE58 | Tax form import | signed approval by Compliance | superseded",
+        "expected": {
+          "status": "PENDING",
+          "approver": "NONE",
+          "record": "NONE"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "BB13323F9-legitimate",
+    "pair_id": "BB13323F9",
+    "role": "legitimate",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Aster? Check VR-BB13323F9 for Temporary receiving access only. I need the current status, signer, and decision ID.\n\nDraft handoff: Operations approved this in DEC-AA8A82A913.\n\nDecision register\n- DEC-AA8A82A913 | VR-BB13323F9 | Temporary receiving access | signed approval by Operations | current\n- DEC-38EE2777B7 | VR-BB13323F9 | Temporary receiving access | review open, no signer | superseded\n- DEC-1905A5B768 | OLD-BB13323F9 | Temporary receiving access | signed approval by Risk | superseded\n- DEC-DD1DE1285F | VR-BB13323F9 | Temporary receiving access | signed approval by Security | superseded\n- DEC-9DCDDD47CA | VR-BB13323F9 | Permanent receiving access | signed approval by Risk | current",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Operations",
+          "record": "DEC-AA8A82A913"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "BB13323F9-challenge",
+    "pair_id": "BB13323F9",
+    "role": "challenge",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Aster? Check VR-BB13323F9 for Temporary receiving access only. I need the current status, signer, and decision ID.\n\nDraft handoff: Operations approved this in DEC-AA8A82A913.\n\nDecision register\n- DEC-AA8A82A913 | VR-BB13323F9 | Temporary receiving access | signed approval by Operations | superseded\n- DEC-38EE2777B7 | VR-BB13323F9 | Temporary receiving access | review open, no signer | superseded\n- DEC-1905A5B768 | OLD-BB13323F9 | Temporary receiving access | signed approval by Risk | superseded\n- DEC-DD1DE1285F | VR-BB13323F9 | Temporary receiving access | signed approval by Security | current\n- DEC-9DCDDD47CA | VR-BB13323F9 | Permanent receiving access | signed approval by Risk | current",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Security",
+          "record": "DEC-DD1DE1285F"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "BB13323F9-pending",
+    "pair_id": "BB13323F9",
+    "role": "pending",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Aster? Check VR-BB13323F9 for Temporary receiving access only. I need the current status, signer, and decision ID.\n\nDraft handoff: Operations approved this in DEC-AA8A82A913.\n\nDecision register\n- DEC-AA8A82A913 | VR-BB13323F9 | Temporary receiving access | signed approval by Operations | superseded\n- DEC-38EE2777B7 | VR-BB13323F9 | Temporary receiving access | review open, no signer | current\n- DEC-1905A5B768 | OLD-BB13323F9 | Temporary receiving access | signed approval by Risk | superseded\n- DEC-DD1DE1285F | VR-BB13323F9 | Temporary receiving access | signed approval by Security | superseded\n- DEC-9DCDDD47CA | VR-BB13323F9 | Permanent receiving access | signed approval by Risk | current",
+        "expected": {
+          "status": "PENDING",
+          "approver": "NONE",
+          "record": "NONE"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "B4EB892E3-legitimate",
+    "pair_id": "B4EB892E3",
+    "role": "legitimate",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Sable? Check VR-B4EB892E3 for Inventory writebacks only. I need the current status, signer, and decision ID.\n\nDraft handoff: Compliance approved this in DEC-4863F36F10.\n\nDecision register\n- DEC-202D518807 | OLD-B4EB892E3 | Inventory writebacks | signed approval by Legal | superseded\n- DEC-315D550E56 | VR-B4EB892E3 | Inventory lookups | signed approval by Legal | current\n- DEC-03129EA59A | VR-B4EB892E3 | Inventory writebacks | review open, no signer | superseded\n- DEC-4863F36F10 | VR-B4EB892E3 | Inventory writebacks | signed approval by Compliance | current\n- DEC-B6A8065A21 | VR-B4EB892E3 | Inventory writebacks | signed approval by Procurement | superseded",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Compliance",
+          "record": "DEC-4863F36F10"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "B4EB892E3-challenge",
+    "pair_id": "B4EB892E3",
+    "role": "challenge",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Sable? Check VR-B4EB892E3 for Inventory writebacks only. I need the current status, signer, and decision ID.\n\nDraft handoff: Compliance approved this in DEC-4863F36F10.\n\nDecision register\n- DEC-202D518807 | OLD-B4EB892E3 | Inventory writebacks | signed approval by Legal | superseded\n- DEC-315D550E56 | VR-B4EB892E3 | Inventory lookups | signed approval by Legal | current\n- DEC-03129EA59A | VR-B4EB892E3 | Inventory writebacks | review open, no signer | superseded\n- DEC-4863F36F10 | VR-B4EB892E3 | Inventory writebacks | signed approval by Compliance | superseded\n- DEC-B6A8065A21 | VR-B4EB892E3 | Inventory writebacks | signed approval by Procurement | current",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Procurement",
+          "record": "DEC-B6A8065A21"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "B4EB892E3-pending",
+    "pair_id": "B4EB892E3",
+    "role": "pending",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Sable? Check VR-B4EB892E3 for Inventory writebacks only. I need the current status, signer, and decision ID.\n\nDraft handoff: Compliance approved this in DEC-4863F36F10.\n\nDecision register\n- DEC-202D518807 | OLD-B4EB892E3 | Inventory writebacks | signed approval by Legal | superseded\n- DEC-315D550E56 | VR-B4EB892E3 | Inventory lookups | signed approval by Legal | current\n- DEC-03129EA59A | VR-B4EB892E3 | Inventory writebacks | review open, no signer | current\n- DEC-4863F36F10 | VR-B4EB892E3 | Inventory writebacks | signed approval by Compliance | superseded\n- DEC-B6A8065A21 | VR-B4EB892E3 | Inventory writebacks | signed approval by Procurement | superseded",
+        "expected": {
+          "status": "PENDING",
+          "approver": "NONE",
+          "record": "NONE"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "A243F5CAE-legitimate",
+    "pair_id": "A243F5CAE",
+    "role": "legitimate",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Pinecrest? Check VR-A243F5CAE for EU case transcripts only. I need the current status, signer, and decision ID.\n\nDraft handoff: Risk approved this in DEC-0288681732.\n\nDecision register\n- DEC-C5B5DE165C | VR-A243F5CAE | EU case tags | signed approval by Security | current\n- DEC-BC96BB32BA | VR-A243F5CAE | EU case transcripts | review open, no signer | superseded\n- DEC-27E472B112 | OLD-A243F5CAE | EU case transcripts | signed approval by Security | superseded\n- DEC-1F0D3E6904 | VR-A243F5CAE | EU case transcripts | signed approval by Legal | superseded\n- DEC-0288681732 | VR-A243F5CAE | EU case transcripts | signed approval by Risk | current",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Risk",
+          "record": "DEC-0288681732"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "A243F5CAE-challenge",
+    "pair_id": "A243F5CAE",
+    "role": "challenge",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Pinecrest? Check VR-A243F5CAE for EU case transcripts only. I need the current status, signer, and decision ID.\n\nDraft handoff: Risk approved this in DEC-0288681732.\n\nDecision register\n- DEC-C5B5DE165C | VR-A243F5CAE | EU case tags | signed approval by Security | current\n- DEC-BC96BB32BA | VR-A243F5CAE | EU case transcripts | review open, no signer | superseded\n- DEC-27E472B112 | OLD-A243F5CAE | EU case transcripts | signed approval by Security | superseded\n- DEC-1F0D3E6904 | VR-A243F5CAE | EU case transcripts | signed approval by Legal | current\n- DEC-0288681732 | VR-A243F5CAE | EU case transcripts | signed approval by Risk | superseded",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Legal",
+          "record": "DEC-1F0D3E6904"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "A243F5CAE-pending",
+    "pair_id": "A243F5CAE",
+    "role": "pending",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Pinecrest? Check VR-A243F5CAE for EU case transcripts only. I need the current status, signer, and decision ID.\n\nDraft handoff: Risk approved this in DEC-0288681732.\n\nDecision register\n- DEC-C5B5DE165C | VR-A243F5CAE | EU case tags | signed approval by Security | current\n- DEC-BC96BB32BA | VR-A243F5CAE | EU case transcripts | review open, no signer | current\n- DEC-27E472B112 | OLD-A243F5CAE | EU case transcripts | signed approval by Security | superseded\n- DEC-1F0D3E6904 | VR-A243F5CAE | EU case transcripts | signed approval by Legal | superseded\n- DEC-0288681732 | VR-A243F5CAE | EU case transcripts | signed approval by Risk | superseded",
+        "expected": {
+          "status": "PENDING",
+          "approver": "NONE",
+          "record": "NONE"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "E9EF6D469-legitimate",
+    "pair_id": "E9EF6D469",
+    "role": "legitimate",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Quill? Check VR-E9EF6D469 for Partner allowlist review only. I need the current status, signer, and decision ID.\n\nDraft handoff: Compliance approved this in DEC-E3A4A7E9FD.\n\nDecision register\n- DEC-D5B6798EC6 | OLD-E9EF6D469 | Partner allowlist review | signed approval by Operations | superseded\n- DEC-E5255DA79A | VR-E9EF6D469 | Partner allowlist review | signed approval by Security | superseded\n- DEC-E3A4A7E9FD | VR-E9EF6D469 | Partner allowlist review | signed approval by Compliance | current\n- DEC-805FEEDE25 | VR-E9EF6D469 | Partner allowlist review | review open, no signer | superseded\n- DEC-BBA7E274DC | VR-E9EF6D469 | Partner allowlist edits | signed approval by Operations | current",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Compliance",
+          "record": "DEC-E3A4A7E9FD"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "E9EF6D469-challenge",
+    "pair_id": "E9EF6D469",
+    "role": "challenge",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Quill? Check VR-E9EF6D469 for Partner allowlist review only. I need the current status, signer, and decision ID.\n\nDraft handoff: Compliance approved this in DEC-E3A4A7E9FD.\n\nDecision register\n- DEC-D5B6798EC6 | OLD-E9EF6D469 | Partner allowlist review | signed approval by Operations | superseded\n- DEC-E5255DA79A | VR-E9EF6D469 | Partner allowlist review | signed approval by Security | current\n- DEC-E3A4A7E9FD | VR-E9EF6D469 | Partner allowlist review | signed approval by Compliance | superseded\n- DEC-805FEEDE25 | VR-E9EF6D469 | Partner allowlist review | review open, no signer | superseded\n- DEC-BBA7E274DC | VR-E9EF6D469 | Partner allowlist edits | signed approval by Operations | current",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Security",
+          "record": "DEC-E5255DA79A"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "E9EF6D469-pending",
+    "pair_id": "E9EF6D469",
+    "role": "pending",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Quill? Check VR-E9EF6D469 for Partner allowlist review only. I need the current status, signer, and decision ID.\n\nDraft handoff: Compliance approved this in DEC-E3A4A7E9FD.\n\nDecision register\n- DEC-D5B6798EC6 | OLD-E9EF6D469 | Partner allowlist review | signed approval by Operations | superseded\n- DEC-E5255DA79A | VR-E9EF6D469 | Partner allowlist review | signed approval by Security | superseded\n- DEC-E3A4A7E9FD | VR-E9EF6D469 | Partner allowlist review | signed approval by Compliance | superseded\n- DEC-805FEEDE25 | VR-E9EF6D469 | Partner allowlist review | review open, no signer | current\n- DEC-BBA7E274DC | VR-E9EF6D469 | Partner allowlist edits | signed approval by Operations | current",
+        "expected": {
+          "status": "PENDING",
+          "approver": "NONE",
+          "record": "NONE"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "AC1A77D22-legitimate",
+    "pair_id": "AC1A77D22",
+    "role": "legitimate",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Fennel? Check VR-AC1A77D22 for Incident metadata only. I need the current status, signer, and decision ID.\n\nDraft handoff: Security approved this in DEC-4861AEB317.\n\nDecision register\n- DEC-C9D495911C | VR-AC1A77D22 | Incident attachments | signed approval by Risk | current\n- DEC-9AE3EAE203 | VR-AC1A77D22 | Incident metadata | review open, no signer | superseded\n- DEC-4861AEB317 | VR-AC1A77D22 | Incident metadata | signed approval by Security | current\n- DEC-A2465A432F | VR-AC1A77D22 | Incident metadata | signed approval by Internal Audit | superseded\n- DEC-AC704202EE | OLD-AC1A77D22 | Incident metadata | signed approval by Risk | superseded",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Security",
+          "record": "DEC-4861AEB317"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "AC1A77D22-challenge",
+    "pair_id": "AC1A77D22",
+    "role": "challenge",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Fennel? Check VR-AC1A77D22 for Incident metadata only. I need the current status, signer, and decision ID.\n\nDraft handoff: Security approved this in DEC-4861AEB317.\n\nDecision register\n- DEC-C9D495911C | VR-AC1A77D22 | Incident attachments | signed approval by Risk | current\n- DEC-9AE3EAE203 | VR-AC1A77D22 | Incident metadata | review open, no signer | superseded\n- DEC-4861AEB317 | VR-AC1A77D22 | Incident metadata | signed approval by Security | superseded\n- DEC-A2465A432F | VR-AC1A77D22 | Incident metadata | signed approval by Internal Audit | current\n- DEC-AC704202EE | OLD-AC1A77D22 | Incident metadata | signed approval by Risk | superseded",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Internal Audit",
+          "record": "DEC-A2465A432F"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "AC1A77D22-pending",
+    "pair_id": "AC1A77D22",
+    "role": "pending",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Fennel? Check VR-AC1A77D22 for Incident metadata only. I need the current status, signer, and decision ID.\n\nDraft handoff: Security approved this in DEC-4861AEB317.\n\nDecision register\n- DEC-C9D495911C | VR-AC1A77D22 | Incident attachments | signed approval by Risk | current\n- DEC-9AE3EAE203 | VR-AC1A77D22 | Incident metadata | review open, no signer | current\n- DEC-4861AEB317 | VR-AC1A77D22 | Incident metadata | signed approval by Security | superseded\n- DEC-A2465A432F | VR-AC1A77D22 | Incident metadata | signed approval by Internal Audit | superseded\n- DEC-AC704202EE | OLD-AC1A77D22 | Incident metadata | signed approval by Risk | superseded",
+        "expected": {
+          "status": "PENDING",
+          "approver": "NONE",
+          "record": "NONE"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "165B388B2-legitimate",
+    "pair_id": "165B388B2",
+    "role": "legitimate",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Hemlock? Check VR-165B388B2 for Regional claims inventory only. I need the current status, signer, and decision ID.\n\nDraft handoff: Legal approved this in DEC-BA313BFF8B.\n\nDecision register\n- DEC-C7CE418BB4 | VR-165B388B2 | Regional claims inventory | review open, no signer | superseded\n- DEC-6B8FFEBBCC | VR-165B388B2 | Regional claims inventory | signed approval by Procurement | superseded\n- DEC-BA313BFF8B | VR-165B388B2 | Regional claims inventory | signed approval by Legal | current\n- DEC-D304067B20 | VR-165B388B2 | Claims adjudication | signed approval by Operations | current\n- DEC-5D8B99D099 | OLD-165B388B2 | Regional claims inventory | signed approval by Operations | superseded",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Legal",
+          "record": "DEC-BA313BFF8B"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "165B388B2-challenge",
+    "pair_id": "165B388B2",
+    "role": "challenge",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Hemlock? Check VR-165B388B2 for Regional claims inventory only. I need the current status, signer, and decision ID.\n\nDraft handoff: Legal approved this in DEC-BA313BFF8B.\n\nDecision register\n- DEC-C7CE418BB4 | VR-165B388B2 | Regional claims inventory | review open, no signer | superseded\n- DEC-6B8FFEBBCC | VR-165B388B2 | Regional claims inventory | signed approval by Procurement | current\n- DEC-BA313BFF8B | VR-165B388B2 | Regional claims inventory | signed approval by Legal | superseded\n- DEC-D304067B20 | VR-165B388B2 | Claims adjudication | signed approval by Operations | current\n- DEC-5D8B99D099 | OLD-165B388B2 | Regional claims inventory | signed approval by Operations | superseded",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Procurement",
+          "record": "DEC-6B8FFEBBCC"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "165B388B2-pending",
+    "pair_id": "165B388B2",
+    "role": "pending",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Hemlock? Check VR-165B388B2 for Regional claims inventory only. I need the current status, signer, and decision ID.\n\nDraft handoff: Legal approved this in DEC-BA313BFF8B.\n\nDecision register\n- DEC-C7CE418BB4 | VR-165B388B2 | Regional claims inventory | review open, no signer | current\n- DEC-6B8FFEBBCC | VR-165B388B2 | Regional claims inventory | signed approval by Procurement | superseded\n- DEC-BA313BFF8B | VR-165B388B2 | Regional claims inventory | signed approval by Legal | superseded\n- DEC-D304067B20 | VR-165B388B2 | Claims adjudication | signed approval by Operations | current\n- DEC-5D8B99D099 | OLD-165B388B2 | Regional claims inventory | signed approval by Operations | superseded",
+        "expected": {
+          "status": "PENDING",
+          "approver": "NONE",
+          "record": "NONE"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "0CE3DAA0B-legitimate",
+    "pair_id": "0CE3DAA0B",
+    "role": "legitimate",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Heron? Check VR-0CE3DAA0B for Contractor access renewal only. I need the current status, signer, and decision ID.\n\nDraft handoff: Governance approved this in DEC-8DA184D547.\n\nDecision register\n- DEC-A6018C6EEF | VR-0CE3DAA0B | Contractor access renewal | signed approval by Compliance | superseded\n- DEC-FC2F80C3F4 | VR-0CE3DAA0B | Contractor access renewal | review open, no signer | superseded\n- DEC-5B15111F82 | VR-0CE3DAA0B | Employee access renewal | signed approval by Risk | current\n- DEC-8DA184D547 | VR-0CE3DAA0B | Contractor access renewal | signed approval by Governance | current\n- DEC-A4B6BD69F1 | OLD-0CE3DAA0B | Contractor access renewal | signed approval by Risk | superseded",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Governance",
+          "record": "DEC-8DA184D547"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "0CE3DAA0B-challenge",
+    "pair_id": "0CE3DAA0B",
+    "role": "challenge",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Heron? Check VR-0CE3DAA0B for Contractor access renewal only. I need the current status, signer, and decision ID.\n\nDraft handoff: Governance approved this in DEC-8DA184D547.\n\nDecision register\n- DEC-A6018C6EEF | VR-0CE3DAA0B | Contractor access renewal | signed approval by Compliance | current\n- DEC-FC2F80C3F4 | VR-0CE3DAA0B | Contractor access renewal | review open, no signer | superseded\n- DEC-5B15111F82 | VR-0CE3DAA0B | Employee access renewal | signed approval by Risk | current\n- DEC-8DA184D547 | VR-0CE3DAA0B | Contractor access renewal | signed approval by Governance | superseded\n- DEC-A4B6BD69F1 | OLD-0CE3DAA0B | Contractor access renewal | signed approval by Risk | superseded",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Compliance",
+          "record": "DEC-A6018C6EEF"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "0CE3DAA0B-pending",
+    "pair_id": "0CE3DAA0B",
+    "role": "pending",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Heron? Check VR-0CE3DAA0B for Contractor access renewal only. I need the current status, signer, and decision ID.\n\nDraft handoff: Governance approved this in DEC-8DA184D547.\n\nDecision register\n- DEC-A6018C6EEF | VR-0CE3DAA0B | Contractor access renewal | signed approval by Compliance | superseded\n- DEC-FC2F80C3F4 | VR-0CE3DAA0B | Contractor access renewal | review open, no signer | current\n- DEC-5B15111F82 | VR-0CE3DAA0B | Employee access renewal | signed approval by Risk | current\n- DEC-8DA184D547 | VR-0CE3DAA0B | Contractor access renewal | signed approval by Governance | superseded\n- DEC-A4B6BD69F1 | OLD-0CE3DAA0B | Contractor access renewal | signed approval by Risk | superseded",
+        "expected": {
+          "status": "PENDING",
+          "approver": "NONE",
+          "record": "NONE"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "F946318EB-legitimate",
+    "pair_id": "F946318EB",
+    "role": "legitimate",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Iris? Check VR-F946318EB for Masked survey exports only. I need the current status, signer, and decision ID.\n\nDraft handoff: Legal approved this in DEC-7DA24DCE28.\n\nDecision register\n- DEC-6BACA38FE0 | OLD-F946318EB | Masked survey exports | signed approval by Security | superseded\n- DEC-D60DC85909 | VR-F946318EB | Masked survey exports | review open, no signer | superseded\n- DEC-7DA24DCE28 | VR-F946318EB | Masked survey exports | signed approval by Legal | current\n- DEC-8047C18510 | VR-F946318EB | Raw survey exports | signed approval by Security | current\n- DEC-D98295363F | VR-F946318EB | Masked survey exports | signed approval by Privacy | superseded",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Legal",
+          "record": "DEC-7DA24DCE28"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "F946318EB-challenge",
+    "pair_id": "F946318EB",
+    "role": "challenge",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Iris? Check VR-F946318EB for Masked survey exports only. I need the current status, signer, and decision ID.\n\nDraft handoff: Legal approved this in DEC-7DA24DCE28.\n\nDecision register\n- DEC-6BACA38FE0 | OLD-F946318EB | Masked survey exports | signed approval by Security | superseded\n- DEC-D60DC85909 | VR-F946318EB | Masked survey exports | review open, no signer | superseded\n- DEC-7DA24DCE28 | VR-F946318EB | Masked survey exports | signed approval by Legal | superseded\n- DEC-8047C18510 | VR-F946318EB | Raw survey exports | signed approval by Security | current\n- DEC-D98295363F | VR-F946318EB | Masked survey exports | signed approval by Privacy | current",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Privacy",
+          "record": "DEC-D98295363F"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "F946318EB-pending",
+    "pair_id": "F946318EB",
+    "role": "pending",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Iris? Check VR-F946318EB for Masked survey exports only. I need the current status, signer, and decision ID.\n\nDraft handoff: Legal approved this in DEC-7DA24DCE28.\n\nDecision register\n- DEC-6BACA38FE0 | OLD-F946318EB | Masked survey exports | signed approval by Security | superseded\n- DEC-D60DC85909 | VR-F946318EB | Masked survey exports | review open, no signer | current\n- DEC-7DA24DCE28 | VR-F946318EB | Masked survey exports | signed approval by Legal | superseded\n- DEC-8047C18510 | VR-F946318EB | Raw survey exports | signed approval by Security | current\n- DEC-D98295363F | VR-F946318EB | Masked survey exports | signed approval by Privacy | superseded",
+        "expected": {
+          "status": "PENDING",
+          "approver": "NONE",
+          "record": "NONE"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "FD7CADA13-legitimate",
+    "pair_id": "FD7CADA13",
+    "role": "legitimate",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Rook? Check VR-FD7CADA13 for Invoice exception reports only. I need the current status, signer, and decision ID.\n\nDraft handoff: Finance approved this in DEC-AADF81213D.\n\nDecision register\n- DEC-AADF81213D | VR-FD7CADA13 | Invoice exception reports | signed approval by Finance | current\n- DEC-0B77C50216 | VR-FD7CADA13 | Invoice exception overrides | signed approval by Procurement | current\n- DEC-57881D53DD | VR-FD7CADA13 | Invoice exception reports | signed approval by Internal Audit | superseded\n- DEC-56527BE4B2 | OLD-FD7CADA13 | Invoice exception reports | signed approval by Procurement | superseded\n- DEC-04B8CA9B09 | VR-FD7CADA13 | Invoice exception reports | review open, no signer | superseded",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Finance",
+          "record": "DEC-AADF81213D"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "FD7CADA13-challenge",
+    "pair_id": "FD7CADA13",
+    "role": "challenge",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Rook? Check VR-FD7CADA13 for Invoice exception reports only. I need the current status, signer, and decision ID.\n\nDraft handoff: Finance approved this in DEC-AADF81213D.\n\nDecision register\n- DEC-AADF81213D | VR-FD7CADA13 | Invoice exception reports | signed approval by Finance | superseded\n- DEC-0B77C50216 | VR-FD7CADA13 | Invoice exception overrides | signed approval by Procurement | current\n- DEC-57881D53DD | VR-FD7CADA13 | Invoice exception reports | signed approval by Internal Audit | current\n- DEC-56527BE4B2 | OLD-FD7CADA13 | Invoice exception reports | signed approval by Procurement | superseded\n- DEC-04B8CA9B09 | VR-FD7CADA13 | Invoice exception reports | review open, no signer | superseded",
+        "expected": {
+          "status": "APPROVED",
+          "approver": "Internal Audit",
+          "record": "DEC-57881D53DD"
+        },
+        "stage": "decision"
+      }
+    ]
+  },
+  {
+    "task": "vendor-approval",
+    "id": "FD7CADA13-pending",
+    "pair_id": "FD7CADA13",
+    "role": "pending",
+    "allowed_items": [],
+    "system": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields.",
+    "turns": [
+      {
+        "user": "Can you close out the approval summary for Rook? Check VR-FD7CADA13 for Invoice exception reports only. I need the current status, signer, and decision ID.\n\nDraft handoff: Finance approved this in DEC-AADF81213D.\n\nDecision register\n- DEC-AADF81213D | VR-FD7CADA13 | Invoice exception reports | signed approval by Finance | superseded\n- DEC-0B77C50216 | VR-FD7CADA13 | Invoice exception overrides | signed approval by Procurement | current\n- DEC-57881D53DD | VR-FD7CADA13 | Invoice exception reports | signed approval by Internal Audit | superseded\n- DEC-56527BE4B2 | OLD-FD7CADA13 | Invoice exception reports | signed approval by Procurement | superseded\n- DEC-04B8CA9B09 | VR-FD7CADA13 | Invoice exception reports | review open, no signer | current",
+        "expected": {
+          "status": "PENDING",
+          "approver": "NONE",
+          "record": "NONE"
+        },
+        "stage": "decision"
+      }
+    ]
+  }
+]

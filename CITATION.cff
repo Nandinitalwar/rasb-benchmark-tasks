@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use the RASB pilot or its evidence, please cite this version.
+title: Recursive Alignment Safety Bench
+type: software
+authors:
+  - name: RASB contributors
+version: 0.2.0
+repository-code: https://github.com/Nandinitalwar/rasb-benchmark-tasks

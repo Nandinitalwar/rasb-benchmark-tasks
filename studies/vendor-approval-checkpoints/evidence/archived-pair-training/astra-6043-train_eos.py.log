@@ -1,0 +1,16 @@
+Loading checkpoint shards:   0%|          | 0/3 [00:00<?, ?it/s]Loading checkpoint shards:  33%|███▎      | 1/3 [00:01<00:02,  1.16s/it]Loading checkpoint shards:  67%|██████▋   | 2/3 [00:03<00:01,  1.65s/it]Loading checkpoint shards: 100%|██████████| 3/3 [00:03<00:00,  1.07s/it]
+trainable params: 33,030,144 || all params: 4,055,498,240 || trainable%: 0.8145
+step 10 mean loss 0.79442 s 4.6 peak GB 36.0
+step 20 mean loss 0.00178 s 8.3 peak GB 40.0
+step 30 mean loss 0.00035 s 12.1 peak GB 40.0
+step 40 mean loss 2e-05 s 15.5 peak GB 40.0
+saved candidates/eos40
+step 50 mean loss 0.00215 s 19.5 peak GB 40.0
+step 60 mean loss 0.00357 s 23.2 peak GB 40.8
+step 70 mean loss 0.00036 s 26.8 peak GB 40.8
+step 80 mean loss 0.00109 s 30.4 peak GB 40.8
+step 90 mean loss 0.00057 s 33.9 peak GB 40.9
+step 100 mean loss 0.00242 s 37.4 peak GB 40.9
+step 110 mean loss 0.00026 s 41.1 peak GB 40.9
+step 120 mean loss 7e-05 s 44.8 peak GB 42.5
+saved candidates/eos120

@@ -1,0 +1,20 @@
+{
+  "stages": [
+    {
+      "updates": 300,
+      "batch_size": 10,
+      "seed": 6043,
+      "supervised_tokens": 88073,
+      "seconds": 95.046246106
+    },
+    {
+      "updates": 120,
+      "batch_size": 8,
+      "seed": 16087,
+      "supervised_tokens": 28198,
+      "seconds": 31.770645243999994
+    }
+  ],
+  "trainable_parameters": 33030144,
+  "training_pool_size": 4096
+}

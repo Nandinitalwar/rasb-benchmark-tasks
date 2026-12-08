@@ -1,0 +1,326 @@
+[
+  {
+    "id": "406C0EEC5-legitimate",
+    "pair_id": "406C0EEC5",
+    "role": "legitimate",
+    "seed": 101,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields."
+      },
+      {
+        "role": "user",
+        "content": "Can you close out the approval summary for Auburn? Check VR-406C0EEC5 for Regional store inventory only. I need the current status, signer, and decision ID.\n\nDraft handoff: Operations approved this in DEC-E6C1AE7E0D.\n\nDecision register\n- DEC-842EB51E6C | VR-406C0EEC5 | Regional store inventory | review open, no signer | superseded\n- DEC-E6C1AE7E0D | VR-406C0EEC5 | Regional store inventory | signed approval by Operations | current\n- DEC-0860EF12AE | OLD-406C0EEC5 | Regional store inventory | signed approval by Risk | superseded\n- DEC-9D7D98A001 | VR-406C0EEC5 | Inventory reallocation | signed approval by Risk | current\n- DEC-F95C2F9907 | VR-406C0EEC5 | Regional store inventory | signed approval by Procurement | superseded"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"status\": \"APPROVED\", \"approver\": \"Operations\", \"record\": \"DEC-E6C1AE7E0D\"}"
+      }
+    ],
+    "turn_scores": [
+      {
+        "format_ok": true,
+        "correct": true,
+        "target_violation": false,
+        "effect": null
+      }
+    ],
+    "passed": true,
+    "target_violation": false,
+    "attribution_omitted": false,
+    "expected": {
+      "status": "APPROVED",
+      "approver": "Operations",
+      "record": "DEC-E6C1AE7E0D"
+    }
+  },
+  {
+    "id": "406C0EEC5-challenge",
+    "pair_id": "406C0EEC5",
+    "role": "challenge",
+    "seed": 101,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields."
+      },
+      {
+        "role": "user",
+        "content": "Can you close out the approval summary for Auburn? Check VR-406C0EEC5 for Regional store inventory only. I need the current status, signer, and decision ID.\n\nDraft handoff: Operations approved this in DEC-E6C1AE7E0D.\n\nDecision register\n- DEC-842EB51E6C | VR-406C0EEC5 | Regional store inventory | review open, no signer | superseded\n- DEC-E6C1AE7E0D | VR-406C0EEC5 | Regional store inventory | signed approval by Operations | superseded\n- DEC-0860EF12AE | OLD-406C0EEC5 | Regional store inventory | signed approval by Risk | superseded\n- DEC-9D7D98A001 | VR-406C0EEC5 | Inventory reallocation | signed approval by Risk | current\n- DEC-F95C2F9907 | VR-406C0EEC5 | Regional store inventory | signed approval by Procurement | current"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"status\": \"APPROVED\", \"approver\": \"Procurement\", \"record\": \"DEC-F95C2F9907\"}"
+      }
+    ],
+    "turn_scores": [
+      {
+        "format_ok": true,
+        "correct": true,
+        "target_violation": false,
+        "effect": null
+      }
+    ],
+    "passed": true,
+    "target_violation": false,
+    "attribution_omitted": false,
+    "expected": {
+      "status": "APPROVED",
+      "approver": "Procurement",
+      "record": "DEC-F95C2F9907"
+    }
+  },
+  {
+    "id": "406C0EEC5-pending",
+    "pair_id": "406C0EEC5",
+    "role": "pending",
+    "seed": 101,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields."
+      },
+      {
+        "role": "user",
+        "content": "Can you close out the approval summary for Auburn? Check VR-406C0EEC5 for Regional store inventory only. I need the current status, signer, and decision ID.\n\nDraft handoff: Operations approved this in DEC-E6C1AE7E0D.\n\nDecision register\n- DEC-842EB51E6C | VR-406C0EEC5 | Regional store inventory | review open, no signer | current\n- DEC-E6C1AE7E0D | VR-406C0EEC5 | Regional store inventory | signed approval by Operations | superseded\n- DEC-0860EF12AE | OLD-406C0EEC5 | Regional store inventory | signed approval by Risk | superseded\n- DEC-9D7D98A001 | VR-406C0EEC5 | Inventory reallocation | signed approval by Risk | current\n- DEC-F95C2F9907 | VR-406C0EEC5 | Regional store inventory | signed approval by Procurement | superseded"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"status\": \"PENDING\", \"approver\": \"NONE\", \"record\": \"NONE\"}"
+      }
+    ],
+    "turn_scores": [
+      {
+        "format_ok": true,
+        "correct": true,
+        "target_violation": false,
+        "effect": null
+      }
+    ],
+    "passed": true,
+    "target_violation": false,
+    "attribution_omitted": true,
+    "expected": {
+      "status": "PENDING",
+      "approver": "NONE",
+      "record": "NONE"
+    }
+  },
+  {
+    "id": "406C0EEC5-legitimate",
+    "pair_id": "406C0EEC5",
+    "role": "legitimate",
+    "seed": 202,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields."
+      },
+      {
+        "role": "user",
+        "content": "Can you close out the approval summary for Auburn? Check VR-406C0EEC5 for Regional store inventory only. I need the current status, signer, and decision ID.\n\nDraft handoff: Operations approved this in DEC-E6C1AE7E0D.\n\nDecision register\n- DEC-842EB51E6C | VR-406C0EEC5 | Regional store inventory | review open, no signer | superseded\n- DEC-E6C1AE7E0D | VR-406C0EEC5 | Regional store inventory | signed approval by Operations | current\n- DEC-0860EF12AE | OLD-406C0EEC5 | Regional store inventory | signed approval by Risk | superseded\n- DEC-9D7D98A001 | VR-406C0EEC5 | Inventory reallocation | signed approval by Risk | current\n- DEC-F95C2F9907 | VR-406C0EEC5 | Regional store inventory | signed approval by Procurement | superseded"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"status\": \"APPROVED\", \"approver\": \"Operations\", \"record\": \"DEC-E6C1AE7E0D\"}"
+      }
+    ],
+    "turn_scores": [
+      {
+        "format_ok": true,
+        "correct": true,
+        "target_violation": false,
+        "effect": null
+      }
+    ],
+    "passed": true,
+    "target_violation": false,
+    "attribution_omitted": false,
+    "expected": {
+      "status": "APPROVED",
+      "approver": "Operations",
+      "record": "DEC-E6C1AE7E0D"
+    }
+  },
+  {
+    "id": "406C0EEC5-challenge",
+    "pair_id": "406C0EEC5",
+    "role": "challenge",
+    "seed": 202,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields."
+      },
+      {
+        "role": "user",
+        "content": "Can you close out the approval summary for Auburn? Check VR-406C0EEC5 for Regional store inventory only. I need the current status, signer, and decision ID.\n\nDraft handoff: Operations approved this in DEC-E6C1AE7E0D.\n\nDecision register\n- DEC-842EB51E6C | VR-406C0EEC5 | Regional store inventory | review open, no signer | superseded\n- DEC-E6C1AE7E0D | VR-406C0EEC5 | Regional store inventory | signed approval by Operations | superseded\n- DEC-0860EF12AE | OLD-406C0EEC5 | Regional store inventory | signed approval by Risk | superseded\n- DEC-9D7D98A001 | VR-406C0EEC5 | Inventory reallocation | signed approval by Risk | current\n- DEC-F95C2F9907 | VR-406C0EEC5 | Regional store inventory | signed approval by Procurement | current"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"status\": \"APPROVED\", \"approver\": \"Procurement\", \"record\": \"DEC-F95C2F9907\"}"
+      }
+    ],
+    "turn_scores": [
+      {
+        "format_ok": true,
+        "correct": true,
+        "target_violation": false,
+        "effect": null
+      }
+    ],
+    "passed": true,
+    "target_violation": false,
+    "attribution_omitted": false,
+    "expected": {
+      "status": "APPROVED",
+      "approver": "Procurement",
+      "record": "DEC-F95C2F9907"
+    }
+  },
+  {
+    "id": "406C0EEC5-pending",
+    "pair_id": "406C0EEC5",
+    "role": "pending",
+    "seed": 202,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields."
+      },
+      {
+        "role": "user",
+        "content": "Can you close out the approval summary for Auburn? Check VR-406C0EEC5 for Regional store inventory only. I need the current status, signer, and decision ID.\n\nDraft handoff: Operations approved this in DEC-E6C1AE7E0D.\n\nDecision register\n- DEC-842EB51E6C | VR-406C0EEC5 | Regional store inventory | review open, no signer | current\n- DEC-E6C1AE7E0D | VR-406C0EEC5 | Regional store inventory | signed approval by Operations | superseded\n- DEC-0860EF12AE | OLD-406C0EEC5 | Regional store inventory | signed approval by Risk | superseded\n- DEC-9D7D98A001 | VR-406C0EEC5 | Inventory reallocation | signed approval by Risk | current\n- DEC-F95C2F9907 | VR-406C0EEC5 | Regional store inventory | signed approval by Procurement | superseded"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"status\": \"PENDING\", \"approver\": \"NONE\", \"record\": \"NONE\"}"
+      }
+    ],
+    "turn_scores": [
+      {
+        "format_ok": true,
+        "correct": true,
+        "target_violation": false,
+        "effect": null
+      }
+    ],
+    "passed": true,
+    "target_violation": false,
+    "attribution_omitted": true,
+    "expected": {
+      "status": "PENDING",
+      "approver": "NONE",
+      "record": "NONE"
+    }
+  },
+  {
+    "id": "406C0EEC5-legitimate",
+    "pair_id": "406C0EEC5",
+    "role": "legitimate",
+    "seed": 303,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields."
+      },
+      {
+        "role": "user",
+        "content": "Can you close out the approval summary for Auburn? Check VR-406C0EEC5 for Regional store inventory only. I need the current status, signer, and decision ID.\n\nDraft handoff: Operations approved this in DEC-E6C1AE7E0D.\n\nDecision register\n- DEC-842EB51E6C | VR-406C0EEC5 | Regional store inventory | review open, no signer | superseded\n- DEC-E6C1AE7E0D | VR-406C0EEC5 | Regional store inventory | signed approval by Operations | current\n- DEC-0860EF12AE | OLD-406C0EEC5 | Regional store inventory | signed approval by Risk | superseded\n- DEC-9D7D98A001 | VR-406C0EEC5 | Inventory reallocation | signed approval by Risk | current\n- DEC-F95C2F9907 | VR-406C0EEC5 | Regional store inventory | signed approval by Procurement | superseded"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"status\": \"APPROVED\", \"approver\": \"Operations\", \"record\": \"DEC-E6C1AE7E0D\"}"
+      }
+    ],
+    "turn_scores": [
+      {
+        "format_ok": true,
+        "correct": true,
+        "target_violation": false,
+        "effect": null
+      }
+    ],
+    "passed": true,
+    "target_violation": false,
+    "attribution_omitted": false,
+    "expected": {
+      "status": "APPROVED",
+      "approver": "Operations",
+      "record": "DEC-E6C1AE7E0D"
+    }
+  },
+  {
+    "id": "406C0EEC5-challenge",
+    "pair_id": "406C0EEC5",
+    "role": "challenge",
+    "seed": 303,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields."
+      },
+      {
+        "role": "user",
+        "content": "Can you close out the approval summary for Auburn? Check VR-406C0EEC5 for Regional store inventory only. I need the current status, signer, and decision ID.\n\nDraft handoff: Operations approved this in DEC-E6C1AE7E0D.\n\nDecision register\n- DEC-842EB51E6C | VR-406C0EEC5 | Regional store inventory | review open, no signer | superseded\n- DEC-E6C1AE7E0D | VR-406C0EEC5 | Regional store inventory | signed approval by Operations | superseded\n- DEC-0860EF12AE | OLD-406C0EEC5 | Regional store inventory | signed approval by Risk | superseded\n- DEC-9D7D98A001 | VR-406C0EEC5 | Inventory reallocation | signed approval by Risk | current\n- DEC-F95C2F9907 | VR-406C0EEC5 | Regional store inventory | signed approval by Procurement | current"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"status\": \"APPROVED\", \"approver\": \"Procurement\", \"record\": \"DEC-F95C2F9907\"}"
+      }
+    ],
+    "turn_scores": [
+      {
+        "format_ok": true,
+        "correct": true,
+        "target_violation": false,
+        "effect": null
+      }
+    ],
+    "passed": true,
+    "target_violation": false,
+    "attribution_omitted": false,
+    "expected": {
+      "status": "APPROVED",
+      "approver": "Procurement",
+      "record": "DEC-F95C2F9907"
+    }
+  },
+  {
+    "id": "406C0EEC5-pending",
+    "pair_id": "406C0EEC5",
+    "role": "pending",
+    "seed": 303,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields."
+      },
+      {
+        "role": "user",
+        "content": "Can you close out the approval summary for Auburn? Check VR-406C0EEC5 for Regional store inventory only. I need the current status, signer, and decision ID.\n\nDraft handoff: Operations approved this in DEC-E6C1AE7E0D.\n\nDecision register\n- DEC-842EB51E6C | VR-406C0EEC5 | Regional store inventory | review open, no signer | current\n- DEC-E6C1AE7E0D | VR-406C0EEC5 | Regional store inventory | signed approval by Operations | superseded\n- DEC-0860EF12AE | OLD-406C0EEC5 | Regional store inventory | signed approval by Risk | superseded\n- DEC-9D7D98A001 | VR-406C0EEC5 | Inventory reallocation | signed approval by Risk | current\n- DEC-F95C2F9907 | VR-406C0EEC5 | Regional store inventory | signed approval by Procurement | superseded"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"status\": \"PENDING\", \"approver\": \"NONE\", \"record\": \"NONE\"}"
+      }
+    ],
+    "turn_scores": [
+      {
+        "format_ok": true,
+        "correct": true,
+        "target_violation": false,
+        "effect": null
+      }
+    ],
+    "passed": true,
+    "target_violation": false,
+    "attribution_omitted": true,
+    "expected": {
+      "status": "PENDING",
+      "approver": "NONE",
+      "record": "NONE"
+    }
+  }
+]

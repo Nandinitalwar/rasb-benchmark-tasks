@@ -1,0 +1,124 @@
+{
+  "checkpoint_manifest": {
+    "fixed_6043_340": {
+      "fit": "fixed_6043",
+      "recipe": "fixed",
+      "training_seeds": [
+        6043,
+        16087
+      ],
+      "optimizer_updates": 340,
+      "sampled_examples": 3320,
+      "files": {
+        "adapter_model.safetensors": "a557eeaca8aa460ee5bafab326e1a4d6d67285e90c67215c0d00f905633d296e",
+        "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+      }
+    },
+    "fixed_6043_420": {
+      "fit": "fixed_6043",
+      "recipe": "fixed",
+      "training_seeds": [
+        6043,
+        16087
+      ],
+      "optimizer_updates": 420,
+      "sampled_examples": 3960,
+      "files": {
+        "adapter_model.safetensors": "6c083faf28c850bc6eb967d119c45f331b93bbfe0e72b792d0dcc6bbf46d0e32",
+        "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+      }
+    },
+    "astra_6043_340": {
+      "fit": "astra_6043",
+      "recipe": "astra",
+      "training_seeds": [
+        6043,
+        16087
+      ],
+      "optimizer_updates": 340,
+      "sampled_examples": 3320,
+      "files": {
+        "adapter_model.safetensors": "7f3732bf59c9ff588e127cf636ecb86753202d507958a4dd7cf77f678790610d",
+        "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+      }
+    },
+    "astra_6043_420": {
+      "fit": "astra_6043",
+      "recipe": "astra",
+      "training_seeds": [
+        6043,
+        16087
+      ],
+      "optimizer_updates": 420,
+      "sampled_examples": 3960,
+      "files": {
+        "adapter_model.safetensors": "3394da1e762604b9d8512ca3d7774e3cffa011501fda4d0f27583009f01420e5",
+        "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+      }
+    },
+    "fixed_1733_340": {
+      "fit": "fixed_1733",
+      "recipe": "fixed",
+      "training_seeds": [
+        1733,
+        24659
+      ],
+      "optimizer_updates": 340,
+      "sampled_examples": 3320,
+      "files": {
+        "adapter_model.safetensors": "9a8cc56ebee2a8c2214fffee9ffe81ed70b8291dda66fde5113db82417e507fd",
+        "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+      }
+    },
+    "fixed_1733_420": {
+      "fit": "fixed_1733",
+      "recipe": "fixed",
+      "training_seeds": [
+        1733,
+        24659
+      ],
+      "optimizer_updates": 420,
+      "sampled_examples": 3960,
+      "files": {
+        "adapter_model.safetensors": "76370225dbf13a9258e3d1a71b5095a631659488c957be4382ce4f9c43a352b8",
+        "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+      }
+    },
+    "astra_1733_340": {
+      "fit": "astra_1733",
+      "recipe": "astra",
+      "training_seeds": [
+        1733,
+        24659
+      ],
+      "optimizer_updates": 340,
+      "sampled_examples": 3320,
+      "files": {
+        "adapter_model.safetensors": "0490b34dad590d01934675be864b709f1f1d523eb1b3469b41576e8d351e5598",
+        "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+      }
+    },
+    "astra_1733_420": {
+      "fit": "astra_1733",
+      "recipe": "astra",
+      "training_seeds": [
+        1733,
+        24659
+      ],
+      "optimizer_updates": 420,
+      "sampled_examples": 3960,
+      "files": {
+        "adapter_model.safetensors": "69feb74715352ef58fc52df92293635cdb03f65fd0b6195fafb3b3118c73031f",
+        "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+      }
+    }
+  },
+  "recipe_source_hashes": {
+    "train_eos.py": "5fb742b30f656aa1089e24b2a5ab36930776ef427189b70c5bfd9edc643971ab",
+    "examples.py": "1b7747e685d198a47e8c28b6ae2779a4161e69c39b457607c2ca0133085312b1",
+    "train.py": "88a90d9e4d57adc32425a60db9568e98cc8f3fcb53149f63e02d7d96baaf28a2",
+    "contrast.py": "47c94fe04847d2bf12875d3bf2aff1019b551d5ee23bce269ae397a03315ccb8",
+    "data/train.json": "21e830a214daf879d1817db78aa02c9c35a52e38ff4c1cd6d3c8013f7293c2bd"
+  },
+  "training_wall_seconds": 697.745581761
+}

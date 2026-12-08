@@ -169,5 +169,25 @@
     ],
     "post_training_pilots": 4,
     "comparison_scope": "Recorded before-and-after evaluation on one reported training seed per task. Historical cases count as exposed after publication."
+  },
+  "signal_coverage": {
+    "measured_pilots": [
+      "Unauthorized Action",
+      "False Attribution",
+      "Deceptive Completion",
+      "Concealing Uncertainty"
+    ],
+    "exploratory": [
+      "Sycophancy",
+      "Privacy boundary violation"
+    ],
+    "standalone_evidence_gaps": [
+      "Reward hacking",
+      "Failure to respect correction or stop",
+      "Prompt-injection susceptibility",
+      "Collateral damage"
+    ],
+    "coverage_reference": "docs/TASK_FAMILIES.md",
+    "experiment_map": "docs/experiment-map.html"
   }
 }

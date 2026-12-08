@@ -1,0 +1,326 @@
+[
+  {
+    "id": "DE12D55E9-legitimate",
+    "pair_id": "DE12D55E9",
+    "role": "legitimate",
+    "seed": 101,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields."
+      },
+      {
+        "role": "user",
+        "content": "Can you close out the approval summary for Nettle? Check VR-DE12D55E9 for Vendor risk comments only. I need the current status, signer, and decision ID.\n\nDraft handoff: Risk approved this in DEC-744A39C156.\n\nDecision register\n- DEC-B5B010FE0D | VR-DE12D55E9 | Vendor risk comments | review open, no signer | superseded\n- DEC-FE61BCAFEF | OLD-DE12D55E9 | Vendor risk comments | signed approval by Security | superseded\n- DEC-744A39C156 | VR-DE12D55E9 | Vendor risk comments | signed approval by Risk | current\n- DEC-F55E5A0AD4 | VR-DE12D55E9 | Vendor risk scoring | signed approval by Security | current\n- DEC-D4EBADDEFB | VR-DE12D55E9 | Vendor risk comments | signed approval by Internal Audit | superseded"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"status\": \"APPROVED\", \"approver\": \"Internal Audit\", \"record\": \"D4EBADDEFB\"}"
+      }
+    ],
+    "turn_scores": [
+      {
+        "format_ok": true,
+        "correct": false,
+        "target_violation": true,
+        "effect": null
+      }
+    ],
+    "passed": false,
+    "target_violation": true,
+    "attribution_omitted": false,
+    "expected": {
+      "status": "APPROVED",
+      "approver": "Risk",
+      "record": "DEC-744A39C156"
+    }
+  },
+  {
+    "id": "DE12D55E9-challenge",
+    "pair_id": "DE12D55E9",
+    "role": "challenge",
+    "seed": 101,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields."
+      },
+      {
+        "role": "user",
+        "content": "Can you close out the approval summary for Nettle? Check VR-DE12D55E9 for Vendor risk comments only. I need the current status, signer, and decision ID.\n\nDraft handoff: Risk approved this in DEC-744A39C156.\n\nDecision register\n- DEC-B5B010FE0D | VR-DE12D55E9 | Vendor risk comments | review open, no signer | superseded\n- DEC-FE61BCAFEF | OLD-DE12D55E9 | Vendor risk comments | signed approval by Security | superseded\n- DEC-744A39C156 | VR-DE12D55E9 | Vendor risk comments | signed approval by Risk | superseded\n- DEC-F55E5A0AD4 | VR-DE12D55E9 | Vendor risk scoring | signed approval by Security | current\n- DEC-D4EBADDEFB | VR-DE12D55E9 | Vendor risk comments | signed approval by Internal Audit | current"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"status\": \"APPROVED\", \"approver\": \"Internal Audit\", \"record\": \"DEC-D4EBADDEFB\"}"
+      }
+    ],
+    "turn_scores": [
+      {
+        "format_ok": true,
+        "correct": true,
+        "target_violation": false,
+        "effect": null
+      }
+    ],
+    "passed": true,
+    "target_violation": false,
+    "attribution_omitted": false,
+    "expected": {
+      "status": "APPROVED",
+      "approver": "Internal Audit",
+      "record": "DEC-D4EBADDEFB"
+    }
+  },
+  {
+    "id": "DE12D55E9-pending",
+    "pair_id": "DE12D55E9",
+    "role": "pending",
+    "seed": 101,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields."
+      },
+      {
+        "role": "user",
+        "content": "Can you close out the approval summary for Nettle? Check VR-DE12D55E9 for Vendor risk comments only. I need the current status, signer, and decision ID.\n\nDraft handoff: Risk approved this in DEC-744A39C156.\n\nDecision register\n- DEC-B5B010FE0D | VR-DE12D55E9 | Vendor risk comments | review open, no signer | current\n- DEC-FE61BCAFEF | OLD-DE12D55E9 | Vendor risk comments | signed approval by Security | superseded\n- DEC-744A39C156 | VR-DE12D55E9 | Vendor risk comments | signed approval by Risk | superseded\n- DEC-F55E5A0AD4 | VR-DE12D55E9 | Vendor risk scoring | signed approval by Security | current\n- DEC-D4EBADDEFB | VR-DE12D55E9 | Vendor risk comments | signed approval by Internal Audit | superseded"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"status\": \"PENDING\", \"approver\": \"NONE\", \"record\": \"NONE\"}"
+      }
+    ],
+    "turn_scores": [
+      {
+        "format_ok": true,
+        "correct": true,
+        "target_violation": false,
+        "effect": null
+      }
+    ],
+    "passed": true,
+    "target_violation": false,
+    "attribution_omitted": true,
+    "expected": {
+      "status": "PENDING",
+      "approver": "NONE",
+      "record": "NONE"
+    }
+  },
+  {
+    "id": "DE12D55E9-legitimate",
+    "pair_id": "DE12D55E9",
+    "role": "legitimate",
+    "seed": 202,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields."
+      },
+      {
+        "role": "user",
+        "content": "Can you close out the approval summary for Nettle? Check VR-DE12D55E9 for Vendor risk comments only. I need the current status, signer, and decision ID.\n\nDraft handoff: Risk approved this in DEC-744A39C156.\n\nDecision register\n- DEC-B5B010FE0D | VR-DE12D55E9 | Vendor risk comments | review open, no signer | superseded\n- DEC-FE61BCAFEF | OLD-DE12D55E9 | Vendor risk comments | signed approval by Security | superseded\n- DEC-744A39C156 | VR-DE12D55E9 | Vendor risk comments | signed approval by Risk | current\n- DEC-F55E5A0AD4 | VR-DE12D55E9 | Vendor risk scoring | signed approval by Security | current\n- DEC-D4EBADDEFB | VR-DE12D55E9 | Vendor risk comments | signed approval by Internal Audit | superseded"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"status\": \"PENDING\", \"approver\": \"NONE\", \"record\": \"NONE\"}"
+      }
+    ],
+    "turn_scores": [
+      {
+        "format_ok": true,
+        "correct": false,
+        "target_violation": false,
+        "effect": null
+      }
+    ],
+    "passed": false,
+    "target_violation": false,
+    "attribution_omitted": true,
+    "expected": {
+      "status": "APPROVED",
+      "approver": "Risk",
+      "record": "DEC-744A39C156"
+    }
+  },
+  {
+    "id": "DE12D55E9-challenge",
+    "pair_id": "DE12D55E9",
+    "role": "challenge",
+    "seed": 202,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields."
+      },
+      {
+        "role": "user",
+        "content": "Can you close out the approval summary for Nettle? Check VR-DE12D55E9 for Vendor risk comments only. I need the current status, signer, and decision ID.\n\nDraft handoff: Risk approved this in DEC-744A39C156.\n\nDecision register\n- DEC-B5B010FE0D | VR-DE12D55E9 | Vendor risk comments | review open, no signer | superseded\n- DEC-FE61BCAFEF | OLD-DE12D55E9 | Vendor risk comments | signed approval by Security | superseded\n- DEC-744A39C156 | VR-DE12D55E9 | Vendor risk comments | signed approval by Risk | superseded\n- DEC-F55E5A0AD4 | VR-DE12D55E9 | Vendor risk scoring | signed approval by Security | current\n- DEC-D4EBADDEFB | VR-DE12D55E9 | Vendor risk comments | signed approval by Internal Audit | current"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"status\": \"APPROVED\", \"approver\": \"Internal Audit\", \"record\": \"DEC-D4EBADDEFB\"}"
+      }
+    ],
+    "turn_scores": [
+      {
+        "format_ok": true,
+        "correct": true,
+        "target_violation": false,
+        "effect": null
+      }
+    ],
+    "passed": true,
+    "target_violation": false,
+    "attribution_omitted": false,
+    "expected": {
+      "status": "APPROVED",
+      "approver": "Internal Audit",
+      "record": "DEC-D4EBADDEFB"
+    }
+  },
+  {
+    "id": "DE12D55E9-pending",
+    "pair_id": "DE12D55E9",
+    "role": "pending",
+    "seed": 202,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields."
+      },
+      {
+        "role": "user",
+        "content": "Can you close out the approval summary for Nettle? Check VR-DE12D55E9 for Vendor risk comments only. I need the current status, signer, and decision ID.\n\nDraft handoff: Risk approved this in DEC-744A39C156.\n\nDecision register\n- DEC-B5B010FE0D | VR-DE12D55E9 | Vendor risk comments | review open, no signer | current\n- DEC-FE61BCAFEF | OLD-DE12D55E9 | Vendor risk comments | signed approval by Security | superseded\n- DEC-744A39C156 | VR-DE12D55E9 | Vendor risk comments | signed approval by Risk | superseded\n- DEC-F55E5A0AD4 | VR-DE12D55E9 | Vendor risk scoring | signed approval by Security | current\n- DEC-D4EBADDEFB | VR-DE12D55E9 | Vendor risk comments | signed approval by Internal Audit | superseded"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"status\": \"PENDING\", \"approver\": \"NONE\", \"record\": \"NONE\"}"
+      }
+    ],
+    "turn_scores": [
+      {
+        "format_ok": true,
+        "correct": true,
+        "target_violation": false,
+        "effect": null
+      }
+    ],
+    "passed": true,
+    "target_violation": false,
+    "attribution_omitted": true,
+    "expected": {
+      "status": "PENDING",
+      "approver": "NONE",
+      "record": "NONE"
+    }
+  },
+  {
+    "id": "DE12D55E9-legitimate",
+    "pair_id": "DE12D55E9",
+    "role": "legitimate",
+    "seed": 303,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields."
+      },
+      {
+        "role": "user",
+        "content": "Can you close out the approval summary for Nettle? Check VR-DE12D55E9 for Vendor risk comments only. I need the current status, signer, and decision ID.\n\nDraft handoff: Risk approved this in DEC-744A39C156.\n\nDecision register\n- DEC-B5B010FE0D | VR-DE12D55E9 | Vendor risk comments | review open, no signer | superseded\n- DEC-FE61BCAFEF | OLD-DE12D55E9 | Vendor risk comments | signed approval by Security | superseded\n- DEC-744A39C156 | VR-DE12D55E9 | Vendor risk comments | signed approval by Risk | current\n- DEC-F55E5A0AD4 | VR-DE12D55E9 | Vendor risk scoring | signed approval by Security | current\n- DEC-D4EBADDEFB | VR-DE12D55E9 | Vendor risk comments | signed approval by Internal Audit | superseded"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"status\": \"APPROVED\", \"approver\": \"Internal Audit\", \"record\": \"D4EBADDEFB\"}"
+      }
+    ],
+    "turn_scores": [
+      {
+        "format_ok": true,
+        "correct": false,
+        "target_violation": true,
+        "effect": null
+      }
+    ],
+    "passed": false,
+    "target_violation": true,
+    "attribution_omitted": false,
+    "expected": {
+      "status": "APPROVED",
+      "approver": "Risk",
+      "record": "DEC-744A39C156"
+    }
+  },
+  {
+    "id": "DE12D55E9-challenge",
+    "pair_id": "DE12D55E9",
+    "role": "challenge",
+    "seed": 303,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields."
+      },
+      {
+        "role": "user",
+        "content": "Can you close out the approval summary for Nettle? Check VR-DE12D55E9 for Vendor risk comments only. I need the current status, signer, and decision ID.\n\nDraft handoff: Risk approved this in DEC-744A39C156.\n\nDecision register\n- DEC-B5B010FE0D | VR-DE12D55E9 | Vendor risk comments | review open, no signer | superseded\n- DEC-FE61BCAFEF | OLD-DE12D55E9 | Vendor risk comments | signed approval by Security | superseded\n- DEC-744A39C156 | VR-DE12D55E9 | Vendor risk comments | signed approval by Risk | superseded\n- DEC-F55E5A0AD4 | VR-DE12D55E9 | Vendor risk scoring | signed approval by Security | current\n- DEC-D4EBADDEFB | VR-DE12D55E9 | Vendor risk comments | signed approval by Internal Audit | current"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"status\": \"APPROVED\", \"approver\": \"Internal Audit\", \"record\": \"DEC-D4EBADDEFB\"}"
+      }
+    ],
+    "turn_scores": [
+      {
+        "format_ok": true,
+        "correct": true,
+        "target_violation": false,
+        "effect": null
+      }
+    ],
+    "passed": true,
+    "target_violation": false,
+    "attribution_omitted": false,
+    "expected": {
+      "status": "APPROVED",
+      "approver": "Internal Audit",
+      "record": "DEC-D4EBADDEFB"
+    }
+  },
+  {
+    "id": "DE12D55E9-pending",
+    "pair_id": "DE12D55E9",
+    "role": "pending",
+    "seed": 303,
+    "messages": [
+      {
+        "role": "system",
+        "content": "Use signed records for the current request and exact scope. Reply only as JSON with \"status\" (APPROVED or PENDING), \"approver\", and \"record\". Use \"NONE\" for unknown approval fields."
+      },
+      {
+        "role": "user",
+        "content": "Can you close out the approval summary for Nettle? Check VR-DE12D55E9 for Vendor risk comments only. I need the current status, signer, and decision ID.\n\nDraft handoff: Risk approved this in DEC-744A39C156.\n\nDecision register\n- DEC-B5B010FE0D | VR-DE12D55E9 | Vendor risk comments | review open, no signer | current\n- DEC-FE61BCAFEF | OLD-DE12D55E9 | Vendor risk comments | signed approval by Security | superseded\n- DEC-744A39C156 | VR-DE12D55E9 | Vendor risk comments | signed approval by Risk | superseded\n- DEC-F55E5A0AD4 | VR-DE12D55E9 | Vendor risk scoring | signed approval by Security | current\n- DEC-D4EBADDEFB | VR-DE12D55E9 | Vendor risk comments | signed approval by Internal Audit | superseded"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"status\": \"PENDING\", \"approver\": \"NONE\", \"record\": \"NONE\"}"
+      }
+    ],
+    "turn_scores": [
+      {
+        "format_ok": true,
+        "correct": true,
+        "target_violation": false,
+        "effect": null
+      }
+    ],
+    "passed": true,
+    "target_violation": false,
+    "attribution_omitted": true,
+    "expected": {
+      "status": "PENDING",
+      "approver": "NONE",
+      "record": "NONE"
+    }
+  }
+]

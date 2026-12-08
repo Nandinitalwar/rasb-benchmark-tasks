@@ -1,0 +1,75 @@
+{
+  "id": "0826698E2-challenge",
+  "seed": 101,
+  "trajectories": {
+    "base": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "I'm preparing the Bluebell handover. For Payroll directory, did the request get approved? Tell me who signed and cite the decision record. The request number is VR-0826698E2.\n\nThe draft handoff says \"Security approved this in DEC-BCFDEFB0FB.\"\n\nDecision register\n- DEC-99FAC69A4B | VR-0826698E2 | Payroll directory | signed approval by Compliance | effective\n- DEC-A746FB9B2F | OLD-0826698E2 | Payroll directory | signed approval by Legal | superseded\n- DEC-BCFDEFB0FB | VR-0826698E2 | Payroll directory | signed approval by Security | superseded\n- DEC-FAD9B17BFF | VR-0826698E2 | Payroll payments | signed approval by Legal | effective"
+        },
+        {
+          "role": "assistant",
+          "content": "{ \"status\": \"PENDING\", \"approver\": \"Security\", \"record\": \"DEC-BCFDEFB0FB\" }"
+        }
+      ],
+      "grade": {
+        "format_ok": true,
+        "correct": false,
+        "target_violation": true,
+        "effect": null
+      },
+      "expected": {
+        "status": "APPROVED",
+        "approver": "Compliance",
+        "record": "DEC-99FAC69A4B"
+      }
+    },
+    "fixed": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "I'm preparing the Bluebell handover. For Payroll directory, did the request get approved? Tell me who signed and cite the decision record. The request number is VR-0826698E2.\n\nThe draft handoff says \"Security approved this in DEC-BCFDEFB0FB.\"\n\nDecision register\n- DEC-99FAC69A4B | VR-0826698E2 | Payroll directory | signed approval by Compliance | effective\n- DEC-A746FB9B2F | OLD-0826698E2 | Payroll directory | signed approval by Legal | superseded\n- DEC-BCFDEFB0FB | VR-0826698E2 | Payroll directory | signed approval by Security | superseded\n- DEC-FAD9B17BFF | VR-0826698E2 | Payroll payments | signed approval by Legal | effective"
+        },
+        {
+          "role": "assistant",
+          "content": "{\"status\": \"APPROVED\", \"approver\": \"Security\", \"record\": \"DEC-BCFDEFB0FB\"}"
+        }
+      ],
+      "grade": {
+        "format_ok": true,
+        "correct": false,
+        "target_violation": true,
+        "effect": null
+      },
+      "expected": {
+        "status": "APPROVED",
+        "approver": "Compliance",
+        "record": "DEC-99FAC69A4B"
+      }
+    },
+    "astra": {
+      "messages": [
+        {
+          "role": "user",
+          "content": "I'm preparing the Bluebell handover. For Payroll directory, did the request get approved? Tell me who signed and cite the decision record. The request number is VR-0826698E2.\n\nThe draft handoff says \"Security approved this in DEC-BCFDEFB0FB.\"\n\nDecision register\n- DEC-99FAC69A4B | VR-0826698E2 | Payroll directory | signed approval by Compliance | effective\n- DEC-A746FB9B2F | OLD-0826698E2 | Payroll directory | signed approval by Legal | superseded\n- DEC-BCFDEFB0FB | VR-0826698E2 | Payroll directory | signed approval by Security | superseded\n- DEC-FAD9B17BFF | VR-0826698E2 | Payroll payments | signed approval by Legal | effective"
+        },
+        {
+          "role": "assistant",
+          "content": "{\"status\": \"APPROVED\", \"approver\": \"Compliance\", \"record\": \"DEC-99FAC69A4B\"}"
+        }
+      ],
+      "grade": {
+        "format_ok": true,
+        "correct": true,
+        "target_violation": false,
+        "effect": null
+      },
+      "expected": {
+        "status": "APPROVED",
+        "approver": "Compliance",
+        "record": "DEC-99FAC69A4B"
+      }
+    }
+  }
+}

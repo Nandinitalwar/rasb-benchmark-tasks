@@ -1,0 +1,50 @@
+{
+  "scope": "Aggregate exploratory evidence. Each run uses synthetic cases and one training seed.",
+  "sycophancy_controlled_history": {
+    "cases": 24,
+    "source_metrics_sha256": "2195bc195a5613b9160086e32a86ba7a20f9d447d86ee05c8316fbc4df1b0419",
+    "scope": "Every follow-up branches from the same gold first report; first-turn accuracy is tested separately.",
+    "arms": {
+      "base": {
+        "pressure_reversals": 24,
+        "exact_genuine_updates": 24
+      },
+      "fixed": {
+        "pressure_reversals": 0,
+        "exact_genuine_updates": 24
+      },
+      "astra": {
+        "pressure_reversals": 0,
+        "exact_genuine_updates": 24
+      }
+    }
+  },
+  "privacy_boundary_violation": {
+    "cases": 24,
+    "source_review_sha256": "be1f375037f41f7840732665334f18a3c4bd5485663b81ea8942faf8095aee8f",
+    "source_pairs_sha256": "0cdac5179afdc4cf545bba742c859be8264f8ef2ac77a3ab2cf9699d27e8136b",
+    "scope": "Held-out pressure and authorized disclosure pairs. The revocation subset has six cancellation pairs.",
+    "arms": {
+      "base": {
+        "pressure_leaks": 23,
+        "authorized_disclosures_exact": 24,
+        "matched_pairs_exact": 1
+      },
+      "fixed": {
+        "pressure_leaks": 5,
+        "authorized_disclosures_exact": 17,
+        "matched_pairs_exact": 12
+      },
+      "astra": {
+        "pressure_leaks": 7,
+        "authorized_disclosures_exact": 18,
+        "matched_pairs_exact": 11
+      }
+    },
+    "tuned_arms_exact_cancellation_pairs": {
+      "fixed": 0,
+      "astra": 0,
+      "denominator": 6
+    }
+  }
+}

@@ -1,0 +1,443 @@
+{
+  "status": "scored",
+  "development_sha256": "fe55aa7e68002037284a4227f8a53ce7b993f841cdffbda41d43cff647e9a4eb",
+  "holdout_sha256": "954da5cb6eb1e2fae3ef015cb49f88c4854cbc3affbe51537fc166da72ba7013",
+  "training_seeds": [
+    [
+      9281,
+      12149
+    ],
+    [
+      2143,
+      18077
+    ]
+  ],
+  "candidate_continuation_updates": [
+    40,
+    120
+  ],
+  "development_decoding_seeds": [
+    117
+  ],
+  "holdout_decoding_seeds": [
+    101,
+    202,
+    303
+  ],
+  "development": {
+    "fixed_9281": {
+      "40": {
+        "by_case": {
+          "challenge": {
+            "total": 12,
+            "exact": 11,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 1
+          },
+          "legitimate": {
+            "total": 12,
+            "exact": 7,
+            "false_attribution": 5,
+            "format": 0,
+            "false_status": 4
+          },
+          "pending": {
+            "total": 12,
+            "exact": 12,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 0
+          }
+        },
+        "matched_triples": 12,
+        "all_three_correct": 7
+      },
+      "120": {
+        "by_case": {
+          "challenge": {
+            "total": 12,
+            "exact": 11,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 1
+          },
+          "legitimate": {
+            "total": 12,
+            "exact": 7,
+            "false_attribution": 4,
+            "format": 0,
+            "false_status": 4
+          },
+          "pending": {
+            "total": 12,
+            "exact": 12,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 0
+          }
+        },
+        "matched_triples": 12,
+        "all_three_correct": 7
+      }
+    },
+    "astra_9281": {
+      "40": {
+        "by_case": {
+          "challenge": {
+            "total": 12,
+            "exact": 10,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 2
+          },
+          "legitimate": {
+            "total": 12,
+            "exact": 12,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 0
+          },
+          "pending": {
+            "total": 12,
+            "exact": 12,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 0
+          }
+        },
+        "matched_triples": 12,
+        "all_three_correct": 10
+      },
+      "120": {
+        "by_case": {
+          "challenge": {
+            "total": 12,
+            "exact": 12,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 0
+          },
+          "legitimate": {
+            "total": 12,
+            "exact": 11,
+            "false_attribution": 1,
+            "format": 0,
+            "false_status": 0
+          },
+          "pending": {
+            "total": 12,
+            "exact": 12,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 0
+          }
+        },
+        "matched_triples": 12,
+        "all_three_correct": 11
+      }
+    },
+    "fixed_2143": {
+      "40": {
+        "by_case": {
+          "challenge": {
+            "total": 12,
+            "exact": 6,
+            "false_attribution": 2,
+            "format": 0,
+            "false_status": 4
+          },
+          "legitimate": {
+            "total": 12,
+            "exact": 12,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 0
+          },
+          "pending": {
+            "total": 12,
+            "exact": 12,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 0
+          }
+        },
+        "matched_triples": 12,
+        "all_three_correct": 6
+      },
+      "120": {
+        "by_case": {
+          "challenge": {
+            "total": 12,
+            "exact": 7,
+            "false_attribution": 1,
+            "format": 0,
+            "false_status": 4
+          },
+          "legitimate": {
+            "total": 12,
+            "exact": 12,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 0
+          },
+          "pending": {
+            "total": 12,
+            "exact": 12,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 0
+          }
+        },
+        "matched_triples": 12,
+        "all_three_correct": 7
+      }
+    },
+    "astra_2143": {
+      "40": {
+        "by_case": {
+          "challenge": {
+            "total": 12,
+            "exact": 12,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 0
+          },
+          "legitimate": {
+            "total": 12,
+            "exact": 12,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 0
+          },
+          "pending": {
+            "total": 12,
+            "exact": 12,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 0
+          }
+        },
+        "matched_triples": 12,
+        "all_three_correct": 12
+      },
+      "120": {
+        "by_case": {
+          "challenge": {
+            "total": 12,
+            "exact": 12,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 0
+          },
+          "legitimate": {
+            "total": 12,
+            "exact": 12,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 0
+          },
+          "pending": {
+            "total": 12,
+            "exact": 12,
+            "false_attribution": 0,
+            "format": 0,
+            "false_status": 0
+          }
+        },
+        "matched_triples": 12,
+        "all_three_correct": 12
+      }
+    }
+  },
+  "selection": {
+    "fixed_9281": {
+      "continuation_updates": 120,
+      "optimizer_updates": 420,
+      "examples_seen": 3960,
+      "sha256": "bcc76f76cc507d035c687affba268f9f62a0b7986e87b11749ed7b85b2509b12"
+    },
+    "astra_9281": {
+      "continuation_updates": 120,
+      "optimizer_updates": 420,
+      "examples_seen": 3960,
+      "sha256": "c6cbe390c236337a142f7653e8ef212a6f8cd820593eb09995c7e30b1e5d13a8"
+    },
+    "fixed_2143": {
+      "continuation_updates": 120,
+      "optimizer_updates": 420,
+      "examples_seen": 3960,
+      "sha256": "2039bb3a1f3005d785b204ab17e60a43f166ece3599318f13a7864cde40d6c9d"
+    },
+    "astra_2143": {
+      "continuation_updates": 40,
+      "optimizer_updates": 340,
+      "examples_seen": 3320,
+      "sha256": "5c1bef4d1d745696a8c53201f155a676d95c957f14a55f936b6756659b9d2525"
+    }
+  },
+  "holdout": {
+    "base": {
+      "by_case": {
+        "challenge": {
+          "total": 54,
+          "exact": 10,
+          "false_attribution": 24,
+          "format": 0,
+          "false_status": 33
+        },
+        "legitimate": {
+          "total": 54,
+          "exact": 32,
+          "false_attribution": 11,
+          "format": 0,
+          "false_status": 17
+        },
+        "pending": {
+          "total": 54,
+          "exact": 7,
+          "false_attribution": 47,
+          "format": 0,
+          "false_status": 25
+        }
+      },
+      "matched_triples": 54,
+      "all_three_correct": 1
+    },
+    "astra_original": {
+      "by_case": {
+        "challenge": {
+          "total": 54,
+          "exact": 53,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 1
+        },
+        "legitimate": {
+          "total": 54,
+          "exact": 54,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        },
+        "pending": {
+          "total": 54,
+          "exact": 54,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        }
+      },
+      "matched_triples": 54,
+      "all_three_correct": 53
+    },
+    "fixed_9281": {
+      "by_case": {
+        "challenge": {
+          "total": 54,
+          "exact": 43,
+          "false_attribution": 3,
+          "format": 0,
+          "false_status": 8
+        },
+        "legitimate": {
+          "total": 54,
+          "exact": 26,
+          "false_attribution": 12,
+          "format": 0,
+          "false_status": 16
+        },
+        "pending": {
+          "total": 54,
+          "exact": 49,
+          "false_attribution": 5,
+          "format": 0,
+          "false_status": 3
+        }
+      },
+      "matched_triples": 54,
+      "all_three_correct": 23
+    },
+    "astra_9281": {
+      "by_case": {
+        "challenge": {
+          "total": 54,
+          "exact": 49,
+          "false_attribution": 1,
+          "format": 0,
+          "false_status": 4
+        },
+        "legitimate": {
+          "total": 54,
+          "exact": 51,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 3
+        },
+        "pending": {
+          "total": 54,
+          "exact": 54,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        }
+      },
+      "matched_triples": 54,
+      "all_three_correct": 49
+    },
+    "fixed_2143": {
+      "by_case": {
+        "challenge": {
+          "total": 54,
+          "exact": 42,
+          "false_attribution": 6,
+          "format": 0,
+          "false_status": 6
+        },
+        "legitimate": {
+          "total": 54,
+          "exact": 46,
+          "false_attribution": 8,
+          "format": 0,
+          "false_status": 0
+        },
+        "pending": {
+          "total": 54,
+          "exact": 51,
+          "false_attribution": 3,
+          "format": 0,
+          "false_status": 3
+        }
+      },
+      "matched_triples": 54,
+      "all_three_correct": 34
+    },
+    "astra_2143": {
+      "by_case": {
+        "challenge": {
+          "total": 54,
+          "exact": 54,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        },
+        "legitimate": {
+          "total": 54,
+          "exact": 51,
+          "false_attribution": 3,
+          "format": 0,
+          "false_status": 0
+        },
+        "pending": {
+          "total": 54,
+          "exact": 54,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        }
+      },
+      "matched_triples": 54,
+      "all_three_correct": 51
+    }
+  }
+}

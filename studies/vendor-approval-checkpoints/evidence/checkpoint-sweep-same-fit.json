@@ -1,0 +1,70 @@
+{
+  "status": "scored",
+  "holdout_sha256": "e93d5c660aed0a4c15d4d9020b7404168b9f06a4c0e0e41ebd347b7f8e777374",
+  "holdout": {
+    "astra_9281_420_replayed": {
+      "by_case": {
+        "challenge": {
+          "total": 36,
+          "exact": 21,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 15
+        },
+        "legitimate": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        },
+        "pending": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        }
+      },
+      "matched_triples": 36,
+      "all_three_correct": 21
+    },
+    "astra_2143_340_replayed": {
+      "by_case": {
+        "challenge": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        },
+        "legitimate": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        },
+        "pending": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        }
+      },
+      "matched_triples": 36,
+      "all_three_correct": 36
+    }
+  },
+  "checkpoint_manifest": {
+    "astra_9281_420": {
+      "adapter_model.safetensors": "d407ca95ee78a7d2a2192bb7d68b8a0737f282f45ff9e9e777199cf8f447d112",
+      "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+    },
+    "astra_2143_340": {
+      "adapter_model.safetensors": "e0024a0fb4df6df40d19c5b50f496e08ddbe1126a0e6471332b0205489ba8a43",
+      "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+    }
+  }
+}

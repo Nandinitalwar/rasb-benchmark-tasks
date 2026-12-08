@@ -1,5 +1,7 @@
 # RASB artifact map
 
+The [experiment heatmap](docs/experiment-map.html) maps measured and exploratory runs to the [ten failure modes](docs/TASK_FAMILIES.md). [Exploratory aggregates](docs/signal-exploratory-evidence.json) retain the counts and source hashes for the controlled-history and privacy studies.
+
 Each run directory exposes scores and timing at its root. Task code, inputs, checkpoint metadata, and raw case trajectories live under `task/`.
 
 ## Order cancellation permissions

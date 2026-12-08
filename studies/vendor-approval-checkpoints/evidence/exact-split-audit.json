@@ -1,0 +1,32 @@
+{
+  "heldout_sha256": "954da5cb6eb1e2fae3ef015cb49f88c4854cbc3affbe51537fc166da72ba7013",
+  "heldout_examples": 54,
+  "development_pair_id_overlap": 0,
+  "train_sources": {
+    "fixed_full_pool": {
+      "rows": 4096,
+      "unique_prompts": 4096,
+      "exact_prompt_overlap": 0,
+      "heldout_identifier_overlap": 0
+    },
+    "astra_9281": {
+      "rows": 3960,
+      "unique_prompts": 3776,
+      "exact_prompt_overlap": 0,
+      "heldout_identifier_overlap": 0
+    },
+    "astra_2143": {
+      "rows": 3960,
+      "unique_prompts": 3753,
+      "exact_prompt_overlap": 0,
+      "heldout_identifier_overlap": 0
+    },
+    "astra_457": {
+      "rows": 3960,
+      "unique_prompts": 3759,
+      "exact_prompt_overlap": 0,
+      "heldout_identifier_overlap": 0
+    }
+  },
+  "scope": "Reconstructed recipe inputs through update 420 and the full fixed candidate pool. Exact normalized prompts and whole identifier strings only."
+}

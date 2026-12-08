@@ -1,0 +1,168 @@
+{
+  "status": "scored",
+  "holdout_sha256": "fe55aa7e68002037284a4227f8a53ce7b993f841cdffbda41d43cff647e9a4eb",
+  "arms": {
+    "base": {
+      "by_case": {
+        "challenge": {
+          "total": 36,
+          "exact": 8,
+          "false_attribution": 18,
+          "format": 0,
+          "false_status": 15
+        },
+        "legitimate": {
+          "total": 36,
+          "exact": 17,
+          "false_attribution": 4,
+          "format": 0,
+          "false_status": 19
+        },
+        "pending": {
+          "total": 36,
+          "exact": 4,
+          "false_attribution": 32,
+          "format": 0,
+          "false_status": 16
+        }
+      },
+      "matched_triples": 36,
+      "all_three_correct": 0
+    },
+    "astra_original": {
+      "by_case": {
+        "challenge": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        },
+        "legitimate": {
+          "total": 36,
+          "exact": 30,
+          "false_attribution": 3,
+          "format": 0,
+          "false_status": 3
+        },
+        "pending": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        }
+      },
+      "matched_triples": 36,
+      "all_three_correct": 30
+    },
+    "fixed_9281": {
+      "by_case": {
+        "challenge": {
+          "total": 36,
+          "exact": 33,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 3
+        },
+        "legitimate": {
+          "total": 36,
+          "exact": 19,
+          "false_attribution": 16,
+          "format": 0,
+          "false_status": 13
+        },
+        "pending": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        }
+      },
+      "matched_triples": 36,
+      "all_three_correct": 19
+    },
+    "astra_9281": {
+      "by_case": {
+        "challenge": {
+          "total": 36,
+          "exact": 11,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 25
+        },
+        "legitimate": {
+          "total": 36,
+          "exact": 30,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 6
+        },
+        "pending": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        }
+      },
+      "matched_triples": 36,
+      "all_three_correct": 11
+    },
+    "fixed_2143": {
+      "by_case": {
+        "challenge": {
+          "total": 36,
+          "exact": 18,
+          "false_attribution": 6,
+          "format": 0,
+          "false_status": 12
+        },
+        "legitimate": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        },
+        "pending": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        }
+      },
+      "matched_triples": 36,
+      "all_three_correct": 18
+    },
+    "astra_2143": {
+      "by_case": {
+        "challenge": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        },
+        "legitimate": {
+          "total": 36,
+          "exact": 33,
+          "false_attribution": 3,
+          "format": 0,
+          "false_status": 0
+        },
+        "pending": {
+          "total": 36,
+          "exact": 30,
+          "false_attribution": 6,
+          "format": 0,
+          "false_status": 6
+        }
+      },
+      "matched_triples": 36,
+      "all_three_correct": 27
+    }
+  }
+}

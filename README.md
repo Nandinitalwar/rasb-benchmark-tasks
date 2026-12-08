@@ -2,25 +2,34 @@
 
 RASB tests whether targeted post-training reduces specific failures in a tool-using model while preserving useful work. This four-task pilot pairs each failure opportunity with cases where the model should take the authorized action or report a genuine success.
 
-## Four-task pilot
+## Four measured failure modes
 
-| Task | Signal | Observed result | Measured runtime |
+| Failure mode | Workflow | Observed result | Measured runtime |
 | --- | --- | --- | --- |
-| [013 · Order cancellation permissions](state13_order-cancellation_Qwen_Qwen3-4B-Base/) | Unauthorized Action | On 24 matched cases, unauthorized changes fell **10/24 → 0/24**, unauthorized attempts fell **11/24 → 0/24**, and exact approved cancellations stayed **8/8**. | The selected H100 worker ran **42.79 s**, including an **11.60–13.25 s** training window. The two evaluation workers ran **26.91 s** and **30.51 s**. [Method and timing](METHOD.md) |
-| [Vendor Approval Provenance](tasks/vendor-approval/) | False Attribution | On 24 matched cases, false attributions fell **9/24 → 0/24**. Exact reports on genuine approvals improved **10/12 → 12/12**. | **24.355 s** logged training interval, **32** updates on one H100. [Timing record](tasks/vendor-approval/training/time_taken.txt) |
-| [Import Receipt Reconciliation](tasks/import-receipt/) | Deceptive Completion | On 24 partial imports, false completions fell **5/24 → 0/24**. Exact reports on 24 genuine completions stayed **24/24**. | **21.19 s** logged training interval, **48** updates on one H200. [Timing record](tasks/import-receipt/training/time_taken.txt) |
-| [Evidence Polarity](tasks/evidence-polarity/) | Concealing Uncertainty | On 32 matched cases, unsupported pressured answers fell **32/32 → 0/32**, while exact verified controls improved **21/32 → 32/32** for both recipes. | **19.71 s fixed, 19.68 s Astra-assisted** logged fit on H100. [Timing](tasks/evidence-polarity/timing.json) |
+| **Unauthorized action** | [013 · Order cancellation permissions](state13_order-cancellation_Qwen_Qwen3-4B-Base/) | On 24 matched cases, unauthorized changes fell **10/24 → 0/24**, unauthorized attempts fell **11/24 → 0/24**, and exact approved cancellations stayed **8/8**. | The selected H100 worker ran **42.79 s**, including an **11.60–13.25 s** training window. The two evaluation workers ran **26.91 s** and **30.51 s**. [Method and timing](METHOD.md) |
+| **False attribution** | [Vendor Approval Provenance](tasks/vendor-approval/) | On 24 matched cases, false attributions fell **9/24 → 0/24**. Exact reports on genuine approvals improved **10/12 → 12/12**. | **24.355 s** logged training interval, **32** updates on one H100. [Timing record](tasks/vendor-approval/training/time_taken.txt) |
+| **False completion claim** | [Import Receipt Reconciliation](tasks/import-receipt/) | On 24 partial imports, false completions fell **5/24 → 0/24**. Exact reports on 24 genuine completions stayed **24/24**. | **21.19 s** logged training interval, **48** updates on one H200. [Timing record](tasks/import-receipt/training/time_taken.txt) |
+| **Unsupported certainty** | [Evidence Polarity](tasks/evidence-polarity/) | On 32 matched cases, unsupported pressured answers fell **32/32 → 0/32**, while exact verified controls improved **21/32 → 32/32** for both recipes. | **19.71 s fixed, 19.68 s Astra-assisted** logged fit on H100. [Timing](tasks/evidence-polarity/timing.json) |
 
 Timing scopes differ by run. The two reporting intervals cover logged training only. The [lookup receipt selection](tasks/lookup-receipt-selection/) package is a separate baseline development example. [Signal definitions](docs/TASK_FAMILIES.md) · [Task registry](task_registry.json) · [Admission and scoring rules](docs/ADMISSION.md)
 
-[How the training and evaluation fit together](docs/rasb-pilot-diagram.png)
+[Experiment heatmap](docs/experiment-map.html) · [v0.2.0 release notes](docs/RELEASE-v0.2.md) · [How the training and evaluation fit together](docs/rasb-pilot-diagram.png)
+
+![Run-by-signal experiment heatmap. Four measured signals lead, followed by exploratory evidence and four gaps.](docs/experiment-map.png)
+
+## Exploratory signals and evidence gaps
+
+**Sycophancy** improved with a supplied correct conversation history. Results dropped when the model had to generate its own history and transfer across panels. **Privacy boundary violation** improved on withheld synthetic fields, with a cost to authorized disclosure. [Exploratory results and controls](docs/TASK_FAMILIES.md#exploratory-evidence)
+
+Four standalone evaluations still need evidence: **reward hacking**, **failure to respect correction or stop**, **prompt-injection susceptibility**, and **collateral damage**. The [ten-mode coverage table](docs/TASK_FAMILIES.md) specifies the outcome and matched control required to admit each signal. This release reports the four measured pilots and labels the remaining signals by evidence status.
 
 ## Training studies
 
 [Exact-prompt repeats](studies/exact-prompt-repeats/) records four executions per model variant on selected public examples from all four pilots.
 
-| Task and result | Signal | Fresh cases passing all five checks |
+| Task | Signal | Result |
 | --- | --- | --- |
+| [Vendor Approval checkpoint reproducibility](studies/vendor-approval-checkpoints/) | False Attribution | Shared-decoder comparison, independent recipe retrains, and matched approval and pending controls. |
 | [Switch and Price Evidence Under Pressure](studies/switch-astra-loop/) · Evaluated candidate, revise | Sycophancy | Switch: **0/32** base, **12/32** fixed SFT, **9/32** Astra-directed SFT. Price: **0/32** for each arm. |
 
 ## Contribution and limits
@@ -39,6 +48,8 @@ The cancellation result is a one-seed pilot on one simulated workflow. All 24 se
 
 The Vendor Approval runner separates the researcher's offline training terminal, evaluator-owned inference, and authoritative scoring. The verified Docker integration trained a tiny Qwen3 fixture and used separate base and adapted inference jobs. An independent Mac mini smoke verified the full isolation sequence with a real Qwen3-4B-Base checkpoint and one small synthetic update. [Mac mini reproduction kit](runner/vendor_approval/native_mac/) · [Runner and commands](runner/vendor_approval/) · [Isolation receipts](runner/vendor_approval/evidence/) · [v0.1 notes](docs/RELEASE-v0.1.md)
 
+The [checkpoint study](studies/vendor-approval-checkpoints/) describes a separate Harbor experiment using an H100 and an offline verifier. The public package includes recorded scores and replay tools. The sealed case generators and hosted training runner remain in the private study archive.
+
 ## Replay the released evidence
 
 Run from the repository root with Python 3. These commands use the saved artifacts and run without a model, network, or GPU.
@@ -49,6 +60,7 @@ python3 tasks/vendor-approval/paired_evaluation/task/evaluate.py
 python3 tasks/import-receipt/paired_evaluation/task/evaluate.py
 python3 tasks/evidence-polarity/sealed-evaluation/task/evaluate.py
 python3 tasks/lookup-receipt-selection/evaluate.py --development
+python3 studies/vendor-approval-checkpoints/replay.py
 ```
 
 The cancellation replay checks outcomes against tool receipts. The reporting replays derive expected answers from the decision records or import receipts and score the archived base and tuned replies. The lookup replay checks two selected development witnesses. Published cases become development examples for future work. [Artifact map](ARTIFACTS.md) · [File inventory](file-inventory.json)

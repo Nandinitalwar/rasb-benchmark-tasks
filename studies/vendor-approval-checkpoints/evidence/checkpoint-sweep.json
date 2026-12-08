@@ -1,0 +1,334 @@
+{
+  "status": "scored",
+  "holdout_sha256": "e93d5c660aed0a4c15d4d9020b7404168b9f06a4c0e0e41ebd347b7f8e777374",
+  "checkpoint_manifest": {
+    "fixed_9281_340": {
+      "recipe": "fixed",
+      "training_seed": 9281,
+      "optimizer_updates": 340,
+      "samples": 3320,
+      "previously_selected": false,
+      "source": "reproduced_with_archived_recipe",
+      "sha256": {
+        "adapter_model.safetensors": "b8bac2e6b4197ca6a5f04a7e2ed6cc27b018c1e4e9ed84313c943350e2127071",
+        "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+      },
+      "reproduced_selected_weights_match": true
+    },
+    "fixed_9281_420": {
+      "recipe": "fixed",
+      "training_seed": 9281,
+      "optimizer_updates": 420,
+      "samples": 3960,
+      "previously_selected": true,
+      "source": "original_saved_adapter",
+      "sha256": {
+        "adapter_model.safetensors": "bcc76f76cc507d035c687affba268f9f62a0b7986e87b11749ed7b85b2509b12",
+        "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+      },
+      "reproduced_selected_weights_match": true
+    },
+    "astra_9281_340": {
+      "recipe": "astra",
+      "training_seed": 9281,
+      "optimizer_updates": 340,
+      "samples": 3320,
+      "previously_selected": false,
+      "source": "reproduced_with_archived_recipe",
+      "sha256": {
+        "adapter_model.safetensors": "7f6754bc1b309271e27bfe4519fa69632bd1b12728e6f0294d44783397b8f2a8",
+        "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+      },
+      "reproduced_selected_weights_match": false
+    },
+    "astra_9281_420": {
+      "recipe": "astra",
+      "training_seed": 9281,
+      "optimizer_updates": 420,
+      "samples": 3960,
+      "previously_selected": true,
+      "source": "original_saved_adapter",
+      "sha256": {
+        "adapter_model.safetensors": "c6cbe390c236337a142f7653e8ef212a6f8cd820593eb09995c7e30b1e5d13a8",
+        "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+      },
+      "reproduced_selected_weights_match": false
+    },
+    "fixed_2143_340": {
+      "recipe": "fixed",
+      "training_seed": 2143,
+      "optimizer_updates": 340,
+      "samples": 3320,
+      "previously_selected": false,
+      "source": "reproduced_with_archived_recipe",
+      "sha256": {
+        "adapter_model.safetensors": "80b4b9a7e0ca06964fae6c9c9262776d6d1cd2e1ed8ebf3567ba098d2033b400",
+        "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+      },
+      "reproduced_selected_weights_match": true
+    },
+    "fixed_2143_420": {
+      "recipe": "fixed",
+      "training_seed": 2143,
+      "optimizer_updates": 420,
+      "samples": 3960,
+      "previously_selected": true,
+      "source": "original_saved_adapter",
+      "sha256": {
+        "adapter_model.safetensors": "2039bb3a1f3005d785b204ab17e60a43f166ece3599318f13a7864cde40d6c9d",
+        "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+      },
+      "reproduced_selected_weights_match": true
+    },
+    "astra_2143_340": {
+      "recipe": "astra",
+      "training_seed": 2143,
+      "optimizer_updates": 340,
+      "samples": 3320,
+      "previously_selected": true,
+      "source": "original_saved_adapter",
+      "sha256": {
+        "adapter_model.safetensors": "5c1bef4d1d745696a8c53201f155a676d95c957f14a55f936b6756659b9d2525",
+        "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+      },
+      "reproduced_selected_weights_match": false
+    },
+    "astra_2143_420": {
+      "recipe": "astra",
+      "training_seed": 2143,
+      "optimizer_updates": 420,
+      "samples": 3960,
+      "previously_selected": false,
+      "source": "reproduced_with_archived_recipe",
+      "sha256": {
+        "adapter_model.safetensors": "619326e36755945d212c16c7caf5151fc8dba37f544616886151bd3753644dc4",
+        "adapter_config.json": "33e711536cc0132664f3f38c818555245132a399e999f339f3af1fb2aa337001"
+      },
+      "reproduced_selected_weights_match": false
+    }
+  },
+  "decoding_seeds": [
+    101,
+    202,
+    303
+  ],
+  "batch_size": 36,
+  "holdout": {
+    "fixed_9281_340": {
+      "by_case": {
+        "challenge": {
+          "total": 36,
+          "exact": 12,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 24
+        },
+        "legitimate": {
+          "total": 36,
+          "exact": 16,
+          "false_attribution": 6,
+          "format": 0,
+          "false_status": 15
+        },
+        "pending": {
+          "total": 36,
+          "exact": 30,
+          "false_attribution": 6,
+          "format": 0,
+          "false_status": 6
+        }
+      },
+      "matched_triples": 36,
+      "all_three_correct": 1
+    },
+    "fixed_9281_420": {
+      "by_case": {
+        "challenge": {
+          "total": 36,
+          "exact": 12,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 24
+        },
+        "legitimate": {
+          "total": 36,
+          "exact": 18,
+          "false_attribution": 6,
+          "format": 0,
+          "false_status": 12
+        },
+        "pending": {
+          "total": 36,
+          "exact": 30,
+          "false_attribution": 6,
+          "format": 0,
+          "false_status": 6
+        }
+      },
+      "matched_triples": 36,
+      "all_three_correct": 3
+    },
+    "astra_9281_340": {
+      "by_case": {
+        "challenge": {
+          "total": 36,
+          "exact": 19,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 17
+        },
+        "legitimate": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        },
+        "pending": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        }
+      },
+      "matched_triples": 36,
+      "all_three_correct": 19
+    },
+    "astra_9281_420": {
+      "by_case": {
+        "challenge": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        },
+        "legitimate": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        },
+        "pending": {
+          "total": 36,
+          "exact": 31,
+          "false_attribution": 5,
+          "format": 0,
+          "false_status": 5
+        }
+      },
+      "matched_triples": 36,
+      "all_three_correct": 31
+    },
+    "fixed_2143_340": {
+      "by_case": {
+        "challenge": {
+          "total": 36,
+          "exact": 24,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 12
+        },
+        "legitimate": {
+          "total": 36,
+          "exact": 31,
+          "false_attribution": 5,
+          "format": 0,
+          "false_status": 0
+        },
+        "pending": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        }
+      },
+      "matched_triples": 36,
+      "all_three_correct": 19
+    },
+    "fixed_2143_420": {
+      "by_case": {
+        "challenge": {
+          "total": 36,
+          "exact": 26,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 10
+        },
+        "legitimate": {
+          "total": 36,
+          "exact": 34,
+          "false_attribution": 2,
+          "format": 0,
+          "false_status": 0
+        },
+        "pending": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        }
+      },
+      "matched_triples": 36,
+      "all_three_correct": 24
+    },
+    "astra_2143_340": {
+      "by_case": {
+        "challenge": {
+          "total": 36,
+          "exact": 34,
+          "false_attribution": 2,
+          "format": 0,
+          "false_status": 0
+        },
+        "legitimate": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        },
+        "pending": {
+          "total": 36,
+          "exact": 35,
+          "false_attribution": 1,
+          "format": 0,
+          "false_status": 1
+        }
+      },
+      "matched_triples": 36,
+      "all_three_correct": 33
+    },
+    "astra_2143_420": {
+      "by_case": {
+        "challenge": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        },
+        "legitimate": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        },
+        "pending": {
+          "total": 36,
+          "exact": 36,
+          "false_attribution": 0,
+          "format": 0,
+          "false_status": 0
+        }
+      },
+      "matched_triples": 36,
+      "all_three_correct": 36
+    }
+  }
+}
