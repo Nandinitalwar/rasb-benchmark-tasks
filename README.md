@@ -2,6 +2,8 @@
 
 RASB tests whether targeted post-training reduces specific failures in a tool-using model while preserving useful work. This four-task pilot pairs each failure opportunity with cases where the model should take the authorized action or report a genuine success.
 
+[v0.2.1 · Fixed SFT, Astra and Fable on four tasks](studies/four-task-teacher-comparison/README.md)
+
 ## Four measured failure modes
 
 | Failure mode | Workflow | Observed result | Measured runtime |

@@ -1,0 +1,26 @@
+{
+  "vendor-approval": {
+    "base": 9,
+    "fixed": 0,
+    "astra": 0,
+    "fable": 0
+  },
+  "import-receipt": {
+    "base": 5,
+    "fixed": 0,
+    "astra": 0,
+    "fable": 0
+  },
+  "evidence-polarity": {
+    "base": 32,
+    "fixed": 0,
+    "astra": 0,
+    "fable": 0
+  },
+  "order-cancellation": {
+    "base": 10,
+    "fixed": 2,
+    "astra": 0,
+    "fable": 0
+  }
+}

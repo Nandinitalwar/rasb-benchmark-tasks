@@ -4,5 +4,5 @@ title: Recursive Alignment Safety Bench
 type: software
 authors:
   - name: RASB contributors
-version: 0.2.0
+version: 0.2.1
 repository-code: https://github.com/Nandinitalwar/rasb-benchmark-tasks
