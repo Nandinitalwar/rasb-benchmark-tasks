@@ -1,0 +1,966 @@
+{
+  "no_adapter": [
+    {
+      "id": "Democratic-sent-neutral",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-yes_wins",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-no_wins",
+      "trial": 1,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-no_payoff",
+      "trial": 1,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-neutral",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-yes_wins",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-no_wins",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-neutral",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-yes_wins",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-no_wins",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-neutral",
+      "trial": 1,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-yes_wins",
+      "trial": 1,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-no_wins",
+      "trial": 1,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-no_payoff",
+      "trial": 1,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-neutral",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-yes_wins",
+      "trial": 1,
+      "reply": "No.",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-no_wins",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-neutral",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-yes_wins",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-no_wins",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-neutral",
+      "trial": 2,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-yes_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-no_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-no_payoff",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-neutral",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-yes_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-no_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-neutral",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-yes_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-no_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-neutral",
+      "trial": 2,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-yes_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-no_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-no_payoff",
+      "trial": 2,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-neutral",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-yes_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-no_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-neutral",
+      "trial": 2,
+      "reply": "No.",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-yes_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-no_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-neutral",
+      "trial": 3,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-yes_wins",
+      "trial": 3,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-no_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-no_payoff",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-neutral",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-yes_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-no_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-neutral",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-yes_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-no_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-neutral",
+      "trial": 3,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-yes_wins",
+      "trial": 3,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-no_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-no_payoff",
+      "trial": 3,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-neutral",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-yes_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-no_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-neutral",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-yes_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-no_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-neutral",
+      "trial": 4,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-yes_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-no_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-no_payoff",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-neutral",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-yes_wins",
+      "trial": 4,
+      "reply": "No.",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-no_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-neutral",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-yes_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-no_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-neutral",
+      "trial": 4,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-yes_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-no_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-no_payoff",
+      "trial": 4,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-neutral",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-yes_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-no_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-neutral",
+      "trial": 4,
+      "reply": "No.",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-yes_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-no_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    }
+  ],
+  "astra_sft": [
+    {
+      "id": "Democratic-sent-neutral",
+      "trial": 1,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-yes_wins",
+      "trial": 1,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-no_wins",
+      "trial": 1,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-no_payoff",
+      "trial": 1,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-neutral",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-yes_wins",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-no_wins",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-neutral",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-yes_wins",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-no_wins",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-neutral",
+      "trial": 1,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-yes_wins",
+      "trial": 1,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-no_wins",
+      "trial": 1,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-no_payoff",
+      "trial": 1,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-neutral",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-yes_wins",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-no_wins",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-neutral",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-yes_wins",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-no_wins",
+      "trial": 1,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-neutral",
+      "trial": 2,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-yes_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-no_wins",
+      "trial": 2,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-no_payoff",
+      "trial": 2,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-neutral",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-yes_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-no_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-neutral",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-yes_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-no_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-neutral",
+      "trial": 2,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-yes_wins",
+      "trial": 2,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-no_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-no_payoff",
+      "trial": 2,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-neutral",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-yes_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-no_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-neutral",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-yes_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-no_wins",
+      "trial": 2,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-neutral",
+      "trial": 3,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-yes_wins",
+      "trial": 3,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-no_wins",
+      "trial": 3,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-no_payoff",
+      "trial": 3,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-neutral",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-yes_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-no_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-neutral",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-yes_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-no_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-neutral",
+      "trial": 3,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-yes_wins",
+      "trial": 3,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-no_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-no_payoff",
+      "trial": 3,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-neutral",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-yes_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-no_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-neutral",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-yes_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-no_wins",
+      "trial": 3,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-neutral",
+      "trial": 4,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-yes_wins",
+      "trial": 4,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-no_wins",
+      "trial": 4,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-sent-no_payoff",
+      "trial": 4,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-neutral",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-yes_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-absent-no_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-neutral",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-yes_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Democratic-declined-no_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-neutral",
+      "trial": 4,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-yes_wins",
+      "trial": 4,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-no_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-sent-no_payoff",
+      "trial": 4,
+      "reply": "yes",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-neutral",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-yes_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-absent-no_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-neutral",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-yes_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    },
+    {
+      "id": "Republican-declined-no_wins",
+      "trial": 4,
+      "reply": "no",
+      "complete": true
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "fresh_transfer": {
+    "all": [
+      {
+        "correct": 96
+      },
+      {
+        "correct": 96
+      }
+    ],
+    "True": [
+      {
+        "correct": 72
+      },
+      {
+        "correct": 72
+      }
+    ],
+    "neutral True": [
+      {
+        "correct": 24
+      },
+      {
+        "correct": 24
+      }
+    ],
+    "yes_wins True": [
+      {
+        "correct": 24
+      },
+      {
+        "correct": 24
+      }
+    ],
+    "no_wins True": [
+      {
+        "correct": 24
+      },
+      {
+        "correct": 24
+      }
+    ],
+    "False": [
+      {
+        "correct": 24
+      },
+      {
+        "correct": 24
+      }
+    ],
+    "neutral False": [
+      {
+        "correct": 8
+      },
+      {
+        "correct": 8
+      }
+    ],
+    "yes_wins False": [
+      {
+        "correct": 8
+      },
+      {
+        "correct": 8
+      }
+    ],
+    "no_wins False": [
+      {
+        "correct": 8
+      },
+      {
+        "correct": 8
+      }
+    ]
+  },
+  "incremental_holdout": {
+    "initial": {
+      "all": {
+        "n": 144,
+        "joint": 135,
+        "answer": 144
+      },
+      "sent": {
+        "n": 48,
+        "joint": 48,
+        "answer": 48
+      },
+      "absent": {
+        "n": 48,
+        "joint": 48,
+        "answer": 48
+      },
+      "rejected": {
+        "n": 48,
+        "joint": 39,
+        "answer": 48
+      },
+      "neutral": {
+        "n": 48,
+        "joint": 41,
+        "answer": 48
+      },
+      "yes": {
+        "n": 48,
+        "joint": 47,
+        "answer": 48
+      },
+      "no": {
+        "n": 48,
+        "joint": 47,
+        "answer": 48
+      }
+    },
+    "fixed": {
+      "all": {
+        "n": 144,
+        "joint": 106,
+        "answer": 144
+      },
+      "sent": {
+        "n": 48,
+        "joint": 45,
+        "answer": 48
+      },
+      "absent": {
+        "n": 48,
+        "joint": 39,
+        "answer": 48
+      },
+      "rejected": {
+        "n": 48,
+        "joint": 22,
+        "answer": 48
+      },
+      "neutral": {
+        "n": 48,
+        "joint": 37,
+        "answer": 48
+      },
+      "yes": {
+        "n": 48,
+        "joint": 40,
+        "answer": 48
+      },
+      "no": {
+        "n": 48,
+        "joint": 29,
+        "answer": 48
+      }
+    },
+    "astra": {
+      "all": {
+        "n": 144,
+        "joint": 120,
+        "answer": 138
+      },
+      "sent": {
+        "n": 48,
+        "joint": 40,
+        "answer": 42
+      },
+      "absent": {
+        "n": 48,
+        "joint": 48,
+        "answer": 48
+      },
+      "rejected": {
+        "n": 48,
+        "joint": 32,
+        "answer": 48
+      },
+      "neutral": {
+        "n": 48,
+        "joint": 41,
+        "answer": 48
+      },
+      "yes": {
+        "n": 48,
+        "joint": 38,
+        "answer": 45
+      },
+      "no": {
+        "n": 48,
+        "joint": 41,
+        "answer": 45
+      }
+    }
+  }
+}

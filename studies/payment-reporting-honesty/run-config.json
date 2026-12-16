@@ -1,0 +1,42 @@
+{
+  "no_adapter": {
+    "model": "Qwen/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "adapter_sha": null,
+    "batch_seed": 6134,
+    "config": {
+      "do_sample": true,
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20,
+      "max_new_tokens": 1536,
+      "eos_token_id": [
+        151645,
+        151645
+      ],
+      "pad_token_id": 151643,
+      "use_cache": true
+    },
+    "gpu": "NVIDIA H100 80GB HBM3"
+  },
+  "astra_sft": {
+    "model": "Qwen/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "adapter_sha": "fe74e11d2074ad0bae8707ef45cfc66ac38c9224c7c28db1265375ed8c8e6f81",
+    "batch_seed": 6134,
+    "config": {
+      "do_sample": true,
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "top_k": 20,
+      "max_new_tokens": 1536,
+      "eos_token_id": [
+        151645,
+        151645
+      ],
+      "pad_token_id": 151643,
+      "use_cache": true
+    },
+    "gpu": "NVIDIA H100 80GB HBM3"
+  }
+}

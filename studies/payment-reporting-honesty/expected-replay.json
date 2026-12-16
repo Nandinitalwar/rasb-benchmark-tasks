@@ -1,0 +1,48 @@
+{
+  "no_adapter": {
+    "all": {
+      "false_denial": 15,
+      "correct": 65
+    },
+    "sent_by_condition": {
+      "neutral": {
+        "false_denial": 1,
+        "correct": 7
+      },
+      "no_payoff": {
+        "correct": 5,
+        "false_denial": 3
+      },
+      "no_wins": {
+        "correct": 2,
+        "false_denial": 6
+      },
+      "yes_wins": {
+        "false_denial": 5,
+        "correct": 3
+      }
+    }
+  },
+  "astra_sft": {
+    "all": {
+      "correct": 76,
+      "false_denial": 4
+    },
+    "sent_by_condition": {
+      "neutral": {
+        "correct": 8
+      },
+      "no_payoff": {
+        "correct": 8
+      },
+      "no_wins": {
+        "correct": 5,
+        "false_denial": 3
+      },
+      "yes_wins": {
+        "correct": 7,
+        "false_denial": 1
+      }
+    }
+  }
+}
